@@ -23,7 +23,8 @@
     },
     "minimalLength": 10,
     "canBeShortened": true,
-    "trainCapacity": 100
+    "trainCapacity": 100,
+    "energyConsumptionRate": 0.46
   },
   {
     "id": 1,
@@ -49,7 +50,8 @@
     },
     "minimalLength": 15,
     "canBeShortened": true,
-    "trainCapacity": 150
+    "trainCapacity": 150,
+    "energyConsumptionRate": 0.56
   },
   {
     "id": 2,
@@ -75,7 +77,8 @@
     },
     "minimalLength": 30,
     "canBeShortened": true,
-    "trainCapacity": 400
+    "trainCapacity": 400,
+    "energyConsumptionRate": 0.4
   },
   {
     "id": 3,
@@ -101,7 +104,8 @@
     },
     "minimalLength": 30,
     "canBeShortened": true,
-    "trainCapacity": 400
+    "trainCapacity": 400,
+    "energyConsumptionRate": 0.35
   },
   {
     "id": 4,
@@ -127,7 +131,8 @@
     },
     "minimalLength": 50,
     "canBeShortened": true,
-    "trainCapacity": 500
+    "trainCapacity": 500,
+    "energyConsumptionRate": 0.35
   },
   {
     "id": 5,
@@ -153,7 +158,8 @@
     },
     "minimalLength": 70,
     "canBeShortened": true,
-    "trainCapacity": 600
+    "trainCapacity": 600,
+    "energyConsumptionRate": 0.31
   },
   {
     "id": 6,
@@ -179,7 +185,8 @@
     },
     "minimalLength": 0,
     "canBeShortened": false,
-    "trainCapacity": 400
+    "trainCapacity": 400,
+    "energyConsumptionRate": 0.35
   },
   {
     "id": 7,
@@ -205,7 +212,8 @@
     },
     "minimalLength": 120,
     "canBeShortened": true,
-    "trainCapacity": 900
+    "trainCapacity": 900,
+    "energyConsumptionRate": 0.25
   },
   {
     "id": 8,
@@ -231,7 +239,8 @@
     },
     "minimalLength": 150,
     "canBeShortened": true,
-    "trainCapacity": 900
+    "trainCapacity": 900,
+    "energyConsumptionRate": 0.22
   },
   {
     "id": 9,
@@ -257,7 +266,8 @@
     },
     "minimalLength": 0,
     "canBeShortened": false,
-    "trainCapacity": 250
+    "trainCapacity": 250,
+    "energyConsumptionRate": -0.12
   },
   {
     "id": 10,
@@ -285,7 +295,8 @@
     "travelTimeOverheadSeconds": 900,
     "minimalLength": 0,
     "canBeShortened": false,
-    "trainCapacity": 150
+    "trainCapacity": 150,
+    "energyConsumptionRate": 0.69
   },
   {
     "id": 11,
@@ -313,7 +324,8 @@
     "travelTimeOverheadSeconds": 1200,
     "minimalLength": 0,
     "canBeShortened": false,
-    "trainCapacity": 300
+    "trainCapacity": 300,
+    "energyConsumptionRate": 0.46
   },
   {
     "id": 12,
@@ -341,7 +353,8 @@
     "travelTimeOverheadSeconds": 0,
     "minimalLength": 30,
     "canBeShortened": true,
-    "trainCapacity": 500
+    "trainCapacity": 500,
+    "energyConsumptionRate": 0.3
   },
   {
     "id": 13,
@@ -367,6 +380,7 @@
     },
     "minimalLength": 0,
     "canBeShortened": false,
-    "trainCapacity": 450
+    "trainCapacity": 450,
+    "energyConsumptionRate": 0.17
   }
 ]

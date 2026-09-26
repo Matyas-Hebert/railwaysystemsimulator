@@ -133,15 +133,19 @@
       "auto_board_price": 20,
       "auto_leave_price": 20,
       "Ps": {
+          "auto_board_price": 5,
           "price_per_km": 0.4
         },
         "Px": {
+          "auto_board_price": 5,
           "price_per_km": 0.4
         },
         "Os": {
+          "auto_board_price": 10,
           "price_per_km": 0.5
         },
         "Ox": {
+          "auto_board_price": 10,
           "price_per_km": 0.5
         },
         "Sp": {
