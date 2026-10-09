@@ -1,0 +1,188 @@
+:root {
+    color-scheme: dark;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #eee;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+    width: min(76rem, 100%);
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+header h1 {
+    margin: 0 0 0.35rem;
+    font-size: 1.7rem;
+}
+
+header p {
+    margin: 0 0 1rem;
+    color: #bbb;
+}
+
+.filter-panel {
+    padding: 0.9rem 1rem;
+    border-radius: 0.35rem;
+    background: #252525;
+}
+
+.filter-heading-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.7rem;
+}
+
+.filter-heading-row h2 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+button {
+    min-height: 2.4rem;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #777;
+    border-radius: 0.25rem;
+    background: #353535;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover { background: #484848; }
+
+.item-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem 1rem;
+    margin-top: 0.8rem;
+}
+
+.item-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+}
+
+.item-filter input {
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    accent-color: var(--item-color);
+}
+
+.item-swatch,
+.legend-swatch {
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 50%;
+    background: var(--item-color);
+    flex: 0 0 auto;
+}
+
+#_mapsummary,
+#_districtstatus {
+    min-height: 1.6rem;
+    padding-top: 0.6rem;
+    color: #d5ddd8;
+}
+
+#_districtstatus { padding-top: 0.15rem; color: #aaa; }
+
+.factory-details {
+    margin: 0.3rem 0 0.6rem;
+    padding: 0.7rem 0.9rem;
+    border-left: 0.25rem solid var(--item-color);
+    border-radius: 0.2rem;
+    background: #252525;
+    color: #eee;
+}
+
+.factory-details strong {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.factory-details p { margin: 0.2rem 0; }
+
+.map-stage {
+    width: 100%;
+    height: min(72vh, 760px);
+    min-height: 400px;
+    overflow: hidden;
+    border-radius: 0.35rem;
+    background: #e8ede9;
+}
+
+#_factoriesmap {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.map-district {
+    stroke: #66736d;
+    stroke-width: 0.8;
+    vector-effect: non-scaling-stroke;
+}
+
+.map-district[data-country="CZ"] { fill: #dce8e1; }
+.map-district[data-country="SK"] { fill: #e1e7ed; }
+
+.map-district:hover {
+    fill: #c1d3c8;
+    stroke: #273a30;
+    stroke-width: 1.6;
+}
+
+.factory-dot {
+    stroke: #fff;
+    stroke-width: 1.7;
+    vector-effect: non-scaling-stroke;
+    cursor: pointer;
+}
+
+.factory-dot:hover,
+.factory-dot.selected,
+.factory-dot:focus {
+    stroke: #111;
+    stroke-width: 3;
+}
+
+.factory-dot:focus { outline: none; }
+
+.factory-dot.selected {
+    filter: drop-shadow(0 0 2px #111);
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.1rem;
+    padding: 0.85rem 0.2rem;
+}
+
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #ddd;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 40rem) {
+    main { padding: 0.75rem; }
+    .map-stage { height: 58vh; min-height: 320px; }
+}

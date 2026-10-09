@@ -38,6 +38,12 @@ export class GameState {
     #stations;
     #lines;
     #stationIdByLonLat;
+    #sleepStatus = {
+        phase: "awake", 
+        phaseStartedAt: null,
+        expectedAwakeTime: null, 
+        voluntary: false 
+    };
     #energy = 5000;
     #maxEnergy = 5000;
     #energySnapshot = {
@@ -134,6 +140,30 @@ export class GameState {
         if (this.#connectionStateChangeHandler !== null) {
             this.#connectionStateChangeHandler();
         }
+    }
+
+    getSleepStatus() {
+        return structuredClone(this.#sleepStatus);
+    }
+
+    setSleepStatus(status) {
+        if (!["awake", "fallingAsleep", "asleep"].includes(status?.phase)
+            || (status.phase !== "awake" && !Number.isFinite(status.phaseStartedAt))
+            || (status.phase === "asleep" && !Number.isFinite(status.expectedAwakeTime))) {
+            throw new TypeError("Invalid sleep status.");
+        }
+        this.#sleepStatus = {
+            phase: status.phase,
+            phaseStartedAt: status.phase === "awake" ? null : status.phaseStartedAt,
+            expectedAwakeTime: status.phase === "asleep" ? status.expectedAwakeTime : null,
+            voluntary: status.voluntary === true
+        };
+        localStorage.setItem("_sleepStatus", JSON.stringify(this.#sleepStatus));
+    }
+
+    setVoluntarySleep(voluntary) {
+        this.#sleepStatus.voluntary = voluntary;
+        localStorage.setItem("_sleepStatus", JSON.stringify(this.#sleepStatus));
     }
 
     getEnergy() {
@@ -783,6 +813,12 @@ export class GameState {
         this.#energy = this.#readEnergy();
         this.#maxEnergy = this.#readMaxEnergy();
         this.#energySnapshot = this.#readEnergySnapshot();
+        try {
+            const sleepStatus = JSON.parse(localStorage.getItem("_sleepStatus"));
+            if (sleepStatus !== null) this.setSleepStatus(sleepStatus);
+        } catch {
+            this.setSleepStatus({ phase: "awake" });
+        }
         this.setDeliveryOrders(
             this.#readArray("_objednavky")
                 .map(order => this.#deserializeDeliveryOrder(order))

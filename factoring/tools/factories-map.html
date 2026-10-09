@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa výroben</title>
+    <link rel="stylesheet" href="factories-map.css">
+    <script type="module" src="factories-map.js"></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Mapa výroben</h1>
+            <p>Výrobny zboží podle zastávek v jízdním řádu.</p>
+        </header>
+
+        <section class="filter-panel" aria-labelledby="_itemfilterheading">
+            <div class="filter-heading-row">
+                <h2 id="_itemfilterheading">Zobrazit výrobny</h2>
+                <div class="filter-actions">
+                    <button id="_selectall" type="button">Vše</button>
+                    <button id="_selectnone" type="button">Nic</button>
+                </div>
+            </div>
+            <div id="_itemfilters" class="item-filters"></div>
+        </section>
+
+        <div id="_mapsummary" role="status"></div>
+        <section id="_factorydetails" class="factory-details" aria-live="polite" hidden></section>
+        <div id="_districtstatus" role="status">Najeďte na okres pro zobrazení jeho názvu.</div>
+        <div class="map-stage">
+            <svg id="_factoriesmap" viewBox="0 0 1200 800" role="img" aria-label="Mapa okresů a výroben">
+                <g id="_districtlayer"></g>
+                <g id="_factorylayer"></g>
+            </svg>
+        </div>
+        <div id="_legend" class="legend" aria-label="Legenda výroben"></div>
+    </main>
+</body>
+</html>

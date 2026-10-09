@@ -1,3 +1,4 @@
+import * as energy from "./energy.js";
 import * as runtime from "./runtime.js";
 import * as gameStateModule from "./game-state.js";
 import * as app from "./timetable-analysis.js";
@@ -20,6 +21,7 @@ runtime.initializeGameState(new gameStateModule.GameState(
 
 runtime.getFilters().types = config.lineTypes.map(() => true);
 runtime.getGameState().setPositionChangeHandler(() => {
+    energy.onPositionChanged();
     runtime.setCurrentSection(0);
 });
 runtime.getGameState().setConnectionStateChangeHandler(() => {
@@ -33,6 +35,8 @@ function element(id) {
 }
 
 function bindEvents() {
+    window.addEventListener("click", energy.requestWakeWhenFallingAsleep);
+    element("_wakebutton").addEventListener("click", energy.requestWake);
     const startInput = element("_startstart");
     const startOptions = element("_startoptions");
     startInput.addEventListener("click", () =>
@@ -40,6 +44,7 @@ function bindEvents() {
     startInput.addEventListener("input", () =>
         stationSearch.show(startInput.value, startOptions, false, 0, startInput, false, true));
     element("_startsearch").addEventListener("click", app.startGame);
+    element("_sleepbutton").addEventListener("click", energy.requestVoluntarySleep);
     element("_wifi").addEventListener("click", connection.handleIconClick);
 
     [[0,"_tab0"],[5,"_tab5"],[1,"_tab1"],[10,"_tab10"],[2,"_tab2"],[3,"_tab3"],
@@ -80,6 +85,8 @@ function bindEvents() {
     element("_s1optionsclose").addEventListener("click", stationSearch.closeStationOptions);
     element("_arrivals").addEventListener("click", () => app.selectFilter("arrivals"));
     element("_departures").addEventListener("click", () => app.selectFilter("departures"));
+    element("_station").addEventListener("click", () => app.selectFilter("station"));
+    element("_system").addEventListener("click", () => app.selectFilter("system"));
     element("_destinations").addEventListener("change", event => app.selectDestination(event.target.value));
 
     element("_section4").querySelector(".idossearchh").addEventListener("click", idos.switchLocations);
@@ -91,9 +98,9 @@ function bindEvents() {
     idosStart.addEventListener("input", () =>
         stationSearch.show(idosStart.value, idosOptions, true, 0, idosStart));
     idosEnd.addEventListener("click", () =>
-        stationSearch.show(idosEnd.value, idosOptions, true, 1, idosEnd, true));
+        stationSearch.show(idosEnd.value, idosOptions, true, 1, idosEnd, true, false, true));
     idosEnd.addEventListener("input", () =>
-        stationSearch.show(idosEnd.value, idosOptions, true, 1, idosEnd));
+        stationSearch.show(idosEnd.value, idosOptions, true, 1, idosEnd, false, false, true));
     const timeControls = element("_idostime").parentElement.querySelectorAll("div");
     timeControls[0].addEventListener("click", idos.decreaseTime);
     element("_idostime").addEventListener("input", idos.updateTime);

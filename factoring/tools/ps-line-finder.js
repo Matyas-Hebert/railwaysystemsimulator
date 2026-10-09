@@ -10,6 +10,7 @@ const psSystems = systemData.psSystems;
 const psLineFinder = (() => {
     const LINE_TYPE_CODES = Object.freeze(lineTypeConfig.map(type => type.code));
     const endpointOptions = new Map();
+    let resultsText = "";
 
     function formatInterval(seconds) {
         const roundedSeconds = Math.round(seconds);
@@ -308,9 +309,85 @@ const psLineFinder = (() => {
         return summary;
     }
 
+    function getEndpointLabel(endpoint) {
+        if (endpoint.type === "system") {
+            return getSystemLabel(psSystems[endpoint.id], endpoint.id);
+        }
+        return getStationLabel(timetable.stations[endpoint.id]);
+    }
+
+    function formatResults(results, first, second) {
+        const combinedFrequency = results.reduce(
+            (frequency, result) => frequency + 1 / result.effectiveIntervalSeconds,
+            0
+        );
+        const totalConnections = results.reduce(
+            (total, result) => total + result.directConnectionsPerDay,
+            0
+        );
+        const heading = [
+            "Přímé linky: " + getEndpointLabel(first) + " → " + getEndpointLabel(second),
+            "Nalezeno linek: " + String(results.length)
+                + " · přímých spojů za den: " + String(totalConnections),
+            "Souhrnný interval: " + formatInterval(1 / combinedFrequency)
+        ];
+        const lineDetails = results.map((result, index) => {
+            const line = result.line;
+            const details = [
+                String(index + 1) + ". " + line.company + " · " + getLineName(line)
+                    + " (#" + String(line.id) + ")",
+                "   Přímých spojů za den: " + String(result.directConnectionsPerDay),
+                "   Interval linky / přímých spojů: " + formatInterval(line.interval)
+                    + " / " + formatInterval(result.effectiveIntervalSeconds),
+                "   Doba jízdy mezi body: " + formatInterval(result.travelTimeSeconds),
+                "   Konečné stanice linky: "
+                    + timetable.stations[line.stops[0].sid].name + " → "
+                    + timetable.stations[line.stops[line.stops.length - 1].sid].name,
+                "   Mezistanice mezi body: " + (result.intermediateStationIDs.length > 0
+                    ? result.intermediateStationIDs
+                        .map(stationID => timetable.stations[stationID].name)
+                        .join(" → ")
+                    : "žádné")
+            ];
+
+            if (first.type === "system") {
+                details.push("   Zastávky v prvním systému: "
+                    + result.firstStops.map(stationID => timetable.stations[stationID].name).join(", "));
+            }
+            if (second.type === "system") {
+                details.push("   Zastávky v druhém systému: "
+                    + result.secondStops.map(stationID => timetable.stations[stationID].name).join(", "));
+            }
+            return details.join("\n");
+        });
+        return [...heading, ...lineDetails].join("\n\n");
+    }
+
+    async function copyResults() {
+        if (!resultsText) return;
+        const status = document.querySelector("#_copystatus");
+        const fallback = document.querySelector("#_copyfallback");
+        try {
+            await navigator.clipboard.writeText(resultsText);
+            fallback.hidden = true;
+            status.textContent = "Nalezené linky byly zkopírovány do schránky.";
+        } catch {
+            fallback.value = resultsText;
+            fallback.hidden = false;
+            fallback.focus();
+            fallback.select();
+            status.textContent = "Automatické kopírování není dostupné. Zkopírujte označený text.";
+        }
+    }
+
     function search() {
         const status = document.querySelector("#_linefinderstatus");
         const resultsElement = document.querySelector("#_linefinderresults");
+        const copyButton = document.querySelector("#_copyresults");
+        document.querySelector("#_copystatus").textContent = "";
+        document.querySelector("#_copyfallback").hidden = true;
+        copyButton.disabled = true;
+        resultsText = "";
         status.className = "";
         resultsElement.replaceChildren();
 
@@ -330,6 +407,10 @@ const psLineFinder = (() => {
         const results = findConnectingLines(first, second);
         status.textContent = "Nalezeno linek: " + String(results.length);
         if (results.length > 0) {
+            resultsText = formatResults(results, first, second);
+            copyButton.disabled = false;
+        }
+        if (results.length > 0) {
             resultsElement.appendChild(renderIntervalSummary(results));
         }
         results.forEach(result => {
@@ -338,6 +419,7 @@ const psLineFinder = (() => {
     }
 
     function initialize() {
+        document.querySelector("#_copyresults").addEventListener("click", copyResults);
         ["first", "second"].forEach(endpointName => {
             document.querySelector("#_" + endpointName + "type").addEventListener(
                 "change",

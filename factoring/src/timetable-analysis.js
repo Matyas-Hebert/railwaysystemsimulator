@@ -1,5 +1,3 @@
-import * as autoBoarding from "./auto-boarding.js";
-import * as autoExit from "./auto-exit.js";
 import * as collectionTab from "./collection-tab.js";
 import * as connection from "./connection.js";
 import * as delays from "./delays.js";
@@ -16,6 +14,7 @@ import * as tripRoutes from "./trip-routes.js";
 import * as walking from "./walking.js";
 import * as runtime from "./runtime.js";
 import * as data from "../generated/timetable.js";
+import * as pssystems from "../generated/ps-systems.js"
 import * as config from "../generated/config.js";
 import * as constants from "./constants.js";
 import * as trhTab from "./trh-tab.js";
@@ -119,9 +118,54 @@ function getTripNumberByTime(
 function getNextTripServingStation(
     line,
     stationID,
+    pssystem,
     time,
+    checksystem,
     stopIndex = null
 ){
+    if (checksystem) {
+        const normalizedPsSystemID = Number(pssystem);
+        const candidates = [];
+
+        line.stops.forEach((stop, currentStopIndex) => {
+            const station = data.timetable.stations[stop.sid];
+
+            if (station?.psSystemID !== normalizedPsSystemID) {
+                return;
+            }
+
+            const candidate = getNextTripServingStation(
+                line,
+                stop.sid,
+                null,
+                time,
+                false,
+                currentStopIndex
+            );
+
+            if (candidate !== null) {
+                candidates.push(candidate);
+            }
+        });
+
+        if (candidates.length === 0) {
+            return null;
+        }
+
+        candidates.sort((candidateA, candidateB) => {
+            if (candidateA.day !== candidateB.day) {
+                return candidateA.day - candidateB.day;
+            }
+
+            if (candidateA.trip !== candidateB.trip) {
+                return candidateA.trip - candidateB.trip;
+            }
+
+            return candidateA.stopIndex - candidateB.stopIndex;
+        });
+
+        return candidates[0];
+    }
     const normalizedStationID = Number(stationID);
     const resolvedStopIndex = Number.isInteger(stopIndex)
         && line.stops[stopIndex]?.sid === normalizedStationID
@@ -175,16 +219,18 @@ function tripMatchesTimetableSelection(
     }
     if (departures && stationStopIndex >= route.endIndex) return false;
     if (!departures && stationStopIndex <= route.startIndex) return false;
-    if (selectedStationID == -1) return true;
+    if (String(selectedStationID) == -1) return true;
 
-    const selectedStopIndices = tripRoutes.getTripStopIndices(
-        lineID,
-        tripID,
-        selectedStationID
-    );
-    return departures
-        ? selectedStopIndices.some(index => index > stationStopIndex)
-        : selectedStopIndices.some(index => index < stationStopIndex);
+    return route.stops.some((stop, index) => {
+        const globalStopIndex = route.startIndex + index;
+
+        const correctDirection = departures
+            ? globalStopIndex > stationStopIndex
+            : globalStopIndex < stationStopIndex;
+
+        return correctDirection
+            && matchedDestinations(stop.sid, selectedStationID);
+    });
 }
 
 function changeCurrentSection(n){
@@ -193,6 +239,8 @@ function changeCurrentSection(n){
 }
 
 function boardTrain(lineID, tripID, day, stopIndex = null){
+    energy.updateEnergy();
+    if (runtime.getGameState().getSleepStatus().phase === "asleep") return;
     stationVisits.checkBeforeBoarding(lineID, tripID);
     const positionChanges = {
         transporttype: constants.TRANSPORT_TYPE.TRAIN,
@@ -469,10 +517,11 @@ function getTrainTypes(statID, direction){
         .filter(Number.isInteger);
 }
 
-function createTrainTypeFilters(statID){
+function createTrainTypeFilters(statID, lineIDs = null){
     _typefilters.innerHTML = "";
     const direction = runtime.getFilters().departures ? 1 : 0;
-    const availableTypes = getTrainTypes(statID, direction);
+    const availableTypes = lineIDs === null ? getTrainTypes(statID, direction)
+        : [...new Set(lineIDs.map(id => data.timetable.lines[id]?.type))];
 
     config.lineTypes.forEach((typeConfig, typeId) => {
         if (!availableTypes.includes(typeId)) return;
@@ -492,6 +541,12 @@ function selectFilter(name){
         let curr = runtime.getFilters()["departures"];
         _arrivals.classList = curr ? "unselected" : "selected";
         _departures.classList = curr ? "selected" : "unselected";
+    }
+    if (name == "system" || name == "station"){
+        runtime.getFilters()["station"] = name === "station"
+        let curr = runtime.getFilters()["station"]
+        _station.classList = curr ? "selected" : "unselected";
+        _system.classList = curr ? "unselected" : "selected";
     }
     const type = Number(name);
     if (Number.isInteger(type) && runtime.getFilters().types[type] !== undefined){
@@ -520,22 +575,37 @@ function togglePinnedList(){
     renderCurrentSection();
 }
 
+function matchedDestinations(statID, selection){
+    const value = String(selection)
+
+    if (value == "-1") return true;
+
+    if (value.startsWith("ps:")) {
+        return data.timetable.stations[statID]?.psSystemID
+            === Number(value.slice(3));
+    }
+
+    return statID === Number(value);
+}
+
 async function printTimetable(stationID, includegetonbutton = true, table=_timetable, includeheader=true, linescnt=15, timeoffset=0, force=false){
     if ((isOpen || runtime.isTicketSelectionOpen()) && !force){
         return;
     }
 
-    var time = getCurrentTimeInSeconds();
-    time+=timeoffset;
-
-    if (!stationID){
-        stationID = 0;
-    }
-
-    table.innerHTML = "";
-
+    stationID = Number(stationID ?? 0);
     const station = data.timetable.stations[stationID];
-    time %= constants.SECONDS_PER_DAY;
+    if (!station) return;
+    const pssystem = station.psSystemID;
+    const system = pssystems.psSystems[pssystem];
+    const hasSystem = pssystem != null && system != null;
+    _stationsystemfilters.style.display = hasSystem ? "flex" : "none";
+    if (!hasSystem) runtime.getFilters().station = true;
+    const showingSystemTimetable = hasSystem && !runtime.getFilters().station;
+    _station.className = showingSystemTimetable ? "unselected" : "selected";
+    _system.className = showingSystemTimetable ? "selected" : "unselected";
+    const time = getCurrentTimeInSeconds() + timeoffset;
+    table.innerHTML = "";
 
     if (runtime.getCurrentSection() == 1){
         _pinnedlist.innerHTML = "";
@@ -565,18 +635,13 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
     if (includeheader){
         const row = _timetableheader;
         row.classList = [];
-        settings.setStationName(row, station);
-        stationInformation.addButton(row, stationID);
-        // addRow({
-        //     "table": table,
-        //     "c1t": station.name,
-        //     "firstcolspan": true,
-        //     "onlythreecols": true,
-        //     "includered": false,
-        //     "includetrainnameclass": true});
-        // row.cells[0].style.width = "100%";
-        // row.cells[0].style.textAlign = "center";
-        if (runtime.getCurrentSection() == 1){
+        row.onclick = null;
+        if (showingSystemTimetable) row.textContent = system.name;
+        else {
+            settings.setStationName(row, station);
+            stationInformation.addButton(row, stationID);
+        }
+        if (!showingSystemTimetable && runtime.getCurrentSection() == 1){
             let pinned = false;
             if (runtime.getGameState().getPinnedStations().includes(stationID)){
                 row.className = 'pinned';
@@ -599,26 +664,95 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
     }
 
     let departures = runtime.getFilters()["departures"];
-    createTrainTypeFilters(stationID);
 
     let linelist = departures ? station.departures : station.arrivals;
 
+    if (showingSystemTimetable){
+        linelist = (departures ? system.depServedLines : system.arrServedLines) ?? [];
+        linelist = linelist.filter(id => {
+            const type = data.timetable.lines[id]?.type;
+            return type !== constants.TRAIN_TYPES.PS && type !== constants.TRAIN_TYPES.PX;
+        });
+    }
+
     let stationsset = {};
+
+    createTrainTypeFilters(stationID, showingSystemTimetable ? linelist : null);
+
+    const upcomingStatuses = new Set([
+        constants.TRAIN_STATUS.NOT_DEPARTED,
+        constants.TRAIN_STATUS.STOPPED_BEFORE_TARGET,
+        constants.TRAIN_STATUS.TRAVELLING_TO_TARGET,
+        constants.TRAIN_STATUS.STOPPED_AT_TARGET
+    ]);
+    const nextSystemStops = new Map();
+    function getNextInSystemStation(line, trip, day) {
+        const key = `${line.id}:${trip}:${day}`;
+        if (nextSystemStops.has(key)) return nextSystemStops.get(key);
+        const route = tripRoutes.getTripRoute(line.id, trip);
+        let result = null;
+        const endpoint = departures ? route?.destinationStationId : route?.originStationId;
+        if (route && data.timetable.stations[endpoint]?.psSystemID !== pssystem) {
+            for (let index = route.startIndex; index <= route.endIndex; index++) {
+                const sid = line.stops[index].sid;
+                if (data.timetable.stations[sid]?.psSystemID !== pssystem
+                    || (departures ? index === route.endIndex : index === route.startIndex)) continue;
+                const delay = delays.get(line.id, trip, time, sid, day, index);
+                if (delay && upcomingStatuses.has(delay.status)) {
+                    result = { stopIndex: index, delay };
+                    break;
+                }
+            }
+        }
+        nextSystemStops.set(key, result);
+        return result;
+    }
+
+    function getCandidateDelay(line, trip, day, stopIndex) {
+        const sid = line.stops[stopIndex].sid;
+        if (showingSystemTimetable) {
+            const next = getNextInSystemStation(line, trip, day);
+            // Only one stop stream may own this trip on the system board.
+            if (!next || next.stopIndex !== stopIndex) return null;
+        }
+        if (!tripMatchesTimetableSelection(line.id, trip, sid,
+            runtime.getFilters().statid, departures, stopIndex)) return null;
+        const delay = showingSystemTimetable
+            ? getNextInSystemStation(line, trip, day).delay
+            : delays.get(line.id, trip, time, sid, day, stopIndex);
+        return delay && (upcomingStatuses.has(delay.status)
+            || (!showingSystemTimetable && delay.status === constants.TRAIN_STATUS.CANCELLED_BEFORE_TARGET))
+            ? delay : null;
+    }
 
     let nexttrains = [...new Set(linelist)].flatMap(lineID => {
         if (!runtime.getFilters().types[data.timetable.lines[lineID].type]){
             return [];
         }
         const line = data.timetable.lines[lineID];
-        const stationStopIndices = line.stops
-            .map((stop, stopIndex) => ({ stop, stopIndex }))
-            .filter(({ stop, stopIndex }) =>
-                stop.sid === stationID
-                && (departures
-                    ? stopIndex < line.stops.length - 1
-                    : stopIndex > 0)
-            )
-            .map(({ stopIndex }) => stopIndex);
+        let stationStopIndices;
+        if (showingSystemTimetable){
+            stationStopIndices = line.stops
+                .map((stop, stopIndex) => ({ stop, stopIndex }))
+                .filter(({ stop, stopIndex }) =>
+                    data.timetable.stations[stop.sid].psSystemID === pssystem
+                    && (departures
+                        ? stopIndex < line.stops.length - 1
+                        : stopIndex > 0)
+                )
+                .map(({ stopIndex }) => stopIndex);
+        }
+        else{
+            stationStopIndices = line.stops
+                .map((stop, stopIndex) => ({ stop, stopIndex }))
+                .filter(({ stop, stopIndex }) =>
+                    stop.sid === stationID
+                    && (departures
+                        ? stopIndex < line.stops.length - 1
+                        : stopIndex > 0)
+                )
+                .map(({ stopIndex }) => stopIndex);
+        }
 
         return stationStopIndices.flatMap(stopIndex => {
             const stop = line.stops[stopIndex];
@@ -626,16 +760,23 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
                 ? line.stops.slice(stopIndex + 1)
                 : line.stops.slice(0, stopIndex);
             reachableStops.forEach(reachableStop => {
-                if (reachableStop.sid === stationID) return;
+                if (reachableStop.sid === stationID && !showingSystemTimetable) return;
+                if (data.timetable.stations[reachableStop.sid].psSystemID == pssystem && showingSystemTimetable) return;
                 stationsset[reachableStop.sid] = settings.getStationName(
                     data.timetable.stations[reachableStop.sid]
                 );
+                if (data.timetable.stations[reachableStop.sid].psSystemID != null){
+                    let pssystemid = data.timetable.stations[reachableStop.sid].psSystemID
+                    let pssystemname = pssystems.psSystems[pssystemid]?.name ?? String(pssystemid)
+                    stationsset[`ps:${pssystemid}`] = pssystemname
+                }
             });
 
-            const selectedStationID = Number(runtime.getFilters().statid);
+            let selectedStationID = runtime.getFilters().statid;
+
             const allow = selectedStationID === -1
                 || reachableStops.some(
-                    reachableStop => reachableStop.sid === selectedStationID
+                    reachableStop => matchedDestinations(reachableStop.sid, selectedStationID)
                 );
             if (!allow) return [];
 
@@ -652,8 +793,10 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
 
             const tripobject = getNextTripServingStation(
                 line,
-                stationID,
+                stop.sid,
+                pssystem,
                 timetosearchfrom,
+                false,
                 stopIndex
             );
             if (tripobject === null) return [];
@@ -667,30 +810,8 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
                 checkedTrips < line.trips * 2;
                 checkedTrips++
             ) {
-                if (tripMatchesTimetableSelection(
-                    lineID,
-                    triptosearch,
-                    stationID,
-                    runtime.getFilters().statid,
-                    departures,
-                    stopIndex
-                )) {
-                    const candidateDelay = delays.get(
-                        lineID,
-                        triptosearch,
-                        time,
-                        stationID,
-                        day,
-                        stopIndex
-                    );
-                    if (
-                        candidateDelay.status
-                        <= constants.TRAIN_STATUS.STOPPED_AT_TARGET
-                    ) {
-                        delay = candidateDelay;
-                        break;
-                    }
-                }
+                delay = getCandidateDelay(line, triptosearch, day, stopIndex);
+                if (delay !== null) break;
 
                 triptosearch++;
                 if (triptosearch >= line.trips){
@@ -719,8 +840,17 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
         });
     });
 
-    stationsset = Object.entries(stationsset).sort((a, b) => a[1].localeCompare(b[1]));
+    stationsset = Object.entries(stationsset).sort((a, b) => {
+        const aIsSystem = a[0].startsWith("ps");
+        const bIsSystem = b[0].startsWith("ps");
 
+        if (aIsSystem !== bIsSystem) {
+            return aIsSystem ? -1 : 1;
+        }
+
+        return a[1].localeCompare(b[1], "cs");
+    });
+    
     _destinations.innerHTML = "";
     let opt = document.createElement('option');
     opt.value = -1;
@@ -728,7 +858,7 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
     _destinations.add(opt);
     stationsset.forEach(stat => {
         let opt = document.createElement('option');
-        opt.value = parseInt(stat[0]);
+        opt.value = stat[0];
         opt.textContent = stat[1];
         opt.className = stationVisits.isVisited(opt.value)
             ? "station-name-visited"
@@ -742,7 +872,8 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
     }
     else{
         _destinations.value = -1;
-        selectDestination(-1);
+        runtime.getFilters().statid = -1;
+        return printTimetable(stationID, includegetonbutton, table, includeheader, linescnt, timeoffset, true);
     }
     _destheader.innerText = departures ? "Spoje do:" : "Spoje z:";
 
@@ -772,7 +903,7 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
         }
         nexttrains.sort((a, b) => a.time - b.time);
 
-        const current = nexttrains[0];
+        const current = { ...nexttrains[0] };
         const line = data.timetable.lines[current.lineID];
         const stop = line.stops[current.stopIndex];
         let stoparrdep = departures ? stop.dep : stop.arr;
@@ -795,15 +926,17 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
         route.stops.forEach((stop, routeStopIndex) => {
             const globalStopIndex = route.startIndex + routeStopIndex;
             let stoparrdep = departures ? stop.dep : stop.arr;
+            if (showingSystemTimetable && globalStopIndex === current.stopIndex) found = true;
             if (found){
-                distacc += stop.dist;
+                if (globalStopIndex > current.stopIndex) distacc += stop.dist;
                 stopsdata.push({
                     "id": stop.sid,
+                    "stopIndex": globalStopIndex,
                     "station": settings.getStationName(data.timetable.stations[stop.sid]),
                     "arr": formatTime(stop.arr+current.journeystart, false),
                     "dep": globalStopIndex === route.endIndex
                         ? "-"
-                        : formatTime(stoparrdep+current.journeystart, false),
+                        : formatTime(stop.dep+current.journeystart, false),
                     "dist": String(Math.round(distacc))+"km"
                 });
             }
@@ -812,7 +945,25 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
             }
         });
 
-        let conn = {"lineID": current.lineID, "tripID": current.trip, "day": current.day, "stopIndex": current.stopIndex, "hidesinfront": true};
+        const player = runtime.getGameState().getCurrentPosition();
+        let boardingStopIndex = showingSystemTimetable ? null : current.stopIndex;
+        let boardingDelay = showingSystemTimetable ? null : current.delay;
+        if (showingSystemTimetable && runtime.getCurrentSection() === 0 && includegetonbutton
+            && player?.transporttype === constants.TRANSPORT_TYPE.STATION) {
+            for (let index = route.startIndex; index < route.endIndex; index++) {
+                if (line.stops[index].sid !== player.statID) continue;
+                const candidate = delays.get(line.id, current.trip, time, player.statID, current.day, index);
+                if (candidate && upcomingStatuses.has(candidate.status)) {
+                    boardingStopIndex = index;
+                    boardingDelay = candidate;
+                    break;
+                }
+            }
+        }
+        const canBoardHere = includegetonbutton && boardingStopIndex !== null
+            && player?.transporttype === constants.TRANSPORT_TYPE.STATION
+            && line.stops[boardingStopIndex].sid === player.statID;
+        let conn = {"lineID": current.lineID, "tripID": current.trip, "day": current.day, "stopIndex": boardingStopIndex ?? current.stopIndex, "hidesinfront": true};
         let row = addRow({
             "table": table,
             "c1t": trainname,
@@ -826,10 +977,45 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
             "subtexttrain": line.nickname,
             "subtexttime": delaystr,
             "onlythreecols": true,
-            "includegetonbutton": current.delay.status === constants.TRAIN_STATUS.STOPPED_AT_TARGET && includegetonbutton,
-            "allowautoboard": runtime.getCurrentSection() === 0 && includegetonbutton && departures,
+            "includegetonbutton": canBoardHere && boardingDelay?.status === constants.TRAIN_STATUS.STOPPED_AT_TARGET,
+            "allowautoboard": runtime.getCurrentSection() === 0 && canBoardHere && (departures || showingSystemTimetable),
             "includetrainlink": true,
             "goalstationid": destinationID});
+
+        if (showingSystemTimetable) {
+            const remainingSystemStops = stopsdata.filter(item =>
+                data.timetable.stations[item.id]?.psSystemID === pssystem);
+            const summary = table.insertRow(row.rowIndex + 1);
+            const cell = summary.insertCell(0);
+            cell.colSpan = 3;
+            cell.className = "subtext";
+            const more = remainingSystemStops.length - 1;
+            cell.textContent = "ze stanice " + settings.getStationName(data.timetable.stations[stop.sid])
+                + (more > 0 ? ` + další ${more} ${more === 1 ? "zastávka" : more < 5 ? "zastávky" : "zastávek"}` : "");
+            cell.tabIndex = 0;
+            cell.setAttribute("role", "button");
+            cell.setAttribute("aria-expanded", "false");
+            const detailKey = `system:${line.id}:${current.trip}:${current.day}`;
+            function showSystemStops() {
+                schedule.toggle(summary, remainingSystemStops, null, false);
+            }
+            cell.onclick = () => {
+                const expanded = cell.getAttribute("aria-expanded") === "true";
+                runtime.setOpenedDetail(expanded ? "" : detailKey);
+                cell.setAttribute("aria-expanded", String(!expanded));
+                showSystemStops();
+            };
+            cell.onkeydown = event => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    cell.click();
+                }
+            };
+            if (runtime.getOpenedDetail() === detailKey) {
+                cell.setAttribute("aria-expanded", "true");
+                showSystemStops();
+            }
+        }
 
         let nextTripFound = false;
         for (let checkedTrips = 0; checkedTrips < current.maxtrips * 2; checkedTrips++) {
@@ -844,36 +1030,24 @@ async function printTimetable(stationID, includegetonbutton = true, table=_timet
                 + current.day * constants.SECONDS_PER_DAY;
             current.time = current.journeystart + stoparrdep;
 
-            if (!tripMatchesTimetableSelection(
-                current.lineID,
-                current.trip,
-                stationID,
-                runtime.getFilters().statid,
-                departures,
-                current.stopIndex
-            )) {
-                continue;
-            }
-
-            const candidateDelay = delays.get(
-                current.lineID,
-                current.trip,
-                time,
-                stationID,
-                current.day,
-                current.stopIndex
-            );
-            if (candidateDelay.status <= constants.TRAIN_STATUS.STOPPED_AT_TARGET) {
+            const candidateDelay = getCandidateDelay(line, current.trip, current.day, current.stopIndex);
+            if (candidateDelay !== null) {
                 current.delay = candidateDelay;
                 nextTripFound = true;
                 break;
             }
         }
+        if (nextTripFound) nexttrains[0] = current;
         if (!nextTripFound) nexttrains.shift();
     }
 }
 
 function startGame(){
+    if (runtime.getStartStationId() < 0) {
+        document.getElementById("_startstart").focus();
+        return;
+    }
+
     runtime.getGameState().setCurrentPosition({
         transporttype: constants.TRANSPORT_TYPE.STATION,
         statID: runtime.getStartStationId(),
@@ -903,11 +1077,12 @@ function selectSection(section){
 }
 
 function renderCurrentSection(force = false){
-    autoBoarding.check();
+    energy.updateEnergy();
     lineVisits.checkCurrentLine();
-    autoExit.check();
     _start.style.display = "none";
     _tables.style.display = "none";
+    _wakebutton.style.display = runtime.getGameState().getSettings().developer ? "block" : "none";
+
     if (runtime.getGameState().getCurrentPosition() == null){
         _start.style.display = "block";
         return;

@@ -1,7 +1,7 @@
 export const SECONDS_PER_DAY = 86400;
 export const MILLISECONDS_PER_DAY = 86400000;
 
-export const ENERGY_RESTORATION_IDLE = 0.06;
+export const ENERGY_RESTORATION_IDLE = 0.03;
 
 //kmh
 export const SPEEDS = [0, 0, 0, 7.5, 12.5, 18, 20, 30];
@@ -19,6 +19,14 @@ export const TRANSPORT_TYPE = Object.freeze({
     BIKING: 6,
     FASTBIKING: 7
 });
+
+export const COMPANY_TYPES = [
+    "Státní", //0
+    "Soukromé", //1
+    "Dopravní podniky", //2
+    "Lidské", //3
+    "Regionální" //4
+]
 
 export const TRAIN_STATUS = Object.freeze({
     NOT_DEPARTED: 0,

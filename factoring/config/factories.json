@@ -1,0 +1,573 @@
+[
+	{
+		"itemId": 0,
+		"lonlat": "133775497510",
+		"name": "Plzeňský Prazdroj"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "144770489750",
+		"name": "Budějovický Budvar"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "144849489588",
+		"name": "Samson"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "144143500679",
+		"name": "Staropramen"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "144216500858",
+		"name": "U Fleků"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "146832499143",
+		"name": "Velké Popovice",
+		"comment": "Pivovar nemá stanici přímo v obci; Dolní Lomnice je nejbližší použitelná stanice, přibližně 3,5 km od pivovaru."
+	},
+	{
+		"itemId": 0,
+		"lonlat": "182795498348",
+		"name": "Ostravar"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "137727501746",
+		"name": "Krušovice"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "146868497820",
+		"name": "Ferdinand"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "150413501862",
+		"name": "Pivovar Nymburk"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "137301501030",
+		"name": "Bakalář"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "174479494537",
+		"name": "Zubr"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "161646504166",
+		"name": "Primátor"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "169341500779",
+		"name": "Holba"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "170758497019",
+		"name": "Litovel"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "153543495423",
+		"name": "Bernard"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "150573505721",
+		"name": "Svijany"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "147710490045",
+		"name": "Bohemia Regent"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "139092492637",
+		"name": "Dudák"
+	},
+	{
+		"itemId": 0,
+		"lonlat": "188015485051",
+		"name": "Steiger"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "168769487574",
+		"name": "PENAM Břeclav"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "144770489750",
+		"name": "PENAM České Budějovice"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "126679499614",
+		"name": "PENAM Klimentov"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "172514495940",
+		"name": "PENAM Olomouc"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "182795498348",
+		"name": "PENAM Ostrava"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "171172494739",
+		"name": "PENAM Prostějov"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "163877491825",
+		"name": "PENAM Rosice"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "145666499653",
+		"name": "PENAM Herink"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "176686492261",
+		"name": "PENAM Zlín"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "196628483301",
+		"name": "PENAM Lučenec"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "187342491882",
+		"name": "PENAM Žilina"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "180833483094",
+		"name": "PENAM Nitra"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "212339490019",
+		"name": "PENAM Prešov"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "171098481128",
+		"name": "PENAM Bratislava"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "156317503673",
+		"name": "NOPEK Hořice"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "161921499034",
+		"name": "NOPEK Hrušová"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "164721497549",
+		"name": "NOPEK Svitavy"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "161534499569",
+		"name": "NOPEK Vysoké Mýto"
+	},
+	{
+		"itemId": 1,
+		"lonlat": "143311488209",
+		"name": "Pekárna Srnín",
+		"comment": "Nejbližší použitelná stanice je Domoradice, přibližně 2,8 km od pekárny."
+	},
+	{
+		"itemId": 1,
+		"lonlat": "174479494537",
+		"name": "Pekárna Racek"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "181944498171",
+		"name": "Mlékárna Kunín",
+		"comment": "Výroba je v Ostravě-Martinově; Ostrava-Svinov je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 2,
+		"lonlat": "150049491463",
+		"name": "MADETA Jindřichův Hradec"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "172514495940",
+		"name": "OLMA Olomouc"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "129857500600",
+		"name": "Hollandia Krásné Údolí",
+		"comment": "Závod je v Krásném Údolí; Toužim je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 2,
+		"lonlat": "162247500019",
+		"name": "Choceňská mlékárna"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "179725494710",
+		"name": "Mlékárna Valašské Meziříčí"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "141518505114",
+		"name": "Bohušovická mlékárna",
+		"comment": "Mlékárna je v Bohušovicích nad Ohří; Terezín je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 2,
+		"lonlat": "151188501423",
+		"name": "Polabské mlékárny Poděbrady"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "150012491293",
+		"name": "AGROLA Jindřichův Hradec"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "166147491288",
+		"name": "Biofarma Mlsná koza",
+		"comment": "Farma je v Želešicích; Modřice je nejbližší použitelná železniční stanice."
+	},
+	{
+		"itemId": 2,
+		"lonlat": "178976497206",
+		"name": "Vlkovická koza",
+		"comment": "Farma je ve Vlkovicích u Fulneku; Fulnek-Sever je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 2,
+		"lonlat": "178520492185",
+		"name": "Kozí farma Vizovice"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "171704492796",
+		"name": "Kozí farma Nikáda"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "141804492832",
+		"name": "Minimlékárna Cibochovi",
+		"comment": "Výroba je ve Vrcovicích; Písek-Semice je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 2,
+		"lonlat": "152469507369",
+		"name": "Kozí farma Pěnčín",
+		"comment": "Farma je u Pěnčína poblíž Jablonce nad Nisou; Smržovka je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 2,
+		"lonlat": "204302491348",
+		"name": "Tatranská mliekareň Kežmarok"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "180833483094",
+		"name": "AGRO TAMI Nitra"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "172085482053",
+		"name": "RAJO Bratislava"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "191203485788",
+		"name": "Zvolenská mliekareň"
+	},
+	{
+		"itemId": 2,
+		"lonlat": "194117490938",
+		"name": "Kozí Vŕšok"
+	},
+	{
+		"itemId": 3,
+		"lonlat": "164796493296",
+		"name": "Farma Podal",
+		"comment": "Melouny pěstuje u Drásova; jde o menší lokální produkci."
+	},
+	{
+		"itemId": 3,
+		"lonlat": "184742497409",
+		"name": "Melouny z Těrlicka",
+		"comment": "Místní pěstitel se zaměřuje na kvalitu, nikoli velký objem."
+	},
+	{
+		"itemId": 3,
+		"lonlat": "161277499864",
+		"name": "Statek Malejov",
+		"comment": "Farma je v Janovičkách u Zámrsku; Vysoké Mýto - Zámrsk je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 3,
+		"lonlat": "182907490846",
+		"name": "Martinove Sady",
+		"comment": "Melouny pěstují v Horenické Hôrce; Lednické Rovne - Medné je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 3,
+		"lonlat": "178741478080",
+		"name": "Farma Bagin",
+		"comment": "Melouny pěstuje v okolí Zemianské Olče."
+	},
+	{
+		"itemId": 3,
+		"lonlat": "185105478499",
+		"name": "Imrich Barus",
+		"comment": "Pěstitel v Gbelcích uvádí melounový pozemek o rozloze přibližně 1,6 ha."
+	},
+	{
+		"itemId": 3,
+		"lonlat": "185931486934",
+		"name": "Lehotské Melóny"
+	},
+	{
+		"itemId": 4,
+		"lonlat": "148591500738",
+		"name": "Sady Tuchoraz",
+		"comment": "Přibližně 300 ha intenzivních jabloňových sadů jižně od Českého Brodu."
+	},
+	{
+		"itemId": 4,
+		"lonlat": "126799496746",
+		"name": "Kolowratovy sady",
+		"comment": "Sady jsou ve Velkých Dvorcích u Přimdy; stanice Přimda je nejbližší použitelná."
+	},
+	{
+		"itemId": 4,
+		"lonlat": "134999496736",
+		"name": "Sady Nebílovy",
+		"comment": "Sady u Nebílov; Šťáhlavy je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 4,
+		"lonlat": "182781479906",
+		"name": "Emilove Sady"
+	},
+	{
+		"itemId": 4,
+		"lonlat": "173280494668",
+		"name": "SAD Cítov",
+		"comment": "Sady leží u Daminěvsi a Cítova."
+	},
+	{
+		"itemId": 4,
+		"lonlat": "177402485470",
+		"name": "Plantex Veselé"
+	},
+	{
+		"itemId": 4,
+		"lonlat": "177459485757",
+		"name": "Plantex Borovce"
+	},
+	{
+		"itemId": 4,
+		"lonlat": "177407485627",
+		"name": "Plantex Rakovice"
+	},
+	{
+		"itemId": 5,
+		"lonlat": "173280494668",
+		"name": "SAD Cítov",
+		"comment": "Velký ovocnářský podnik u Daminěvsi; patří k významným pěstitelům třešní."
+	},
+	{
+		"itemId": 5,
+		"lonlat": "156983501735",
+		"name": "ZD Libčany",
+		"comment": "Družstvo pěstuje třešně na přibližně 21 ha; stanice Lhota pod Libčany leží u sadů."
+	},
+	{
+		"itemId": 5,
+		"lonlat": "134999496736",
+		"name": "Sady Nebílovy",
+		"comment": "Sady u Nebílov; Šťáhlavy je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 5,
+		"lonlat": "126799496746",
+		"name": "Kolowratovy sady",
+		"comment": "Sady jsou ve Velkých Dvorcích u Přimdy; stanice Přimda je nejbližší použitelná."
+	},
+	{
+		"itemId": 5,
+		"lonlat": "182781479906",
+		"name": "Emilove Sady"
+	},
+	{
+		"itemId": 5,
+		"lonlat": "177459485757",
+		"name": "Plantex Borovce"
+	},
+	{
+		"itemId": 5,
+		"lonlat": "177402485470",
+		"name": "Plantex Veselé"
+	},
+	{
+		"itemId": 5,
+		"lonlat": "177407485627",
+		"name": "Plantex Rakovice"
+	},
+	{
+		"itemId": 6,
+		"lonlat": "177459485757",
+		"name": "Plantex Borovce",
+		"comment": "Plantex uvádí přibližně 33 ha jahodových polí v okolí Borovců a Bučan."
+	},
+	{
+		"itemId": 6,
+		"lonlat": "185105478499",
+		"name": "Farma Beri",
+		"comment": "Skleníková jahodárna je v Brutech; Gbelce je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 6,
+		"lonlat": "173280494668",
+		"name": "Farma Vraňany",
+		"comment": "Jahody se pěstují ve Vraňanech; Cítov je nejbližší použitelná stanice v datech hry."
+	},
+	{
+		"itemId": 6,
+		"lonlat": "144847500120",
+		"name": "Jahody Kunratice"
+	},
+	{
+		"itemId": 6,
+		"lonlat": "174635491079",
+		"name": "Jahodárna Huštěnovice",
+		"comment": "Jahodárna obhospodařuje přibližně 3 ha polí."
+	},
+	{
+		"itemId": 6,
+		"lonlat": "140783491204",
+		"name": "Jahody Bavorov"
+	},
+	{
+		"itemId": 6,
+		"lonlat": "162855498434",
+		"name": "Farma Drahoš",
+		"comment": "Farma je v Dolním Újezdě u Litomyšle; Litomyšl - Osík je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 6,
+		"lonlat": "161277499864",
+		"name": "Statek Malejov",
+		"comment": "Farma je v Janovičkách u Zámrsku; Vysoké Mýto - Zámrsk je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 7,
+		"lonlat": "155197497126",
+		"name": "ZOD Kámen",
+		"comment": "Družstvo pěstuje brambory přibližně na 180 až 200 ha."
+	},
+	{
+		"itemId": 7,
+		"lonlat": "173968482194",
+		"name": "AGROMAČAJ",
+		"comment": "Velký zemědělský podnik v Kráľové pri Senci; Senec - Hl.S. je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 7,
+		"lonlat": "152268494301",
+		"name": "Chuchel brambory",
+		"comment": "Pěstitel sadbových i konzumních brambor v okolí Pelhřimova."
+	},
+	{
+		"itemId": 7,
+		"lonlat": "161110493883",
+		"name": "Farma Nevrkla"
+	},
+	{
+		"itemId": 7,
+		"lonlat": "182783496555",
+		"name": "Chlebovické brambory"
+	},
+	{
+		"itemId": 7,
+		"lonlat": "162855498434",
+		"name": "Farma Drahoš",
+		"comment": "Farma v Dolním Újezdě u Litomyšle; Litomyšl - Osík je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 7,
+		"lonlat": "161277499864",
+		"name": "Statek Malejov",
+		"comment": "Farma je v Janovičkách u Zámrsku; Vysoké Mýto - Zámrsk je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 7,
+		"lonlat": "179482483695",
+		"name": "Farma Svetlov",
+		"comment": "Farma v Alekšincích pěstuje a prodává vlastní rané brambory."
+	},
+	{
+		"itemId": 8,
+		"lonlat": "184274498986",
+		"name": "Farma Bezdínek",
+		"comment": "Velkoplošný skleníkový provoz v Dolní Lutyni pěstuje okurky a rajčata."
+	},
+	{
+		"itemId": 8,
+		"lonlat": "187598487308",
+		"name": "Farma Handlová"
+	},
+	{
+		"itemId": 8,
+		"lonlat": "180833483094",
+		"name": "Epic Farm Nitra",
+		"comment": "Ekologický skleníkový pěstitel salátových i nakládacích okurek."
+	},
+	{
+		"itemId": 8,
+		"lonlat": "173280494668",
+		"name": "Farma Vraňany",
+		"comment": "Okurky pěstují ve Vraňanech; Cítov je nejbližší použitelná stanice v datech hry."
+	},
+	{
+		"itemId": 8,
+		"lonlat": "161277499864",
+		"name": "Statek Malejov",
+		"comment": "Farma je v Janovičkách u Zámrsku; Vysoké Mýto - Zámrsk je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 8,
+		"lonlat": "162855498434",
+		"name": "Klička Osík",
+		"comment": "Pěstitel nakládacích okurek v Osíku; Litomyšl - Osík je nejbližší použitelná stanice."
+	},
+	{
+		"itemId": 8,
+		"lonlat": "179482483695",
+		"name": "Farma Svetlov",
+		"comment": "Farma v Alekšincích pěstuje také nakládací okurky."
+	}
+]

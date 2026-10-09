@@ -170,14 +170,72 @@ function assignPsSystemIDs(timetable, systems) {
     });
 }
 
+function assingPsSystemServedStations(timetable, systems){
+    for (const systemProperty of ["psSystemID", "pxSystemID"]) {
+        timetable.lines.forEach(line => {
+            if (line.type == PS || line.type == PX){
+                return;
+            }
+            let systemFound = null;
+            let systemsChecked = new Set([]);
+            let arrSystemsChecked = new Set([]);
+            line.stops.forEach((stop, index) => {
+                let stat = timetable.stations[stop.sid];
+                let system = stat[systemProperty];
+                if (index > 0 && system != systemFound && system != undefined){
+                    arrSystemsChecked.add(system);
+                }
+                if (system == undefined){
+                    if (systemFound != null){
+                        systemsChecked.add(systemFound)
+                        systemFound = null;
+                    }
+                    return;
+                }
+                if (systemFound != null && system != systemFound){
+                    systemsChecked.add(systemFound)
+                }
+                systemFound = system
+            })
+            if (systemFound != null) {
+                systemsChecked.add(systemFound);
+            }
+            systemsChecked.forEach((systemID) => {
+                let system = systems[systemID];
+                if (!system["depServedLines"]){
+                    system["depServedLines"] = new Set([])
+                }
+                system["depServedLines"].add(line.id);
+            })
+            arrSystemsChecked.forEach((systemID) => {
+                let system = systems[systemID];
+                if (!system["arrServedLines"]){
+                    system["arrServedLines"] = new Set([])
+                }
+                system["arrServedLines"].add(line.id);
+            })
+        })
+    }
+    systems.forEach(system => {
+        system.depServedLines = [...(system.depServedLines || [])].sort(
+            (first, second) => first - second
+        );
+        system.arrServedLines = [...(system.arrServedLines || [])].sort(
+            (first, second) => first - second
+        );
+    });
+}
+
 function writePsSystems() {
     const timetable = loadTimetable();
     const systems = generatePsSystems(timetable);
+    assignPsSystemIDs(timetable, systems);
+    assingPsSystemServedStations(timetable, systems);
     const json = JSON.stringify(systems, null, 2);
     fs.writeFileSync(JSON_OUTPUT_PATH, json + "\n", "utf8");
     fs.writeFileSync(
         JS_OUTPUT_PATH,
-        "const psSystems = " + JSON.stringify(systems) + ";\n",
+        "export const psSystems = " + JSON.stringify(systems) + ";\n",
         "utf8"
     );
     const psCount = systems.filter(system => system.type === PS).length;
@@ -186,7 +244,7 @@ function writePsSystems() {
     return systems;
 }
 
-export { assignPsSystemIDs, generatePsSystems, writePsSystems };
+export { assignPsSystemIDs, generatePsSystems, writePsSystems, assingPsSystemServedStations };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
     writePsSystems();

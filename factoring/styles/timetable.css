@@ -386,3 +386,11 @@
     display: none;
 }
 
+/* Distinguish Ps systems from individual station destinations. */
+#_destinations option[value^="ps"] {
+    background-color: #2e3870 !important;
+}
+
+.blueish_background {
+    background-color: #2e3870 !important;
+}

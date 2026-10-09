@@ -13,6 +13,7 @@
         <p class="description">
             Vyberte výchozí Ps/Px systém nebo samostatnou stanici.
             Ostatní systémy budou seřazeny podle zvolených pravidel.
+            Ps/Px systémy se stejným názvem se zobrazují společně.
         </p>
 
         <section class="selection-panel">
@@ -70,13 +71,28 @@
                     <option value="descending">Od nejvyššího</option>
                 </select>
             </div>
+            <div class="filter-field">
+                <label for="_resultlimit">Zobrazit prvních X výsledků dle řazení</label>
+                <input id="_resultlimit" type="number" min="1" step="1" placeholder="Všechny výsledky">
+            </div>
             <fieldset class="train-type-filter">
                 <legend>Započítané typy vlaků</legend>
                 <div id="_traintypeoptions" class="train-type-options"></div>
             </fieldset>
+            <fieldset class="train-type-filter">
+                <legend>Systém musí obsluhovat všichni vybraní dopravci</legend>
+                <div id="_requiredcompanies" class="train-type-options"></div>
+            </fieldset>
+            <fieldset class="train-type-filter">
+                <legend>Systém nesmí obsluhovat žádný z vybraných dopravců</legend>
+                <div id="_excludedcompanies" class="train-type-options"></div>
+            </fieldset>
         </section>
 
         <div id="_overviewstatus" role="status"></div>
+        <button id="_copyresults" type="button" disabled>KOPÍROVAT ZOBRAZENÉ VÝSLEDKY</button>
+        <div id="_copystatus" role="status"></div>
+        <textarea id="_copyfallback" aria-label="Výsledky k ručnímu zkopírování" rows="12" readonly hidden></textarea>
         <section id="_overviewresults" aria-live="polite"></section>
     </main>
 </body>

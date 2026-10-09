@@ -168,13 +168,23 @@ function buildRaptorPath(journey) {
 }
 
 function findPath(startstationID, endstationID, time=-1) {
+    console.log("finding path to", endstationID)
     if (time === -1) time = app.getCurrentTimeInSeconds();
 
     startstationID = Number(startstationID);
-    endstationID = Number(endstationID);
-    if (startstationID === endstationID) return [];
-    if (!data.timetable.stations[startstationID] || !data.timetable.stations[endstationID]) return;
+    let searchingForSystem = false;
+    if (String(endstationID).startsWith("Ps")){
+        endstationID = Number(String(endstationID).substring(2));
+        searchingForSystem = true;
+    }
+    else{
+        endstationID = Number(endstationID);
+    }
+    let statPssystem = data.timetable.stations[startstationID].psSystemID;
+    if (startstationID === endstationID || (searchingForSystem && statPssystem == endstationID)) return [];
+    if (!data.timetable.stations[startstationID] || (!data.timetable.stations[endstationID] && !searchingForSystem)) return;
 
+    console.log(endstationID, searchingForSystem)
     const {
         routesByStation,
         isTransferStation,
@@ -188,6 +198,8 @@ function findPath(startstationID, endstationID, time=-1) {
 
     let previousJourney = new Array(stationCount).fill(null);
     let markedStations = new Set([startstationID]);
+    let bestTargetArrival = searchingForSystem ? Infinity : previousArrival[endstationID];
+    let bestTargetStationID = searchingForSystem ? null : endstationID;
 
     for (let round = 0; round < stationCount && markedStations.size > 0; round++) {
         const routesToScan = new Set();
@@ -231,6 +243,14 @@ function findPath(startstationID, endstationID, time=-1) {
                             }
                         };
                         improvedStations.add(stop.sid);
+
+                        const isTarget = searchingForSystem
+                            ? data.timetable.stations[stop.sid].psSystemID === endstationID
+                            : stop.sid === endstationID;
+                        if (isTarget && arrival < bestTargetArrival) {
+                            bestTargetArrival = arrival;
+                            bestTargetStationID = stop.sid;
+                        }
                     }
                 });
 
@@ -265,15 +285,15 @@ function findPath(startstationID, endstationID, time=-1) {
 
         const nextMarkedStations = new Set();
         improvedStations.forEach(stationID => {
-            if (stationID !== endstationID
+            let stationPsSystem = data.timetable.stations[stationID].psSystemID;
+            if (((stationID !== endstationID && !searchingForSystem) || (stationPsSystem !== endstationID && searchingForSystem))
                 && isTransferStation[stationID]
-                && currentArrival[stationID] < currentArrival[endstationID]) {
+                && currentArrival[stationID] < bestTargetArrival) {
                 nextMarkedStations.add(stationID);
             }
         });
-        if (currentArrival[endstationID] < previousArrival[endstationID]
-            && nextMarkedStations.size === 0) {
-            return buildRaptorPath(currentJourney[endstationID]);
+        if (Number.isFinite(bestTargetArrival) && nextMarkedStations.size === 0) {
+            return buildRaptorPath(currentJourney[bestTargetStationID]);
         }
 
         previousArrival = currentArrival;
@@ -281,8 +301,8 @@ function findPath(startstationID, endstationID, time=-1) {
         markedStations = nextMarkedStations;
     }
 
-    if (Number.isFinite(previousArrival[endstationID])) {
-        return buildRaptorPath(previousJourney[endstationID]);
+    if (Number.isFinite(bestTargetArrival)) {
+        return buildRaptorPath(previousJourney[bestTargetStationID]);
     }
 }
 
@@ -404,10 +424,12 @@ function print(){
         + " ("+String(waitPercentage)+"%)";
     let speed = totaldist/(timeelapsed/3600);
     _idosstatsspeed.innerText = String(Math.round(speed))+"km/h";
-    const straightLineDistance = getStraightLineDistance(locations[0], locations[1]);
-    _idosstatstruedist.innerText = "Přímo: "+String(Math.round(straightLineDistance))+"km";
-    const straightLineSpeed = straightLineDistance/(timeelapsed/3600);
-    _idosstatstruespeed.innerText = "Přímo: "+String(Math.round(straightLineSpeed))+"km/h";
+    if (!String(locations[1]).startsWith("Ps")){
+        const straightLineDistance = getStraightLineDistance(locations[0], locations[1]);
+        _idosstatstruedist.innerText = "Přímo: "+String(Math.round(straightLineDistance))+"km";
+        const straightLineSpeed = straightLineDistance/(timeelapsed/3600);
+        _idosstatstruespeed.innerText = "Přímo: "+String(Math.round(straightLineSpeed))+"km/h";
+    }
 }
 
 function switchLocations(){

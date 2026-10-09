@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #121722; color: #eef2fa; font: 16px system-ui, sans-serif; }
+main { max-width: 1000px; margin: auto; padding: 24px; }
+p { color: #b8c5d9; line-height: 1.5; }
+article { background: #202a3a; border: 1px solid #39465c; border-radius: 10px; margin: 16px 0; padding: 20px; }
+.summary { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+h2 { margin: 0; min-width: 70px; }
+.balance { font-size: 1.5rem; font-weight: bold; }
+.options, form { display: flex; align-items: end; flex-wrap: wrap; gap: 10px; }
+.options { border-top: 1px solid #39465c; margin-top: 18px; padding-top: 18px; justify-content: space-between; }
+label { display: grid; gap: 6px; color: #b8c5d9; font-size: .85rem; }
+input, button { font: inherit; border-radius: 6px; padding: 10px; border: 1px solid #607089; }
+input { width: 170px; max-width: 100%; background: #141c29; color: white; }
+button { background: #3467a9; color: white; cursor: pointer; }
+button[value="spend"] { background: #914449; }
+button:disabled { opacity: .5; cursor: wait; }
+#status { min-height: 24px; color: #94e3b1; }
+#status.error { color: #ffb3ae; }

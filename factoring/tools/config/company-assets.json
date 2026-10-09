@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "timezone": "Europe/Prague",
+  "lastEarningsDate": "2026-10-07",
+  "companies": {
+    "PR": {
+      "money": 10000000,
+      "dailyEarnings": 300000
+    },
+    "VR": {
+      "money": 9500000,
+      "dailyEarnings": 320000
+    },
+    "VELA": {
+      "money": 9250000,
+      "dailyEarnings": 420000
+    },
+    "MtL": {
+      "money": 10000000,
+      "dailyEarnings": 350000
+    },
+    "BEX": {
+      "money": 10000000,
+      "dailyEarnings": 1000000
+    },
+    "CSA": {
+      "money": 10000000,
+      "dailyEarnings": 800000
+    }
+  }
+}

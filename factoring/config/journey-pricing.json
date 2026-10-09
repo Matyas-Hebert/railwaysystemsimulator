@@ -4,7 +4,8 @@
     "price_per_km": 1.5,
     "auto_board_price": 10,
     "auto_leave_price": 10,
-    "bike_price": 40
+    "bike_price": 40,
+    "company_type": 0
   },
   "train_types": [
     {
@@ -91,8 +92,12 @@
     }
   ],
   "companies": {
-    "ZSSK": {},
-    "CRPD": {},
+    "ZSSK": {
+      "company_type": 0
+    },
+    "CRPD": {
+      "company_type": 2
+    },
     "CSA": {
       "train_types": {
         "Ps": {
@@ -127,12 +132,15 @@
           "auto_leave_price": 160,
           "must_auto_ride": true
         }
-      }
+      },
+      "company_type": 0
     },
     "ČD": {
       "auto_board_price": 20,
       "auto_leave_price": 20,
-      "Ps": {
+      "company_type": 0,
+      "train_types": {
+        "Ps": {
           "auto_board_price": 5,
           "price_per_km": 0.4
         },
@@ -166,20 +174,46 @@
         "NJ": {
           "price_per_km": 1.2
         }
+      }
     },
-    "DPB": {},
-    "DPHnM": {},
-    "DPKV": {},
-    "DPLM": {},
-    "DPMB": {},
-    "DPMBB": {},
-    "DPMCB": {},
-    "DPMFM": {},
-    "DPMHK": {},
-    "DPMJ": {},
-    "DPMK": {},
-    "DPMO": {},
+    "DPB": {
+      "company_type": 2
+    },
+    "DPHnM": {
+      "company_type": 2
+    },
+    "DPKV": {
+      "company_type": 2
+    },
+    "DPLM": {
+      "company_type": 2
+    },
+    "DPMB": {
+      "company_type": 2
+    },
+    "DPMBB": {
+      "company_type": 2
+    },
+    "DPMCB": {
+      "company_type": 2
+    },
+    "DPMFM": {
+      "company_type": 2
+    },
+    "DPMHK": {
+      "company_type": 2
+    },
+    "DPMJ": {
+      "company_type": 2
+    },
+    "DPMK": {
+      "company_type": 2
+    },
+    "DPMO": {
+      "company_type": 2
+    },
     "DPMP": {
+      "company_type": 2,
       "train_types": {
         "Ps": {
           "price_per_km": 0.5,
@@ -207,12 +241,23 @@
         }
       }
     },
-    "DPMŽ": {},
-    "DPNisa": {},
-    "DPO": {},
-    "DPPr": {},
-    "DPSaS": {},
+    "DPMŽ": {
+      "company_type": 2
+    },
+    "DPNisa": {
+      "company_type": 2
+    },
+    "DPO": {
+      "company_type": 2
+    },
+    "DPPr": {
+      "company_type": 2
+    },
+    "DPSaS": {
+      "company_type": 2
+    },
     "DPMZaO": {
+      "company_type": 2,
       "Ps": {
           "price_per_km": 0.5,
           "auto_board_price": 7,
@@ -226,14 +271,18 @@
           "must_auto_ride": true
         }
     },
-    "MHDT": {},
+    "MHDT": {
+      "company_type": 2
+    },
     "MÁV": {
+      "company_type": 0,
       "must_auto_ride": true,
       "price_per_km": 0.1,
       "auto_board_price": 5,
       "auto_leave_price": 5
     },
     "MtL": {
+      "company_type": 3,
       "train_types": {
         "Ps": {
           "price_per_km": 0.3,
@@ -260,12 +309,14 @@
       }
     },
     "pA2Z": {
+      "company_type": 1,
       "must_auto_ride": false,
       "price_per_km": 0.25,
       "auto_board_price": 20,
       "auto_leave_price": 20
     },
     "pDMD": {
+      "company_type": 3,
       "must_auto_ride": false,
       "price_per_km": 0.3,
       "train_types": {
@@ -290,6 +341,7 @@
       "auto_leave_price": 10
     },
     "pBEX": {
+      "company_type": 1,
       "must_auto_ride": false,
       "price_per_km": 0.55,
       "train_types": {
@@ -348,6 +400,7 @@
       "auto_leave_price": 4
     },
     "pPR": {
+      "company_type": 1,
       "must_auto_ride": false,
       "price_per_km": 0.3,
       "train_types": {
@@ -366,6 +419,7 @@
       "auto_leave_price": 10
     },
     "pVR": {
+      "company_type": 1,
       "must_auto_ride": false,
       "price_per_km": 0.6,
       "train_types": {
@@ -379,6 +433,7 @@
       "auto_leave_price": 8
     },
     "pVELA": {
+      "company_type": 1,
       "must_auto_ride": false,
       "price_per_km": 0.65,
       "auto_board_price": 10,
@@ -443,6 +498,7 @@
       }
     },
     "PPS": {
+      "company_type": 4,
       "must_auto_ride": false,
       "price_per_km": 0.6,
       "train_types": {
@@ -470,11 +526,93 @@
       "auto_board_price": 10,
       "auto_leave_price": 10
     },
-    "PID": {},
-    "PKP": {},
-    "PMDP": {},
-    "UZ": {},
+    "PID": {
+      "company_type": 2
+    },
+    "PKP": {
+      "company_type": 0
+    },
+    "PMDP": {
+      "company_type": 2
+    },
+    "pVDV": {
+      "company_type": 1,
+      "auto_board_price": 8,
+      "auto_leave_price": 8,
+      "Ps": {
+          "auto_board_price": 5,
+          "price_per_km": 0.4
+      },
+      "Px": {
+        "auto_board_price": 5,
+        "price_per_km": 0.4
+      },
+      "Os": {
+        "price_per_km": 0.5
+      },
+      "Ox": {
+        "price_per_km": 0.5
+      },
+      "Sp": {
+        "price_per_km": 0.5
+      },
+      "R": {
+        "price_per_km": 0.5
+      },
+      "Sh": {
+        "price_per_km": 0.5
+      },
+      "IC": {
+        "price_per_km": 1
+      },
+      "EC": {
+        "price_per_km": 1
+      },
+      "NJ": {
+        "price_per_km": 1
+      }
+  },
+  "SMOM": {
+    "company_type": 4,
+    "auto_board_price": 10,
+    "auto_leave_price": 10,
+    "Ps": {
+        "auto_board_price": 5,
+        "price_per_km": 0.5
+      },
+      "Px": {
+        "auto_board_price": 5,
+        "price_per_km": 0.5
+      },
+      "Os": {
+        "auto_board_price": 5,
+        "price_per_km": 0.5
+      },
+      "Ox": {
+        "auto_board_price": 5,
+        "price_per_km": 0.5
+      },
+      "Sp": {
+        "price_per_km": 0.6
+      },
+      "R": {
+        "price_per_km": 0.6
+      },
+      "Sh": {
+        "price_per_km": 0.7
+      },
+      "IC": {
+        "price_per_km": 0.8
+      },
+      "EC": {
+        "price_per_km": 0.8
+      }
+    },
+    "UZ": {
+      "company_type": 0
+    },
     "VRT": {
+      "company_type": 0,
       "train_types": {
         "SC": {
           "auto_board_price": 60,

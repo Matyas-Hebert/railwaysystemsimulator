@@ -10,6 +10,7 @@ let ticketSelectionOpen = false;
 
 const filters = {
     departures: true,
+    station: true,
     types: Array(14).fill(true),
     statid: -1,
     ticketDestinationStatId: -1

@@ -89,6 +89,34 @@ button:hover {
     color: #ff8d8d;
 }
 
+.copy-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+#_copyresults:disabled {
+    border-color: #555;
+    background: #444;
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+#_copystatus {
+    min-height: 1.5rem;
+    color: #cfffad;
+}
+
+#_copyfallback {
+    width: 100%;
+    margin-bottom: 0.8rem;
+    background: #fff;
+    color: #111;
+    font: inherit;
+}
+
 #_linefinderresults {
     display: grid;
     gap: 0.8rem;

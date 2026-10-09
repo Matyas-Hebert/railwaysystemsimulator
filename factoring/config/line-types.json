@@ -199,7 +199,7 @@
     "startingDelayMeanSeconds": 100,
     "cancellationProbabilityPerStop": 0.0023,
     "maxSpeedKmh": 220,
-    "accelerationKmhPerHourSquared": 3000,
+    "accelerationKmhPerHourSquared": 3900,
     "delayModel": {
       "randomOffset": 0.1,
       "randomScale": 0.9090909090909091,
@@ -226,7 +226,7 @@
     "startingDelayMeanSeconds": 100,
     "cancellationProbabilityPerStop": 0.0023,
     "maxSpeedKmh": 240,
-    "accelerationKmhPerHourSquared": 2500,
+    "accelerationKmhPerHourSquared": 3250,
     "delayModel": {
       "randomOffset": 0.1,
       "randomScale": 0.9090909090909091,

@@ -8,7 +8,7 @@ import * as constants from "./constants.js";
 import * as ta from "./timetable-analysis.js"
 import * as renderTimer from "./render-timer.js";
 
-    const APP_VERSION = "1.4.1.13";
+    const APP_VERSION = "1.4.2.4";
 
     function renderMoney() {
         const moneyDisplay = document.querySelector("#_money");
@@ -96,6 +96,7 @@ import * as renderTimer from "./render-timer.js";
     }
 
     function resetGame() {
+        runtime.getGameState().setSleepStatus({ phase: "awake" });
         runtime.getGameState().setMoney(0);
         runtime.getGameState().setTimeState(0, 1);
         runtime.getGameState().setSettings({ developer: false, autoUpdatesPaused: false });

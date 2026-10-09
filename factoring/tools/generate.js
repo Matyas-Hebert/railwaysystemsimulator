@@ -6,11 +6,12 @@ import path from 'node:path';
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import { generateDistrictBorders } from './generate-district-borders.js';
-import { assignPsSystemIDs, generatePsSystems } from './generate-ps-systems.js';
+import { assignPsSystemIDs, generatePsSystems, assingPsSystemServedStations } from './generate-ps-systems.js';
 import { assignStationImportance } from './generate-station-importance.js';
 import { dataOperators } from '../generated/config.js';
 import * as constants from "../src/constants.js";
 import { Param } from 'drizzle-orm';
+import { exit } from 'node:process';
 let PS, PX, OS, OX, SP, R, SH, IC, EC, NJ, AR, AJ, PAR, SC;
 
 let lineTypeConfig;
@@ -797,6 +798,29 @@ function assignStationCountries(stations, districtBorders) {
             );
         }
         station.country = districtCountry;
+        if (station.company == "Undetermined"){
+            if (station.country == "CZ"){
+                station.company = "ČD"
+            }
+            if (station.country == "SK"){
+                station.company = "ZSSK"
+            }
+            if (station.country == "UA"){
+                station.company = "UZ"
+            }
+            if (station.country == "PL"){
+                station.company = "PKP"
+            }
+            if (station.country == "HU"){
+                station.company = "MÁV"
+            }
+            if (station.country == "AT"){
+                station.company = "OEBB"
+            }
+            if (station.country == "DE"){
+                station.company = "DB"
+            }
+        }
     });
 }
 
@@ -814,6 +838,12 @@ async function generateTimeTables() {
     );
     const goods = JSON.parse(
         await fs.readFile(path.join(__dirname, "../config/goods.json"), "utf8") 
+    );
+    const items = JSON.parse(
+        await fs.readFile(path.join(__dirname, "../config/items.json"), "utf8")
+    );
+    const factories = JSON.parse(
+        await fs.readFile(path.join(__dirname, "../config/factories.json"), "utf8")
     );
     const delayReasons = JSON.parse(
         await fs.readFile(path.join(__dirname, "../config/delay-reasons.json"), "utf8")
@@ -1022,6 +1052,10 @@ async function generateTimeTables() {
 
     const psSystems = generatePsSystems(timetable);
     assignPsSystemIDs(timetable, psSystems);
+    assingPsSystemServedStations(timetable, psSystems);
+    psSystems.forEach((system, sysid) => {
+        system.id = sysid;
+    })
 
     //console.log(JSON.stringify(timetable, null, "\t"));
     const trainTypeIds = Object.fromEntries(
@@ -1072,6 +1106,10 @@ async function generateTimeTables() {
             JSON.stringify(psSystems, null, 2) + "\n"),
         fs.writeFile("factoring/generated/ps-systems.js",
             "export const psSystems = " + JSON.stringify(psSystems) + ";\n"),
+        fs.writeFile("factoring/generated/items.js",
+            "export const items = " + JSON.stringify(items) + ";\n"),
+        fs.writeFile("factoring/generated/factories.js",
+            "export const factories = " + JSON.stringify(factories) + ";\n"),
         fs.writeFile("factoring/generated/config.js", browserConfig)
     ]);
 

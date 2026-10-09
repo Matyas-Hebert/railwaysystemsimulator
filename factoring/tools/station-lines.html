@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linky stanice a systému</title>
+    <link rel="stylesheet" href="ps-system-overview.css">
+    <script type="module" src="station-lines.js"></script>
+</head>
+<body><main>
+    <h1>Linky stanice a systému</h1>
+    <p class="description">Všechny linky zastavující ve vybrané stanici nebo systému, včetně Ps/Px. Každá linka je uvedena pouze v jednom směru. Stejnojmenné Ps/Px systémy jsou sloučeny.</p>
+    <form id="_selection" class="selection-panel">
+        <label for="_sourcevalue">Stanice nebo systém</label>
+        <select id="_sourcetype" aria-label="Typ výběru"><option value="station">Stanice</option><option value="system">Ps/Px systém</option></select>
+        <input id="_sourcevalue" list="_sourceoptions" autocomplete="off" required>
+        <datalist id="_sourceoptions"></datalist>
+        <button type="submit">ZOBRAZIT LINKY</button>
+    </form>
+    <section class="filter-panel">
+        <fieldset class="train-type-filter"><legend>Typy vlaků</legend><div id="_traintypeoptions" class="train-type-options"></div></fieldset>
+        <button id="_alltypes" type="button">VYBRAT VŠE</button>
+        <button id="_notypes" type="button">ZRUŠIT VÝBĚR</button>
+    </section>
+    <div id="_overviewstatus" role="status">Vyberte stanici nebo systém.</div>
+    <section id="_overviewresults" aria-live="polite"></section>
+</main></body>
+</html>

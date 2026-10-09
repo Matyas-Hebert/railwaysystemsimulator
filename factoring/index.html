@@ -11,10 +11,12 @@
     <link href="styles/log.css" rel="stylesheet" />
     <link href="styles/foodora.css" rel="stylesheet" />
     <link href="styles/collection.css" rel="stylesheet" />
+    <link href="styles/sleeping.css" rel="stylesheet" />
     <link href="styles/map.css" rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
+    <div id="_sleepoverlay" hidden><div><p id="_sleepmessage" role="status"></p><button id="_wakebutton" type="button" hidden>Probudit se</button></div></div>
     <div id="_start">
         <div class="idossearch">
             <input id="_startstart" type="text" placeholder="Zadejte stanici...">
@@ -28,6 +30,7 @@
             <div id="_money">499K,-</div>
             <div id="_energy">⚡75%</div>
             <div class="connection-control">
+                <button id="_sleepbutton" type="button" aria-label="Jít spát" title="Jít spát">☀</button>
                 <div id="_wifi" class="wifi" aria-label="Stav připojení"></div>
                 <div id="_operatorselection" class="operator-selection" hidden></div>
             </div>
@@ -143,6 +146,10 @@
         </div>
         <div id="_section0">
             <div class="filters">
+                <div id="_stationsystemfilters" class="filters1">
+                    <div id="_station" class="selected">Stanice</div>
+                    <div id="_system" class="unselected">Systém</div>
+                </div>
                 <div class="filters1">
                     <div id="_arrivals" class="unselected">Příjezdy</div>
                     <div id="_departures" class="selected">Odjezdy</div>

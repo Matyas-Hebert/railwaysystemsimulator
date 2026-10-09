@@ -155,7 +155,7 @@ function createReport(timetable, allImportance, importanceWithoutPsOs) {
             : rankDifference < 0
                 ? `down ${Math.abs(rankDifference)}`
                 : "unchanged";
-        return `${String(index + 1).padStart(5)}. ${station.name} [${district}] | ID: ${stationID}\n       all lines: ${all.toFixed(8)} | without Ps/Os: ${without.toFixed(8)} | without Ps/Os rank: ${withoutRanks[stationID]} | movement: ${rankMovement}`;
+        return `${String(index + 1).padStart(5)}. ${station.name} [${station.company}] [${district}] | ID: ${stationID}\n       all lines: ${all.toFixed(8)} | without Ps/Os: ${without.toFixed(8)} | without Ps/Os rank: ${withoutRanks[stationID]} | movement: ${rankMovement}`;
     });
     return [...header, ...rows, ""].join("\n");
 }

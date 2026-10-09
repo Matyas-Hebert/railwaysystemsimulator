@@ -1,3 +1,4 @@
+import * as energy from "./energy.js";
 import * as delays from "./delays.js";
 import * as journeyPricing from "./journey-pricing.js";
 import * as settings from "./settings.js";
@@ -156,6 +157,8 @@ function toggle(clickedrow, stopsdata, conn = null, allowAutoBoard = false){
         const line = data.timetable.lines[conn.lineID];
         const pricing = journeyPricing.getLineConfig(conn.lineID);
         const normalizedConnection = app.normalizeAutoBoardConnection(conn);
+        const ticketStops = stopsdata.filter(stop =>
+            !Number.isInteger(stop.stopIndex) || stop.stopIndex > conn.stopIndex);
         const destinationSelect = document.createElement("select");
         destinationSelect.className = "ticket-destination-select";
         destinationSelect.setAttribute("aria-label", "Cílová stanice jízdenky");
@@ -165,14 +168,14 @@ function toggle(clickedrow, stopsdata, conn = null, allowAutoBoard = false){
         placeholder.textContent = "VYBERTE CÍLOVOU STANICI";
         destinationSelect.appendChild(placeholder);
 
-        stopsdata.forEach(stopdata => {
+        ticketStops.forEach(stopdata => {
             const option = document.createElement("option");
             option.value = String(stopdata.id);
             option.textContent = stopdata.station;
             destinationSelect.appendChild(option);
         });
 
-        const selectedDestinationExists = stopsdata.some(
+        const selectedDestinationExists = ticketStops.some(
             stopdata => stopdata.id == runtime.getFilters().ticketDestinationStatId
         );
         destinationSelect.value = selectedDestinationExists
@@ -294,7 +297,9 @@ function toggle(clickedrow, stopsdata, conn = null, allowAutoBoard = false){
         c3.innerText = stopdata.dep;
         //c4.innerText = stopdata.dist;
 
-        if (stopdata.id == runtime.getFilters().statid){
+        let showred = String(runtime.getFilters().statid).startsWith("Ps:") ? data.timetable.stations[stopdata.id]?.psSystemID == Number(runtime.getFilters().statid.slice(3)) : stopdata.id == runtime.getFilters().statid;
+
+        if (showred){
             c1.className = "delayed";
         }
 
@@ -489,6 +494,8 @@ function print(table=_information, conns=runtime.getConnectionStructure(), check
         row.cells[1].innerHTML = "VYSTOUPIT";
         row.cells[1].style.backgroundColor = "#861313";
         row.cells[1].onclick = function(){
+            energy.updateEnergy();
+            if (runtime.getGameState().getSleepStatus().phase === "asleep") return;
             runtime.getGameState().updateCurrentPosition({
                 transporttype: constants.TRANSPORT_TYPE.STATION,
                 statID: delay.station,

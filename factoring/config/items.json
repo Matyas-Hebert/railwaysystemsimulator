@@ -1,0 +1,38 @@
+[
+    {
+        "id": 0,
+        "name": "pivo"
+    },
+    {
+        "id": 1,
+        "name": "rohlík"
+    },
+    {
+        "id": 2,
+        "name": "jogurt"
+    },
+    {
+        "id": 3,
+        "name": "meloun"
+    },
+    {
+        "id": 4,
+        "name": "jablko"
+    },
+    {
+        "id": 5,
+        "name": "třešně"
+    },
+    {
+        "id": 6,
+        "name": "jahoda"
+    },
+    {
+        "id": 7,
+        "name": "brambory"
+    },
+    {
+        "id": 8,
+        "name": "okurka"
+    }
+]

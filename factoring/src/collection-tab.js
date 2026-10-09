@@ -14,6 +14,7 @@ import * as constants from "./constants.js";
         selectedDistrict: null,
         selectedCountry: null,
         districtSort: "alphabetical",
+        selectedCompanyType: null,
         selectedCompany: null,
         selectedTrainType: null,
         lineFilter: "all",
@@ -92,6 +93,14 @@ import * as constants from "./constants.js";
         render();
     }
 
+    function selectCompanyType(companyType) {
+        state.selectedCompanyType = companyType;
+        state.selectedCompany = null;
+        state.selectedTrainType = null;
+        state.lineFilter = "all";
+        render();
+    }
+
     function selectTrainType(type) {
         state.selectedTrainType = type;
         state.lineFilter = "all";
@@ -100,6 +109,16 @@ import * as constants from "./constants.js";
 
     function getLinesForCompany(company) {
         return linesByCompany.get(company) ?? [];
+    }
+
+    function getCompaniesForType(companyType) {
+        return [...linesByCompany.keys()]
+            .filter(company => config.journeyPricing.companies[company]?.company_type === companyType)
+            .sort((a, b) => a.localeCompare(b, "cs"));
+    }
+
+    function getLinesForCompanyType(companyType) {
+        return getCompaniesForType(companyType).flatMap(getLinesForCompany);
     }
 
     function getLinesForCompanyAndType(company, type) {
@@ -119,9 +138,35 @@ import * as constants from "./constants.js";
         return button;
     }
 
+    function renderCompanyTypeList(content) {
+        const gameState = runtime.getGameState();
+        constants.COMPANY_TYPES.forEach((typeName, companyType) => {
+            const companies = getCompaniesForType(companyType);
+            if (companies.length === 0) return;
+
+            const lines = getLinesForCompanyType(companyType);
+            const visitedCount = companies.reduce(
+                (total, company) => total + gameState.getVisitedLineCountForCompany(company),
+                0
+            );
+            const button = document.createElement("button");
+            button.className = "collection-type-btn collection-line-progress-btn";
+            setLineProgress(button, lines, visitedCount);
+            button.textContent = typeName + " (" + String(visitedCount) + "/" + String(lines.length) + ")";
+            button.onclick = () => selectCompanyType(companyType);
+            content.appendChild(button);
+        });
+    }
+
     function renderCompanyList(content) {
-        const companies = [...linesByCompany.keys()]
-            .sort((a, b) => a.localeCompare(b, "cs"));
+        content.appendChild(createBackButton("← Zpět na typy dopravců", () => selectCompanyType(null)));
+
+        const heading = document.createElement("div");
+        heading.className = "collection-section-title";
+        heading.textContent = constants.COMPANY_TYPES[state.selectedCompanyType];
+        content.appendChild(heading);
+
+        const companies = getCompaniesForType(state.selectedCompanyType);
 
         companies.forEach(company => {
             const button = document.createElement("button");
@@ -245,7 +290,10 @@ import * as constants from "./constants.js";
     }
 
     function renderLines(content) {
-        if (state.selectedCompany === null) {
+        if (state.selectedCompanyType === null) {
+            renderCompanyTypeList(content);
+        }
+        else if (state.selectedCompany === null) {
             renderCompanyList(content);
         }
         else if (state.selectedTrainType === null) {
@@ -468,6 +516,7 @@ import * as constants from "./constants.js";
         state.activeCategory = category;
         state.selectedCountry = null;
         state.selectedDistrict = null;
+        state.selectedCompanyType = null;
         state.selectedCompany = null;
         state.selectedTrainType = null;
         state.lineFilter = "all";

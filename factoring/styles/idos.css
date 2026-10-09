@@ -111,8 +111,8 @@
     top: 0;
     z-index: 10;
     display: grid;
-    /* 4 columns: Clock | Money | Energy | Wifi */
-    grid-template-columns: auto auto auto 2.25rem;
+    /* Keep the status values stable; the final column contains Wi-Fi and sleep controls. */
+    grid-template-columns: auto auto auto max-content;
     justify-content: space-between;
     align-items: center;
     column-gap: 0.5rem;
@@ -130,12 +130,19 @@
 
 .connection-control {
     justify-self: end;
-    width: 2.25rem;
+    width: max-content;
     height: 2.25rem;
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 1.5rem;
     flex-shrink: 0;
+}
+
+.connection-control > #_wifi {
+    flex: 0 0 2.25rem;
+    width: 2.25rem;
+    height: 2.25rem;
 }
 
 .status-group {

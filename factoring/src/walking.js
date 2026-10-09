@@ -92,7 +92,8 @@ function printOptions(stationID){
 
         go.onclick = function() {
             energy.updateEnergy();
-            if (runtime.getGameState().getEnergy() <= 0.1){
+            if (runtime.getGameState().getSleepStatus().phase === "asleep"
+                || runtime.getGameState().getEnergy() <= 0.1){
                 return;
             }
             const goalStation = data.timetable.stations[walkableStationId];
@@ -132,55 +133,14 @@ export function getConsumptionFromTransportType(transporttype){
     return constants.CONSUMPTION[transporttype];
 }
 
-function getEnergySnapshot(transporttype, startCoords, goalStatId, goalCoords){
-    let gs = runtime.getGameState();
+function getEnergySnapshot(transporttype) {
     return {
         lastEnergy: runtime.getGameState().getEnergy(),
         energyRate: -getConsumptionFromTransportType(transporttype),
         savedAt: clock.getCurrentTimeInMilliseconds(),
-        positionAtIdleStart: getPositionAtIdleStart( gs.getEnergy(), 
-                            transporttype,
-                            startCoords,
-                            goalStatId,
-                            goalCoords
-                        ),
-        idleStartTime: getIdleStartTime(gs.getEnergy(), 
-                            transporttype,
-                            startCoords,
-                            goalCoords
-                        )
-    }
-}
-
-function getPositionAtIdleStart(energy, transportype, startCoords, endStat, endCoords){
-    let speedkmh = getSpeedFromTransportType(transportype);
-    let ratekjs = getConsumptionFromTransportType(transportype);
-    let distkm = getDistance(startCoords, endCoords);
-    let times = (distkm/speedkmh)*3600;
-    let totalConsumption = times*ratekjs;
-    if (totalConsumption <= energy){
-        return {"statID": endStat, "coords": endCoords, "transporttype": constants.TRANSPORT_TYPE.STATION,
-            "goalCoords": null, "goalStatID": null
-        };
-    }
-    let percTraversed = energy/totalConsumption;
-    return {"stat": null, "coords": playerLocation.interpolateCoords(startCoords, endCoords, percTraversed),
-         "transporttype": constants.TRANSPORT_TYPE.FIELD, "goalCoords": null, "goalStatID": null
+        positionAtIdleStart: null,
+        idleStartTime: null
     };
-}
-
-function getIdleStartTime(energy, transportype, startCoords, endCoords){
-    let speedkmh = getSpeedFromTransportType(transportype);
-    let ratekjs = getConsumptionFromTransportType(transportype);
-    let distkm = getDistance(startCoords, endCoords);
-    let times = (distkm/speedkmh)*3600;
-    let totalConsumption = times*ratekjs;
-    let percTraversed = energy/totalConsumption;
-    console.log("pt", percTraversed, energy, totalConsumption);
-    if (percTraversed >= 1){
-        return clock.getCurrentTimeInMilliseconds() + times*1000;
-    }
-    return clock.getCurrentTimeInMilliseconds() + times*1000*percTraversed;
 }
 
 function getTimeFromDistAndSpeedMs(distKm, speedKmH){
@@ -193,6 +153,7 @@ function switchMovementType(newTransportType) {
     energy.updateEnergy();
 
     const position = gameState.getCurrentPosition();
+    if (gameState.getSleepStatus().phase === "asleep" || !position.goalCoords) return;
     const currentCoords = playerLocation.getWalkingCoords(position);
     const currentTime = app.getCurrentTimeInMilliseconds();
 
@@ -252,6 +213,7 @@ function printProgress(table){
     _turnbtn.onclick = function(){
         energy.updateEnergy();
         const position = runtime.getGameState().getCurrentPosition();
+        if (runtime.getGameState().getSleepStatus().phase === "asleep" || !position.goalCoords) return;
         const newTime = app.getCurrentTimeInMilliseconds()-timetogo;
         const newStartStationId = position.goalStatID;
         runtime.getGameState().updateCurrentPosition({
@@ -291,6 +253,8 @@ function printProgress(table){
         switchMovementType(constants.TRANSPORT_TYPE.SPRINTING);
     }
     _stopbtn.onclick = function(){
+        energy.updateEnergy();
+        if (runtime.getGameState().getSleepStatus().phase === "asleep") return;
         const currentCoords = playerLocation.getCurrentPlayerCoords();
         runtime.getGameState().updateCurrentPosition({
             transporttype: constants.TRANSPORT_TYPE.FIELD,
