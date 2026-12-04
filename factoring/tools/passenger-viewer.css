@@ -1,0 +1,14 @@
+.direction-occupancy th.direction-forward { background: #173d58; color: #d9f0ff; }
+.direction-occupancy th.direction-reverse { background: #493220; color: #ffe8cd; }
+.direction-occupancy td.direction-forward { background: #142b3b; color: #e0f2ff; }
+.direction-occupancy td.direction-reverse { background: #33271e; color: #ffead5; }
+.direction-occupancy thead tr:first-child th { font-size: 1rem; padding: 0.9rem; }
+.direction-occupancy tbody td:not(:first-child) { text-align: right; white-space: nowrap; }
+.direction-occupancy tbody tr:hover td.direction-forward { background: #1d3d52; }
+.direction-occupancy tbody tr:hover td.direction-reverse { background: #493627; }
+
+.direction-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+.direction-buttons button { flex: 1; white-space: normal; border: 2px solid transparent; }
+.direction-buttons .direction-forward[aria-pressed="true"] { background: #173d58; color: #d9f0ff; border-color: #82caff; }
+.direction-buttons .direction-reverse[aria-pressed="true"] { background: #493220; color: #ffe8cd; border-color: #efb879; }
+.direction-buttons button[aria-pressed="true"] { font-weight: bold; }

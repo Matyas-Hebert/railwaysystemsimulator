@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { timetable } from "../generated/timetable.js";
-import lineTypes from "../config/line-types.json" with { type: "json" };
+import lineTypes from "../config/generator/line-types.json" with { type: "json" };
 
 const DAYS = 30;
 const FIRST_DAY = 21000;

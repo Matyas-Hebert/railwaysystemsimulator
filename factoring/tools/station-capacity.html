@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapacita a ceny stanic</title>
+    <link rel="stylesheet" href="ps-system-overview.css">
+    <link rel="stylesheet" href="station-capacity.css">
+    <script type="module" src="station-capacity.js"></script>
+</head>
+<body><main>
+    <h1>Kapacita a ceny stanic</h1>
+    <p class="description">Prozkoumejte obsazenost jednotlivých vstupů, soukromé dopravce a cenu za zastavení. Stejnojmenné Ps/Px systémy jsou sloučeny.</p>
+    <form id="_selection" class="selection-panel">
+        <label for="_sourcevalue">Stanice nebo Ps/Px systém</label>
+        <select id="_sourcetype" aria-label="Typ místa"><option value="station">Stanice</option><option value="system">Ps/Px systém</option></select>
+        <input id="_sourcevalue" list="_sourceoptions" autocomplete="off" required placeholder="Název nebo ID stanice">
+        <datalist id="_sourceoptions"></datalist>
+        <button type="submit">PROZKOUMAT</button>
+    </form>
+    <section class="filter-panel">
+        <div class="filter-field"><label for="_linetype">Typ nové linky</label><select id="_linetype"></select></div>
+        <div class="filter-field"><label for="_sortby">Seřadit stanice podle</label><select id="_sortby"><option value="through">Ceny za průjezd</option><option value="ownership">Cena za odkoupení stanice</option><option value="importance">Důležitosti</option><option value="population">Populace</option></select></div>
+        <div class="filter-field"><label for="_sortdirection">Směr řazení</label><select id="_sortdirection"><option value="ascending">Od nejnižšího</option><option value="descending">Od nejvyššího</option></select></div>
+    </section>
+    <div id="_overviewstatus" role="status">Vyberte stanici nebo systém.</div>
+    <section id="_overviewresults" aria-live="polite"></section>
+</main></body>
+</html>

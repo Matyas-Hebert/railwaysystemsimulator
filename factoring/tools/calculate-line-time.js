@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const TOOL_DIRECTORY = path.dirname(fileURLToPath(import.meta.url));
 const LINE_TYPES_PATH = path.resolve(
     TOOL_DIRECTORY,
-    "../config/line-types.json"
+    "../config/generator/line-types.json"
 );
 
 function printUsage() {

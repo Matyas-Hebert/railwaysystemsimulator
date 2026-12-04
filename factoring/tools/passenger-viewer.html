@@ -1,0 +1,26 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Obsazenost a cesty</title><link rel="stylesheet" href="ps-system-overview.css"><link rel="stylesheet" href="passenger-viewer.css"><script type="module" src="passenger-viewer.js"></script></head><body><main>
+<h1>Obsazenost vlaků a cesty ve stanicích</h1>
+<section class="filter-panel"><div class="filter-field"><label for="dataset">Výsledky simulace</label><select id="dataset"><option value="passenger-batches-native">Nativní simulace (C++)</option><option value="passenger-batches-optimized">Optimalizovaná dávková simulace</option><option value="passenger-batches" selected>Dávková simulace (všechny cíle)</option><option value="passenger-day">Původní simulace (vybrané cíle)</option></select></div><button id="reload" type="button">NAČÍST ZNOVU</button></section>
+<p id="summary" class="description"></p>
+<section class="filter-panel">
+<form id="occupancy-filter">
+<div class="filter-field"><label for="occupancy-company">Dopravce</label><select id="occupancy-company"><option value="">Všichni dopravci</option></select></div>
+<div class="filter-field"><label for="occupancy-mode">Vyhledat málo obsazené linky</label><select id="occupancy-mode"><option value="any">Alespoň jeden úsek pod limitem</option><option value="all">Maximální obsazenost úseků pod limitem</option></select></div>
+<div class="filter-field"><label for="occupancy-threshold">Limit obsazenosti (%)</label><input id="occupancy-threshold" type="number" min="0" max="100" step="any" value="25" required></div>
+<button type="submit">VYHLEDAT LINKY</button>
+</form>
+<p class="description">Porovnává se průměrná denní obsazenost úseků, nikoli maximum jednotlivých odjezdů. Limit je ostrý (méně než). Úseky bez dat se nepočítají; filtr zahrnuje oba směry linky.</p>
+</section>
+<div id="occupancy-status" role="status"></div><section id="occupancy-results"></section>
+<section class="filter-panel"><form id="profit-filter">
+<div class="filter-field"><label for="profit-company">Ziskovost — dopravce</label><select id="profit-company"><option value="">Všichni dopravci</option></select></div>
+<div class="filter-field"><label for="profit-type">Typ spoje</label><select id="profit-type"><option value="">Všechny typy</option></select></div>
+<div class="filter-field"><label for="profit-min">Denní zisk od (včetně)</label><input id="profit-min" type="number" step="any" placeholder="Bez dolní meze"></div>
+<div class="filter-field"><label for="profit-max">Denní zisk do (včetně)</label><input id="profit-max" type="number" step="any" placeholder="Bez horní meze"></div>
+<button type="submit">ZOBRAZIT ZISKOVOST</button></form></section>
+<p class="description">Denní součty za celou linku v obou směrech. Tržby zahrnují jízdné za km. Průměrné náklady / km = denní náklady včetně startů ÷ celková vzdálenost všech odjezdů v obou směrech. Provozní náklady zahrnují vlaky, letadla i lodě podle konfigurace použité při simulaci.</p>
+<div id="profit-status" role="status"></div><section id="profit-results"></section>
+<form id="selection" class="selection-panel"><label for="query">Vyberte linku nebo stanici</label><select id="kind" aria-label="Typ výběru"><option value="line">Linka (oba směry)</option><option value="station">Stanice</option></select><input id="query" list="choices" required autocomplete="off" placeholder="Název, číslo linky nebo #ID"><datalist id="choices"></datalist><button type="submit">ZOBRAZIT</button></form>
+<div id="_overviewstatus" role="status">Načítání…</div><section id="_overviewresults"></section>
+<p class="description">Průměrná obsazenost = přepravení cestující / nabízená místa ve všech modelovaných odjezdech daného úseku, včetně prázdných. Počty cestujících na úsecích nelze sečíst jako počet unikátních cest. Chybějící data nejsou nulová obsazenost.</p>
+</main></body></html>

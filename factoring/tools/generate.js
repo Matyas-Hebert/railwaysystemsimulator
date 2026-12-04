@@ -1,3 +1,5 @@
+import {resolveLineDefinition} from "./line-registry.js";
+import {parseStationName} from "./station-name.js";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
@@ -5,12 +7,13 @@ import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
+import { expandLineNameMacros } from './line-name-macros.js';
+import { addStationEntries } from './generate-station-entries.js';
 import { generateDistrictBorders } from './generate-district-borders.js';
 import { assignPsSystemIDs, generatePsSystems, assingPsSystemServedStations } from './generate-ps-systems.js';
 import { assignStationImportance } from './generate-station-importance.js';
 import { dataOperators } from '../generated/config.js';
 import * as constants from "../src/constants.js";
-import { Param } from 'drizzle-orm';
 import { exit } from 'node:process';
 let PS, PX, OS, OX, SP, R, SH, IC, EC, NJ, AR, AJ, PAR, SC;
 
@@ -25,6 +28,17 @@ async function loadTestJson() {
 }
 
 function parseTimingRule(expression) {
+    const absoluteMatch = /^([><]?)\[(\d+)\]="(\d+)"$/.exec(expression);
+    if (absoluteMatch) {
+        const minutes = Number(absoluteMatch[3]);
+        if (!Number.isSafeInteger(minutes) || minutes >= 1440) return null;
+        return {
+            direction: absoluteMatch[1] || "both",
+            stationIndex: Number(absoluteMatch[2]),
+            source: { type: "absolute", minutes }
+        };
+    }
+
     const ustMatch = expression.match(/^([><]?)\[(\d+)\]=(\d+)$/);
     if (ustMatch !== null) {
         return {
@@ -69,12 +83,12 @@ function parseTimingConfig(value, lineName) {
             : parseTimingRule(section) !== null
     );
 
-    if (!containsValidDirective) {
+    if (!value.includes(";") && !containsValidDirective) {
         return { code: null, timingRules: [] };
     }
-    if (sections.length !== 3) {
+    if (sections.length !== 3 && sections.length !== 4) {
         throw new Error(
-            "Timing configuration must contain exactly three semicolon-separated sections on line "
+            "Timing configuration must contain three or four semicolon-separated sections on line "
             + lineName
         );
     }
@@ -88,7 +102,16 @@ function parseTimingConfig(value, lineName) {
         code = codeMatch[1];
     }
 
-    const timingRules = sections.slice(1).filter(Boolean).map(section => {
+    let requiredStopRange = null;
+    if (sections.length === 4 && sections[3] !== "") {
+        const match = /^(\d+)-(\d+)$/.exec(sections[3]);
+        if (!match || !match.slice(1).every(value => Number.isSafeInteger(Number(value)))
+            || Number(match[1]) > Number(match[2])) {
+            throw new Error("Invalid required stop range on line " + lineName);
+        }
+        requiredStopRange = [Number(match[1]), Number(match[2])];
+    }
+    const timingRules = sections.slice(1, 3).filter(Boolean).map(section => {
         const rule = parseTimingRule(section);
         if (rule === null) {
             throw new Error(
@@ -128,17 +151,44 @@ function parseTimingConfig(value, lineName) {
         configuredDirections.add(rule.direction);
     }
 
-    return { code, timingRules };
+    return { code, timingRules, requiredStopRange };
 }
 
 function parseLineName(name){
     //"[ZSSK] R 0160b (2) | Bílá Paní | 72 | code=BREZNO;>[0]=0;<[5]=0 | Brezno-Ilava |"
     const parts = name.split('|').map(item => item.trim());
-    const part1parts = parts[0].split(' ').map(item => item.trim());
+    const rangeMatch = /^(\[[^\]]+\])\s*<\s*(-?\d+)\s*,\s*(-?\d+)\s*>\s*/.exec(parts[0]);
+    let headerRange = null;
+    if (rangeMatch) {
+        headerRange = [Number(rangeMatch[2]), Number(rangeMatch[3])];
+        if (!headerRange.every(Number.isSafeInteger)) throw new Error("Invalid required stop range on line " + name);
+        parts[0] = rangeMatch[1] + " " + parts[0].slice(rangeMatch[0].length);
+    }
+    const capacityMatch = /\s*<(\d+)>$/.exec(parts[0]);
+    const header = capacityMatch ? parts[0].slice(0, capacityMatch.index).trim() : parts[0];
+    if (/[<>]/.test(header) || (capacityMatch && (!Number.isSafeInteger(Number(capacityMatch[1])) || Number(capacityMatch[1]) <= 0))) {
+        throw new Error("Invalid line capacity on line " + name);
+    }
+    const part1parts = header.split(/\s+/);
     const writtenType = part1parts[1];
     const shorteningDisabled = writtenType.startsWith("u");
+    console.log(parts)
     const intervalParts = parts[2].split("+");
+    const intervalMatch = /^(\d+)(u?)(?:;(\d+))?$/.exec(intervalParts[0].trim());
+    if (!intervalMatch || !Number.isSafeInteger(Number(intervalMatch[1])) || Number(intervalMatch[1]) <= 0) {
+        throw new Error("Invalid line interval on line " + name);
+    }
+    const explicitTrips = intervalMatch[3] === undefined ? undefined : Number(intervalMatch[3]);
+    if (explicitTrips !== undefined && (!Number.isSafeInteger(explicitTrips) || explicitTrips <= 0)) {
+        throw new Error("Invalid daily trip count on line " + name);
+    }
+    let fixedInterval = intervalMatch[2] === "u" || explicitTrips !== undefined;
     const timingConfig = parseTimingConfig(parts[3] || "", name);
+    if ((timingConfig.code !== null || timingConfig.timingRules.length > 0)
+        && !shorteningDisabled && !fixedInterval) {
+        console.warn("Line timing has no u before the train type or after the interval; enforcing a fixed interval on line " + name);
+        fixedInterval = true;
+    }
     let companynumber = "";
 
     let data = {
@@ -149,6 +199,11 @@ function parseLineName(name){
         "timingRules": timingConfig.timingRules
     }
 
+    if (capacityMatch) data.trainCapacity = Number(capacityMatch[1]);
+    if (explicitTrips !== undefined) data.explicitTrips = explicitTrips;
+    if (fixedInterval) data.fixedInterval = true;
+    if (headerRange && timingConfig.requiredStopRange) throw new Error("Specify a required stop range only once on line " + name);
+    if (headerRange || timingConfig.requiredStopRange) data.requiredStopRange = headerRange || timingConfig.requiredStopRange;
     if (timingConfig.code !== null) {
         data.code = timingConfig.code;
     }
@@ -297,7 +352,10 @@ function resolveLineStartTimes(
         }
         else {
             let desiredDeparture;
-            if (rule.source.type === "ust") {
+            if (rule.source.type === "absolute") {
+                desiredDeparture = rule.source.minutes * 60;
+            }
+            else if (rule.source.type === "ust") {
                 desiredDeparture = universalStartTime
                     + rule.source.offsetMinutes * 60;
             }
@@ -342,7 +400,8 @@ function resolveLineStartTimes(
 
     lines.forEach((line, lineId) => resolve(lineId));
     lines.forEach((line, lineId) => {
-        line.trips = getTrips(line.starttime, line.interval, line.type);
+        line.trips = line.explicitTrips ?? getTrips(line.starttime, line.interval, line.type);
+        delete line.explicitTrips;
         if (line.trips <= 2) {
             console.log(
                 "low trips",
@@ -629,6 +688,15 @@ function getPossibleRoutes(line, stations) {
     const lastStopIndex = line.stops.length - 1;
     const fullRoute = [[0, lastStopIndex]];
     const typeConfig = lineTypeConfig[line.type];
+    let requiredRange = line.requiredStopRange;
+    if (requiredRange) {
+        requiredRange = requiredRange.map(index => index < 0 ? lastStopIndex + 1 + index : index);
+        if (requiredRange.some(index => !Number.isSafeInteger(index) || index < 0 || index > lastStopIndex) || requiredRange[0] > requiredRange[1]) {
+            throw new Error("Required stop range exceeds stop count on line " + (line.code || line.number) + " (ID " + line.id + ")");
+        }
+        // Range indexes always refer to the original direction, like timing indexes.
+        if (line.id % 2 === 1) requiredRange = [lastStopIndex - requiredRange[1], lastStopIndex - requiredRange[0]];
+    }
 
     const distanceFromStart = [0];
     for (let stopIndex = 1; stopIndex <= lastStopIndex; stopIndex++) {
@@ -655,7 +723,8 @@ function getPossibleRoutes(line, stations) {
             const startIndex = endpointIndices[start];
             const endIndex = endpointIndices[end];
             const routeLength = distanceFromStart[endIndex] - distanceFromStart[startIndex];
-            if (routeLength >= typeConfig.minimalLength) {
+            if (routeLength >= typeConfig.minimalLength
+                && (!requiredRange || (startIndex <= requiredRange[0] && endIndex >= requiredRange[1]))) {
                 possibleRoutes.push([startIndex, endIndex]);
             }
         }
@@ -737,9 +806,11 @@ function generateRoutesForTrips(timetable) {
             ? fullRouteDistance / expectedRouteDistance
             : 1;
 
-        const originalServiceDuration = line.interval * line.trips;
-        line.interval /= line.averageShorteningFactor;
-        line.trips = Math.ceil(originalServiceDuration / line.interval);
+        if (!line.fixedInterval) {
+            const originalServiceDuration = line.interval * line.trips;
+            line.interval /= line.averageShorteningFactor;
+            line.trips = Math.ceil(originalServiceDuration / line.interval);
+        }
 
         for (let trip = 0; trip < line.trips; trip++) {
             let selectedRoute = 0;
@@ -826,8 +897,8 @@ function assignStationCountries(stations, districtBorders) {
 
 async function generateTimeTables() {
     const universalStartTime = getStartTime();
-    const lineTypeConfigPath = path.join(__dirname, "../config/line-types.json");
-    const journeyPricingConfigPath = path.join(__dirname, "../config/journey-pricing.json");
+    const lineTypeConfigPath = path.join(__dirname, "../config/generator/line-types.json");
+    const journeyPricingConfigPath = path.join(__dirname, "../config/generator/journey-pricing.json");
     lineTypeConfig = JSON.parse(await fs.readFile(lineTypeConfigPath, "utf8"));
     journeyPricingConfig = JSON.parse(await fs.readFile(journeyPricingConfigPath, "utf8"));
     ({ PS, PX, OS, OX, SP, R, SH, IC, EC, NJ, AR, AJ, PAR, SC } = Object.fromEntries(
@@ -849,6 +920,23 @@ async function generateTimeTables() {
         await fs.readFile(path.join(__dirname, "../config/delay-reasons.json"), "utf8")
     );
     const map = await loadTestJson();
+    let registry=null;
+    try {registry=JSON.parse(await fs.readFile(path.join(__dirname,"../config/generator/line-registry.json"),"utf8"));}
+    catch(error){if(error.code!=="ENOENT")throw error;}
+    if(registry&&(registry.version!==1||!registry.lines))throw new Error("Invalid line registry");
+    for(const line of Object.values(map.lines))line.name=resolveLineDefinition(line,registry);
+    const macros = JSON.parse(
+        await fs.readFile(path.join(__dirname, "../config/generator/macros.json"), "utf8")
+    );
+    // A separator marks an intended timetable definition. Ignore other map lines
+    // before macro expansion so annotations cannot cause timetable errors.
+    for (const [id, line] of Object.entries(map.lines)) {
+        if (typeof line.name !== "string" || !line.name.includes("|")) {
+            delete map.lines[id];
+            continue;
+        }
+        line.name = expandLineNameMacros(line.name, macros);
+    }
 
     let stationIDtonewID = {};
 
@@ -867,13 +955,7 @@ async function generateTimeTables() {
     Object.values(map.stations).forEach(async (station, stationID) => {
         if (!station.isWaypoint){
             stationIDtonewID[station.id] = i;
-            let company = "Undetermined";
-            let name = station.name;
-            let trimmedName = name.trim();
-            if (trimmedName.endsWith("]")){
-                name = trimmedName.slice(0, trimmedName.indexOf("[")).trim();
-                company = trimmedName.slice(trimmedName.indexOf("[") + 1, trimmedName.indexOf("]")).trim();
-            }
+            let {name,company} = parseStationName(station.name);
             let lon = Math.round(station.lng*10000);
             let lat = Math.round(station.lat*10000);
             let lonlat = String(lon)+String(lat);
@@ -896,6 +978,10 @@ async function generateTimeTables() {
             name = name.replace("-", " - ");
             stations.push({
                 "id": i,
+                "sourceID": station.id,
+                "population": station.population ?? station.densityInfo?.population ?? null,
+                "entries": {},
+                "entryDirections": {},
                 "iwd": [],
                 "name": name,
                 "district": district,
@@ -935,6 +1021,8 @@ async function generateTimeTables() {
     Object.values(map.lines).forEach((line, lineID) => {
         removeConsecutiveDuplicateStops(line, map, stationIDtonewID);
         const lineinfo = parseLineName(line.name);
+        lineinfo.color = line.color ?? null;
+        lineinfo.sourceID = line.id;
         if (!(lineinfo.company in journeyPricingConfig.companies)) {
             console.log(line.name);
             throw new Error("Missing journey pricing configuration for company " + lineinfo.company + ".");
@@ -952,6 +1040,7 @@ async function generateTimeTables() {
         lines[i+1]["id"] = i+1;
         lines[i]["stops"] = [];
         lines[i+1]["stops"] = [];
+        addStationEntries(line, map, stationIDtonewID, stations, [i, i + 1]);
         schedulingDefinitions.push({
             sourceName: line.name,
             code: lineinfo.code || null,

@@ -5,7 +5,7 @@ import vm from "node:vm";
 const APP_DIRECTORY = path.resolve(__dirname, "..");
 const TIMETABLE_PATH = path.join(APP_DIRECTORY, "generated", "timetable.js");
 const OUTPUT_DIRECTORY = path.join(APP_DIRECTORY, "reports", "line-lengths");
-const LINE_TYPE_CONFIG_PATH = path.join(APP_DIRECTORY, "config", "line-types.json");
+const LINE_TYPE_CONFIG_PATH = path.join(APP_DIRECTORY, "config", "generator", "line-types.json");
 const TRAIN_TYPE_NAMES = Object.freeze(
     JSON.parse(fs.readFileSync(LINE_TYPE_CONFIG_PATH, "utf8")).map(type => type.code)
 );

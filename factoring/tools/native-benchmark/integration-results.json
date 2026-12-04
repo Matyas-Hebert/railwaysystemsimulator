@@ -1,0 +1,26 @@
+{
+  "javascript": {
+    "mode": "optimized",
+    "batches": 60,
+    "preparationSeconds": 0.7680822600000001,
+    "assignmentSeconds": 45.660663289999995,
+    "maxRSSMiB": 385.33203125,
+    "heapMiB": 131.64307403564453,
+    "searches": 61,
+    "transported": 93808,
+    "digest": "ab170a2d4385ea1bcc0c55d9d2a731854b1bad3262bbdda120696713a72c7d43"
+  },
+  "native": {
+    "mode": "native",
+    "batches": 60,
+    "preparationSeconds": 0.8189804700000001,
+    "assignmentSeconds": 20.32378183,
+    "maxRSSMiB": 332.6796875,
+    "heapMiB": 95.34687042236328,
+    "searches": 61,
+    "transported": 93808,
+    "digest": "ab170a2d4385ea1bcc0c55d9d2a731854b1bad3262bbdda120696713a72c7d43"
+  },
+  "speedup": 2.2466617518300724,
+  "note": "Bounded assignment benchmark including native compilation and IPC. Node RSS excludes native worker. Other validation ran during measurements; timings approximate."
+}

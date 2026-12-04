@@ -1,0 +1,10 @@
+.entry { background: #252525; border-radius: .5rem; padding: 1rem; margin: 1rem 0; }
+.entry h2 { margin-top: 0; }
+.timing-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; }
+.entry label { display: block; margin-bottom: .3rem; }
+.entry input:not([type=checkbox]), .entry select, textarea { width: 100%; }
+.entry input[type=checkbox] { min-height: auto; }
+textarea { margin: .5rem 0; padding: .7rem; font: inherit; }
+#status.error { color: #ff8d8d; }
+.rule-note { color: #bbb; }
+@media(max-width:55rem) { .timing-grid { grid-template-columns:1fr; } }

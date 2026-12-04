@@ -1,0 +1,116 @@
+{
+  "summary": {
+    "connections": 766496,
+    "cases": 10,
+    "exactParity": true,
+    "jsSearchSeconds": 2.777438724999999,
+    "cppSearchSeconds": 0.351687335,
+    "searchSpeedup": 7.897465869790277,
+    "cppProcessSeconds": 0.6979770670000003,
+    "cppPeakRSSMiB": 84.5625,
+    "jsProcessPeakRSSMiB": 386.5390625,
+    "note": "JS RSS includes network building and parity harness; C++ RSS includes packed network and routing only. Synthetic occupancy states; not an end-to-end assignment benchmark."
+  },
+  "results": [
+    {
+      "state": "empty",
+      "origin": 1106,
+      "startMinutes": 300.43333333333334,
+      "limit": 2000000,
+      "reachable": 6660,
+      "jsSeconds": 0.9296027699999995,
+      "cppSeconds": 0.123705532,
+      "speedup": 7.51464186743079
+    },
+    {
+      "state": "empty",
+      "origin": 1854,
+      "startMinutes": 616.05,
+      "limit": 2000000,
+      "reachable": 6650,
+      "jsSeconds": 0.45709633699999996,
+      "cppSeconds": 0.055546303,
+      "speedup": 8.22910459045312
+    },
+    {
+      "state": "empty",
+      "origin": 6072,
+      "startMinutes": 969.0333333333333,
+      "limit": 2000000,
+      "reachable": 6589,
+      "jsSeconds": 0.11810892300000068,
+      "cppSeconds": 0.013202694,
+      "speedup": 8.945819921297932
+    },
+    {
+      "state": "mixed",
+      "origin": 1106,
+      "startMinutes": 300.43333333333334,
+      "limit": 2000000,
+      "reachable": 6094,
+      "jsSeconds": 0.7936896940000006,
+      "cppSeconds": 0.096837344,
+      "speedup": 8.196111760355597
+    },
+    {
+      "state": "mixed",
+      "origin": 1854,
+      "startMinutes": 616.05,
+      "limit": 2000000,
+      "reachable": 6066,
+      "jsSeconds": 0.34987285799999973,
+      "cppSeconds": 0.040237716,
+      "speedup": 8.695147060533946
+    },
+    {
+      "state": "mixed",
+      "origin": 6072,
+      "startMinutes": 969.0333333333333,
+      "limit": 2000000,
+      "reachable": 5414,
+      "jsSeconds": 0.0728077059999996,
+      "cppSeconds": 0.009545902,
+      "speedup": 7.627116431742081
+    },
+    {
+      "state": "saturated",
+      "origin": 1106,
+      "startMinutes": 300.43333333333334,
+      "limit": 2000000,
+      "reachable": 56,
+      "jsSeconds": 0.02634905499999968,
+      "cppSeconds": 0.006355159,
+      "speedup": 4.1460890278275775
+    },
+    {
+      "state": "saturated",
+      "origin": 1854,
+      "startMinutes": 616.05,
+      "limit": 2000000,
+      "reachable": 2,
+      "jsSeconds": 0.018458486999999878,
+      "cppSeconds": 0.003971718,
+      "speedup": 4.64748176985372
+    },
+    {
+      "state": "saturated",
+      "origin": 6072,
+      "startMinutes": 969.0333333333333,
+      "limit": 2000000,
+      "reachable": 2,
+      "jsSeconds": 0.009660519000000022,
+      "cppSeconds": 0.002070467,
+      "speedup": 4.665864754183487
+    },
+    {
+      "state": "mixed",
+      "origin": 1106,
+      "startMinutes": 300.43333333333334,
+      "limit": 100,
+      "reachable": 0,
+      "jsSeconds": 0.0017923759999994217,
+      "cppSeconds": 0.0002145,
+      "speedup": 8.356065268062572
+    }
+  ]
+}

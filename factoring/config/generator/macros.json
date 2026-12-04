@@ -1,0 +1,8 @@
+{
+    ".PR513A": [";>[0]=PRpc<[2]+10;<[0]=PRpc>[2]-7",
+                "pPR Os 513a Bystrianska Spojka timings"],
+    ".PR513": ["code=PRpc;>[0]=VRT20>[1]+12;<[0]=VRT20<[1]-17",
+                "pPR Sp 513 Pod Chopkom timing"],
+    ".CD21320": [";>[0]=rsvob>[3]+5;<[0]=rsvob<[3]-5",
+                "ČD Os 21320 Dva Králící timing"]
+}

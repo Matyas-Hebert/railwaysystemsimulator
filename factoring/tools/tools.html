@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nástroje MetroDreamin</title>
+<link rel="stylesheet" href="tools.css"><script type="module" src="tools.js"></script>
+</head>
+<body>
+<header><h1>Nástroje MetroDreamin</h1><nav id="navigation" aria-label="Nástroje"></nav></header>
+<main id="workspace" aria-label="Vybraný nástroj">
+<section id="finance-settings" hidden>
+<p>Finance vyžadují běžící server: <code>node factoring/tools/company-assets-server.js</code>. Pokud se stránka níže nenačte, spusťte jej v Ubuntu z adresáře projektu.</p>
+<form id="finance-form"><label for="finance-url">Adresa finančního serveru</label><input id="finance-url" type="url" required value="http://localhost:5501/" aria-describedby="finance-help"><button type="submit">Připojit / načíst znovu</button></form>
+<p id="finance-help">Ostatní nástroje fungují přes Live Server. Finance se zobrazují zde ve stejné záložce.</p>
+<p id="finance-status" role="status"></p>
+</section>
+<div id="frames"></div>
+</main>
+</body></html>

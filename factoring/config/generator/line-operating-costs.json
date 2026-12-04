@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "locomotiveFactor": 0.6,
+  "carriageFactor": 0.4,
+  "seatsPerCarriage": 50,
+  "trainTypes": {
+    "Ps": {
+      "startupPrice": 35,
+      "accelerationPricePerKm": 11,
+      "runningPricePerKm": 6
+    },
+    "Px": {
+      "startupPrice": 35,
+      "accelerationPricePerKm": 11,
+      "runningPricePerKm": 6
+    },
+    "Os": {
+      "startupPrice": 65,
+      "accelerationPricePerKm": 22,
+      "runningPricePerKm": 9
+    },
+    "Ox": {
+      "startupPrice": 65,
+      "accelerationPricePerKm": 22,
+      "runningPricePerKm": 9
+    },
+    "Sp": {
+      "startupPrice": 125,
+      "accelerationPricePerKm": 45,
+      "runningPricePerKm": 18
+    },
+    "R": {
+      "startupPrice": 125,
+      "accelerationPricePerKm": 45,
+      "runningPricePerKm": 18
+    },
+    "Sh": {
+      "startupPrice": 125,
+      "accelerationPricePerKm": 100,
+      "runningPricePerKm": 26
+    },
+    "IC": {
+      "startupPrice": 250,
+      "accelerationPricePerKm": 70,
+      "runningPricePerKm": 50
+    },
+    "EC": {
+      "startupPrice": 300,
+      "accelerationPricePerKm": 94,
+      "runningPricePerKm": 65
+    },
+    "NJ": {
+      "startupPrice": 200,
+      "accelerationPricePerKm": 45,
+      "runningPricePerKm": 18
+    },
+    "SC": {
+      "startupPrice": 350,
+      "accelerationPricePerKm": 225,
+      "runningPricePerKm": 98
+    },
+    "AR": {
+      "startupPrice": 2500,
+      "accelerationPricePerKm": 225,
+      "runningPricePerKm": 98
+    },
+    "AJ": {
+      "startupPrice": 6000,
+      "accelerationPricePerKm": 390,
+      "runningPricePerKm": 130
+    },
+    "Par": {
+      "startupPrice": 150,
+      "accelerationPricePerKm": 20,
+      "runningPricePerKm": 15
+    }
+  }
+}

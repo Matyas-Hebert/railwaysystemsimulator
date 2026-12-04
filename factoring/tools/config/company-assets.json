@@ -1,31 +1,31 @@
 {
   "version": 1,
   "timezone": "Europe/Prague",
-  "lastEarningsDate": "2026-10-07",
+  "lastEarningsDate": "2026-10-16",
   "companies": {
     "PR": {
-      "money": 10000000,
-      "dailyEarnings": 300000
+      "money": 10570000,
+      "dailyEarnings": 1000000
     },
     "VR": {
-      "money": 9500000,
-      "dailyEarnings": 320000
+      "money": 10500000,
+      "dailyEarnings": 1000000
     },
     "VELA": {
-      "money": 9250000,
-      "dailyEarnings": 420000
+      "money": 10250000,
+      "dailyEarnings": 1000000
     },
     "MtL": {
-      "money": 10000000,
-      "dailyEarnings": 350000
+      "money": 5777000,
+      "dailyEarnings": 1000000
     },
     "BEX": {
-      "money": 10000000,
+      "money": 6974416,
       "dailyEarnings": 1000000
     },
     "CSA": {
-      "money": 10000000,
-      "dailyEarnings": 800000
+      "money": 11000000,
+      "dailyEarnings": 1000000
     }
   }
 }

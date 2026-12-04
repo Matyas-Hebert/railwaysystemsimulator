@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Generátor časování linek</title><link rel="stylesheet" href="ps-system-overview.css"><link rel="stylesheet" href="line-timing.css"><script type="module" src="line-timing.js"></script></head>
+<body><main><h1>Generátor časování linek</h1>
+<p class="description">Nastavte návaznosti příjezdů a odjezdů. Výsledný text patří do čtvrtého pole názvu linky, mezi oddělovače |. Nástroj nic nemění v datech.</p>
+<div class="filter-panel"><button id="simple-tab" type="button" aria-pressed="true">JEDNODUCHÝ PŘESTUP</button><button id="advanced-tab" type="button" aria-pressed="false">POKROČILÝ</button></div>
+<section id="simple-panel" class="entry"><div class="timing-grid">
+<div><label for="simple-mode">Režim návaznosti</label><select id="simple-mode"><option value="both">Oba směry odjedou po příjezdu reference</option><option value="return">Přestup tam i zpět</option></select></div>
+<div><label for="simple-code">Kód referenční linky</label><input id="simple-code" placeholder="VRT20"></div>
+<div><label for="simple-ref-index">Index stanice reference (od 0)</label><input id="simple-ref-index" type="number" min="0" step="1" value="0"></div>
+<div><label for="simple-ref-type">Typ referenční linky</label><select id="simple-ref-type"></select></div>
+<div><label for="simple-own-type">Typ návazné linky</label><select id="simple-own-type"></select></div>
+<div><label for="simple-own-index">Index stanice návazné linky (od 0)</label><input id="simple-own-index" type="number" min="0" step="1" value="0"></div>
+<div id="simple-departure-field" hidden><label for="simple-departure">Směr návazné linky odjíždějící po příjezdu reference</label><select id="simple-departure"><option value=">">&gt; — původní pořadí</option><option value="<">&lt; — opačné pořadí</option></select></div>
+</div>
+<section><h3 id="simple-outbound-title" hidden>Přestup tam — z reference na návaznou linku</h3><div class="timing-grid">
+<div><label for="simple-ref-direction">Směr referenční linky</label><select id="simple-ref-direction"><option value=">">&gt; — původní pořadí</option><option value="<">&lt; — opačné pořadí</option></select></div>
+<div><label for="simple-minutes">Minimální čas na přestup (min)</label><input id="simple-minutes" type="number" min="0" step="any" value="10"></div>
+</div></section>
+<section id="simple-return-section" hidden><h3>Přestup zpět — z návazné linky na referenci</h3><p>Opačný směr návazné linky přijede před odjezdem reference.</p><div class="timing-grid">
+<div><label for="simple-return-direction">Směr referenční linky, před jejímž odjezdem přijedeme</label><select id="simple-return-direction"><option value=">">&gt; — původní pořadí</option><option value="<">&lt; — opačné pořadí</option></select></div>
+<div><label for="simple-return-minutes">Minimální čas na přestup zpět (min)</label><input id="simple-return-minutes" type="number" min="0" step="any" value="10"></div>
+</div></section>
+<p id="simple-description"></p><p class="description">Indexy označují zastávky v původním pořadí v obou směrech. Použijí se běžné pobyty podle typu linky; pro úvratě a jiné pobyty použijte pokročilou variantu. Pokud posun nevychází na celé minuty, přestup se prodlouží na nejbližší možný čas.</p></section>
+<div id="advanced-panel" hidden>
+<section class="filter-panel">
+<div class="filter-field"><label for="own-line">Vaše linka (volitelné)</label><input id="own-line" list="lines" placeholder="Nová linka — ruční zadání"></div>
+<div class="filter-field"><label for="own-code">Kód vaší linky (volitelné)</label><input id="own-code" placeholder="Např. PRIPOJ"></div>
+</section><datalist id="lines"></datalist>
+<p>Směr &gt; sleduje původní pořadí zastávek, směr &lt; opačné. Indexy se počítají od 0 bez waypointů a v obou směrech označují stejné stanice v původním pořadí.</p>
+<div id="rules"></div>
+</div>
+<section class="entry"><h2>Výsledek</h2><p id="status" role="status"></p><label for="output">Čtvrté pole názvu linky</label><textarea id="output" readonly rows="3"></textarea><button id="copy" type="button" disabled>KOPÍROVAT</button><p id="copy-status" role="status"></p><div id="references"></div></section>
+<p class="description">Pobyty jsou v minutách (např. 0,5 pro 30 sekund). Z existující linky se načtou skutečné pobyty včetně úvratí. Pro novou linku zadejte její plánované pobyty. Pravidla nastavují počáteční čas; opakování návazností závisí na intervalech a skutečných trasách spojů. Nekombinujte je se starým posunem v poli intervalu (např. 60+10). Referenční linka nesmí zpětně záviset na této lince.</p>
+</main></body></html>

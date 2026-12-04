@@ -11,7 +11,7 @@ const TIMETABLE_PATH = path.join(APP_DIRECTORY, "generated", "timetable.js");
 const JSON_OUTPUT_PATH = path.join(APP_DIRECTORY, "generated", "ps-systems.json");
 const JS_OUTPUT_PATH = path.join(APP_DIRECTORY, "generated", "ps-systems.js");
 
-const trainTypes = JSON.parse(fs.readFileSync(path.join(APP_DIRECTORY, "config", "line-types.json"), "utf8"));
+const trainTypes = JSON.parse(fs.readFileSync(path.join(APP_DIRECTORY, "config", "generator", "line-types.json"), "utf8"));
 const { PS, PX } = Object.fromEntries(trainTypes.map(type => [type.code.toUpperCase(), type.id]));
 
 function loadTimetable() {
