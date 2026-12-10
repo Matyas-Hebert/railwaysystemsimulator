@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // JSON-only stdout; no generated files or reports are changed by these commands.
+import {resolveLineDefinition} from "./line-registry.js";
 import fs from "node:fs/promises";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
@@ -50,7 +51,9 @@ async function run(command,o){
   if(!original||typeof original.name!=="string")throw new Error(`Source line ${sourceID} not found in current map.`);
   let registry=null;try{registry=JSON.parse(await fs.readFile(path.join(directory,"../config/generator/line-registry.json"),"utf8"));}catch(e){if(e.code!=="ENOENT")throw e;}
   const entry=registry?.lines?.[String(sourceID)];
-  return {mapLabel:original.name,registryLabel:entry?.label??null,sourceID:String(sourceID),generatedLineIDs:timetable.lines.filter(line=>String(line.sourceID)===String(sourceID)).map(line=>line.id),requestedDirection:generated?(generated.id%2===0?">":"<"):null,definition:entry?.definition??original.name,source:entry?"factoring/config/generator/line-registry.json":"json/metronew.json",note:"Registry definitions are authoritative when present. mapLabel is the current map text. Orientation is original map order; generated timetable may be older."};
+  const legacy=registry?.version===2?JSON.parse(await fs.readFile(path.join(directory,"../config/generator/line-timings.legacy.json"),"utf8")):null;
+  const definition=resolveLineDefinition(original,registry,map,legacy);
+  return {mapLabel:original.name,registryLabel:entry?.label??null,sourceID:String(sourceID),generatedLineIDs:timetable.lines.filter(line=>String(line.sourceID)===String(sourceID)).map(line=>line.id),requestedDirection:generated?(generated.id%2===0?">":"<"):null,definition,registryEntry:entry??null,source:entry?"factoring/config/generator/line-registry.json":"json/metronew.json",note:"Registry definitions are authoritative when present. mapLabel is the current map text. Orientation is original map order; generated timetable may be older."};
  }
  if(command==="companies"){const rows=await report(o.dataset??"passenger-batches-native","companies");return {dataset:o.dataset??"passenger-batches-native",...pageRows(rows.filter(row=>!o.company||row.company===o.company),o)};}
  if(command==="search"){

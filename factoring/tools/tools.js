@@ -1,5 +1,6 @@
 const tools = [
-    { id: "migration", label: "Přejmenování linek", file: "line-migration.html" },
+    {id:"dashboard",label:"Správa linek",serverPath:"line-dashboard.html"},
+    {id:"problems",label:"Problémy",serverPath:"generator-problems.html"},
     { id: "capacity", label: "Kapacita a ceny", file: "station-capacity.html" },
     { id: "lines", label: "Linky stanice", file: "station-lines.html" },
     { id: "systems", label: "Přehled systémů", file: "ps-system-overview.html" },
@@ -30,7 +31,7 @@ function show(id) {
         const frame = document.createElement("iframe");
         frame.title = tool.label;
         frame.dataset.tool = tool.id;
-        frame.src = tool.file ?? validURL(financeURL.value);
+        frame.src = tool.serverPath ? new URL(tool.serverPath,validURL(financeURL.value)).href : tool.file ?? validURL(financeURL.value);
         document.querySelector("#frames").append(frame);
         frames.set(tool.id, frame);
     }
@@ -39,7 +40,7 @@ function show(id) {
         if (key === tool.id) button.setAttribute("aria-current", "page");
         else button.removeAttribute("aria-current");
     }
-    document.querySelector("#finance-settings").hidden = tool.id !== "assets";
+    document.querySelector("#finance-settings").hidden = !["assets","dashboard","problems"].includes(tool.id);
     document.title = `${tool.label} · Nástroje MetroDreamin`;
     buttons.get(tool.id).scrollIntoView({ block: "nearest", inline: "nearest" });
 }
@@ -55,10 +56,18 @@ document.querySelector("#finance-form").addEventListener("submit", event => {
     event.preventDefault();
     try {
         const url = validURL(financeURL.value);
-        frames.get("assets").src = url;
+        if(frames.has("assets"))frames.get("assets").src = url;
+        if(frames.has("dashboard"))frames.get("dashboard").src = new URL("line-dashboard.html",url).href;
+        if(frames.has("problems"))frames.get("problems").src = new URL("generator-problems.html",url).href;
         try { localStorage.setItem("tools-finance-url", url); } catch { /* Optional persistence. */ }
         financeStatus.textContent = "Načítání finančního nástroje…";
     } catch (error) { financeStatus.textContent = error.message; }
 });
 window.addEventListener("hashchange", () => show(location.hash.slice(1)));
 show(location.hash.slice(1));
+
+window.addEventListener('message',event=>{
+ if(event.source!==frames.get('problems')?.contentWindow||event.origin!==new URL(validURL(financeURL.value)).origin||event.data?.type!=='open-line-dashboard')return;
+ const id=event.data.lineId;if(typeof id!=='string'||! /^(?:[0-9]+|@new-[A-Za-z0-9]+)$/.test(id))return;
+ show('dashboard');const url=new URL('line-dashboard.html',validURL(financeURL.value));url.searchParams.set('line',id);frames.get('dashboard').src=url.href;location.hash='dashboard';
+});

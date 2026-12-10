@@ -8,6 +8,7 @@ import {lineTypes} from "../generated/config.js";
 const root=new URL("../../",import.meta.url),file=new URL("factoring/config/generator/line-registry.json",root);
 const map=JSON.parse(await fs.readFile(new URL("json/metronew.json",root))),macros=JSON.parse(await fs.readFile(new URL("factoring/config/generator/macros.json",root)));
 let registry;try{registry=JSON.parse(await fs.readFile(file));}catch(e){if(e.code!=="ENOENT")throw e;registry={version:1,lines:{}};}
+if(registry.version!==1)throw new Error("This temporary tool only supports the archived v1 migration. Do not write old entries into registry v2.");
 let added=0;
 for(const line of Object.values(map.lines)){
  if(registry.lines[line.id]||!line.name.includes('|'))continue;

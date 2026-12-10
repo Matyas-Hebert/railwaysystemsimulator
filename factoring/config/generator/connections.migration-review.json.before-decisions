@@ -1,0 +1,2692 @@
+{
+  "status": "proposal-not-active",
+  "counts": {
+    "transfer": 50,
+    "universal-offset": 74,
+    "stagger": 70,
+    "absolute": 12
+  },
+  "exactDepartureParity": true,
+  "review": [
+    {
+      "ruleId": "connection-136-forward",
+      "line": "ČD Os 21340 — Sokol (#136)",
+      "reference": "ČD S 0087 — Gi (#84)",
+      "dependentStation": "Modřice",
+      "referenceStation": "Modřice",
+      "offsetMinutes": -10,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-136-reverse",
+      "line": "ČD Os 21340 — Sokol (#136)",
+      "reference": "ČD S 0087 — Gi (#84)",
+      "dependentStation": "Modřice",
+      "referenceStation": "Modřice",
+      "offsetMinutes": 4,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-946-forward",
+      "line": "ČD Os 87112 — Zámorka (#946)",
+      "reference": "ČD Os 15518 — Zakladatel (#727)",
+      "dependentStation": "Lanžov",
+      "referenceStation": "Lanžov",
+      "offsetMinutes": 5,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-946-reverse",
+      "line": "ČD Os 87112 — Zámorka (#946)",
+      "reference": "ČD Os 15518 — Zakladatel (#727)",
+      "dependentStation": "Lanžov",
+      "referenceStation": "Lanžov",
+      "offsetMinutes": -5,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-1562-forward",
+      "line": "ČD Os 15988b — Sokolák (#1562)",
+      "reference": "ČD S 0144k — Kukuč (#48)",
+      "dependentStation": "Český Brod",
+      "referenceStation": "Český Brod",
+      "offsetMinutes": -5,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-1562-reverse",
+      "line": "ČD Os 15988b — Sokolák (#1562)",
+      "reference": "ČD S 0144k — Kukuč (#48)",
+      "dependentStation": "Český Brod",
+      "referenceStation": "Český Brod",
+      "offsetMinutes": 5,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-1636-forward",
+      "line": "pPR S 513 — Pod Chopkom (#1636)",
+      "reference": "MtL SC 2 — VRT 2 (#1629)",
+      "dependentStation": "Brezno-Letiště [MtL]",
+      "referenceStation": "Brezno-VRT [MtL]",
+      "offsetMinutes": 12,
+      "reason": "Different stations: confirm intended interchange or deliberate cross-station offset"
+    },
+    {
+      "ruleId": "connection-1636-reverse",
+      "line": "pPR S 513 — Pod Chopkom (#1636)",
+      "reference": "MtL SC 2 — VRT 2 (#1629)",
+      "dependentStation": "Brezno-Letiště [MtL]",
+      "referenceStation": "Brezno-VRT [MtL]",
+      "offsetMinutes": -17,
+      "reason": "Different stations: confirm intended interchange or deliberate cross-station offset"
+    },
+    {
+      "ruleId": "connection-1655-forward",
+      "line": "DB S 989 — Hauzenzug (#1655)",
+      "reference": "ČD S 0148 — Vosa (#159)",
+      "dependentStation": "Strakonice - Přední Ptákovice",
+      "referenceStation": "Strakonice - Přední Ptákovice",
+      "offsetMinutes": -9,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-1655-reverse",
+      "line": "DB S 989 — Hauzenzug (#1655)",
+      "reference": "ČD S 0148 — Vosa (#159)",
+      "dependentStation": "Strakonice - Přední Ptákovice",
+      "referenceStation": "Strakonice - Přední Ptákovice",
+      "offsetMinutes": 9,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-1659-forward",
+      "line": "OBB S 151 — Hunder (#1659)",
+      "reference": "OBB Os 315 — Pferde (#233)",
+      "dependentStation": "[AT] Heidenreichstein",
+      "referenceStation": "[AT] Kiensass",
+      "offsetMinutes": 5,
+      "reason": "Different stations: confirm intended interchange or deliberate cross-station offset"
+    },
+    {
+      "ruleId": "connection-1659-reverse",
+      "line": "OBB S 151 — Hunder (#1659)",
+      "reference": "OBB Os 315 — Pferde (#233)",
+      "dependentStation": "[AT] Heidenreichstein",
+      "referenceStation": "[AT] Kiensass",
+      "offsetMinutes": -4,
+      "reason": "Different stations: confirm intended interchange or deliberate cross-station offset"
+    },
+    {
+      "ruleId": "connection-1665-forward",
+      "line": "PKP S 0208-15 — Hajduk (#1665)",
+      "reference": "MtL AJ 2 — Horská Letuška (#1488)",
+      "dependentStation": "Jeseník-Mikulovice-Letiště",
+      "referenceStation": "Jeseník-Mikulovice-Letiště",
+      "offsetMinutes": -9,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    },
+    {
+      "ruleId": "connection-1665-reverse",
+      "line": "PKP S 0208-15 — Hajduk (#1665)",
+      "reference": "MtL AJ 2 — Horská Letuška (#1488)",
+      "dependentStation": "Jeseník-Mikulovice-Letiště",
+      "referenceStation": "Jeseník-Mikulovice-Letiště",
+      "offsetMinutes": -20,
+      "reason": "No physically valid nonnegative transfer in these directions; retain offset or correct timing?"
+    }
+  ],
+  "warnings": [
+    {
+      "ruleId": "connection-43-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "552",
+      "station": "Mirošov"
+    },
+    {
+      "ruleId": "connection-43-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "552",
+      "station": "Mirošov"
+    },
+    {
+      "ruleId": "connection-57-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "872",
+      "station": "Nedvědice"
+    },
+    {
+      "ruleId": "connection-57-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "872",
+      "station": "Nedvědice"
+    },
+    {
+      "ruleId": "connection-87-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "87",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-87-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "48",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-87-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "87",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-87-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "48",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-131-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1059",
+      "station": "Louny - Zahradní Město"
+    },
+    {
+      "ruleId": "connection-131-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1059",
+      "station": "Louny - Zahradní Město"
+    },
+    {
+      "ruleId": "connection-136-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "136",
+      "station": "Modřice"
+    },
+    {
+      "ruleId": "connection-136-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "84",
+      "station": "Modřice"
+    },
+    {
+      "ruleId": "connection-136-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "136",
+      "station": "Modřice"
+    },
+    {
+      "ruleId": "connection-136-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "84",
+      "station": "Modřice"
+    },
+    {
+      "ruleId": "connection-313-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "313",
+      "station": "České Budějovice-Nové Vráto"
+    },
+    {
+      "ruleId": "connection-313-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "313",
+      "station": "České Budějovice-Nové Vráto"
+    },
+    {
+      "ruleId": "connection-560-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 90,
+      "referenceMinutes": 45
+    },
+    {
+      "ruleId": "connection-560-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "560",
+      "station": "Ilava-Pruské"
+    },
+    {
+      "ruleId": "connection-560-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 90,
+      "referenceMinutes": 45
+    },
+    {
+      "ruleId": "connection-560-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "560",
+      "station": "Ilava-Pruské"
+    },
+    {
+      "ruleId": "connection-632-forward",
+      "type": "hierarchy",
+      "dependentType": "S",
+      "referenceType": "Os"
+    },
+    {
+      "ruleId": "connection-632-reverse",
+      "type": "hierarchy",
+      "dependentType": "S",
+      "referenceType": "Os"
+    },
+    {
+      "ruleId": "connection-666-forward",
+      "type": "hierarchy",
+      "dependentType": "Os",
+      "referenceType": "Ps"
+    },
+    {
+      "ruleId": "connection-666-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1043",
+      "station": "Praha-Radotín"
+    },
+    {
+      "ruleId": "connection-666-reverse",
+      "type": "hierarchy",
+      "dependentType": "Os",
+      "referenceType": "Ps"
+    },
+    {
+      "ruleId": "connection-666-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1043",
+      "station": "Praha-Radotín"
+    },
+    {
+      "ruleId": "connection-677-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "677",
+      "station": "[PL] Nowy Targ"
+    },
+    {
+      "ruleId": "connection-677-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "677",
+      "station": "[PL] Nowy Targ"
+    },
+    {
+      "ruleId": "connection-697-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 30,
+      "referenceMinutes": 300
+    },
+    {
+      "ruleId": "connection-697-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 30,
+      "referenceMinutes": 300
+    },
+    {
+      "ruleId": "connection-719-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 50,
+      "referenceMinutes": 300
+    },
+    {
+      "ruleId": "connection-719-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "719",
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    {
+      "ruleId": "connection-719-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 50,
+      "referenceMinutes": 300
+    },
+    {
+      "ruleId": "connection-719-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "719",
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    {
+      "ruleId": "connection-955-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 60,
+      "referenceMinutes": 120
+    },
+    {
+      "ruleId": "connection-955-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 60,
+      "referenceMinutes": 120
+    },
+    {
+      "ruleId": "connection-1027-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1027",
+      "station": "Hurbanovo-Hl.S."
+    },
+    {
+      "ruleId": "connection-1027-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1027",
+      "station": "Hurbanovo-Hl.S."
+    },
+    {
+      "ruleId": "connection-1172-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1171",
+      "station": "Nová Bystřice"
+    },
+    {
+      "ruleId": "connection-1172-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1171",
+      "station": "Nová Bystřice"
+    },
+    {
+      "ruleId": "connection-1190-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 31,
+      "referenceMinutes": 62
+    },
+    {
+      "ruleId": "connection-1190-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 31,
+      "referenceMinutes": 62
+    },
+    {
+      "ruleId": "connection-1205-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 80,
+      "referenceMinutes": 40
+    },
+    {
+      "ruleId": "connection-1205-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1205",
+      "station": "Brno-Řečkovice"
+    },
+    {
+      "ruleId": "connection-1205-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1206",
+      "station": "Brno-Řečkovice"
+    },
+    {
+      "ruleId": "connection-1205-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 80,
+      "referenceMinutes": 40
+    },
+    {
+      "ruleId": "connection-1205-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1205",
+      "station": "Brno-Řečkovice"
+    },
+    {
+      "ruleId": "connection-1205-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1206",
+      "station": "Brno-Řečkovice"
+    },
+    {
+      "ruleId": "connection-1378-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1378",
+      "station": "[HU] Putnok"
+    },
+    {
+      "ruleId": "connection-1378-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1394",
+      "station": "[HU] Putnok"
+    },
+    {
+      "ruleId": "connection-1378-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1378",
+      "station": "[HU] Putnok"
+    },
+    {
+      "ruleId": "connection-1378-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1394",
+      "station": "[HU] Putnok"
+    },
+    {
+      "ruleId": "connection-1562-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1562",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-1562-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "48",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-1562-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1562",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-1562-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "48",
+      "station": "Český Brod"
+    },
+    {
+      "ruleId": "connection-1563-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1563",
+      "station": "Benešov-Hl.N."
+    },
+    {
+      "ruleId": "connection-1563-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "79",
+      "station": "Benešov-Hl.N."
+    },
+    {
+      "ruleId": "connection-1563-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1563",
+      "station": "Benešov-Hl.N."
+    },
+    {
+      "ruleId": "connection-1563-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "79",
+      "station": "Benešov-Hl.N."
+    },
+    {
+      "ruleId": "connection-1572-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1394",
+      "station": "[HU] Vadna"
+    },
+    {
+      "ruleId": "connection-1572-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1394",
+      "station": "[HU] Vadna"
+    },
+    {
+      "ruleId": "connection-1584-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1584",
+      "station": "Jánské Lázně [MtL]"
+    },
+    {
+      "ruleId": "connection-1584-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "575",
+      "station": "Žacléř"
+    },
+    {
+      "ruleId": "connection-1584-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1584",
+      "station": "Jánské Lázně [MtL]"
+    },
+    {
+      "ruleId": "connection-1584-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "575",
+      "station": "Žacléř"
+    },
+    {
+      "ruleId": "connection-1605-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "306",
+      "station": "Košice-Hl.S."
+    },
+    {
+      "ruleId": "connection-1605-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "306",
+      "station": "Košice-Hl.S."
+    },
+    {
+      "ruleId": "connection-1617-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 120,
+      "referenceMinutes": 60
+    },
+    {
+      "ruleId": "connection-1617-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 120,
+      "referenceMinutes": 60
+    },
+    {
+      "ruleId": "connection-1633-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 30,
+      "referenceMinutes": 15
+    },
+    {
+      "ruleId": "connection-1633-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 30,
+      "referenceMinutes": 15
+    },
+    {
+      "ruleId": "connection-1636-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 120,
+      "referenceMinutes": 240
+    },
+    {
+      "ruleId": "connection-1636-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 120,
+      "referenceMinutes": 240
+    },
+    {
+      "ruleId": "connection-1643-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1643",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1643-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "782",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1643-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1643",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1643-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "782",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1644-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1644",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1644-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "782",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1644-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1644",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1644-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "782",
+      "station": "Nová Sedlica"
+    },
+    {
+      "ruleId": "connection-1648-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "434",
+      "station": "[DE] Sebnitz"
+    },
+    {
+      "ruleId": "connection-1648-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "434",
+      "station": "[DE] Sebnitz"
+    },
+    {
+      "ruleId": "connection-1649-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "921",
+      "station": "Šenov u Nového Jičína"
+    },
+    {
+      "ruleId": "connection-1649-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "921",
+      "station": "Šenov u Nového Jičína"
+    },
+    {
+      "ruleId": "connection-1651-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 40,
+      "referenceMinutes": 160
+    },
+    {
+      "ruleId": "connection-1651-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "741",
+      "station": "Přibram - Zdaboř"
+    },
+    {
+      "ruleId": "connection-1651-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 40,
+      "referenceMinutes": 160
+    },
+    {
+      "ruleId": "connection-1651-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "741",
+      "station": "Přibram - Zdaboř"
+    },
+    {
+      "ruleId": "connection-1652-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1652",
+      "station": "Třinec-Borek"
+    },
+    {
+      "ruleId": "connection-1652-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "833",
+      "station": "Třinec-Borek"
+    },
+    {
+      "ruleId": "connection-1652-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1652",
+      "station": "Třinec-Borek"
+    },
+    {
+      "ruleId": "connection-1652-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "833",
+      "station": "Třinec-Borek"
+    },
+    {
+      "ruleId": "connection-1653-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1653",
+      "station": "Prostějov-Krasice"
+    },
+    {
+      "ruleId": "connection-1653-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "51",
+      "station": "Prostějov-Krasice"
+    },
+    {
+      "ruleId": "connection-1653-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "1653",
+      "station": "Prostějov-Krasice"
+    },
+    {
+      "ruleId": "connection-1653-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "51",
+      "station": "Prostějov-Krasice"
+    },
+    {
+      "ruleId": "connection-1655-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 98,
+      "referenceMinutes": 49
+    },
+    {
+      "ruleId": "connection-1655-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "159",
+      "station": "Strakonice - Přední Ptákovice"
+    },
+    {
+      "ruleId": "connection-1655-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 98,
+      "referenceMinutes": 49
+    },
+    {
+      "ruleId": "connection-1655-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "159",
+      "station": "Strakonice - Přední Ptákovice"
+    },
+    {
+      "ruleId": "connection-1657-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 60,
+      "referenceMinutes": 29
+    },
+    {
+      "ruleId": "connection-1657-forward",
+      "type": "shortening-excludes-anchor",
+      "lineId": "501",
+      "station": "Košice-Predmestie"
+    },
+    {
+      "ruleId": "connection-1657-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 60,
+      "referenceMinutes": 29
+    },
+    {
+      "ruleId": "connection-1657-reverse",
+      "type": "shortening-excludes-anchor",
+      "lineId": "501",
+      "station": "Košice-Predmestie"
+    },
+    {
+      "ruleId": "connection-1665-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 30,
+      "referenceMinutes": 300
+    },
+    {
+      "ruleId": "connection-1665-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 30,
+      "referenceMinutes": 300
+    },
+    {
+      "ruleId": "connection-1666-forward",
+      "type": "interval-difference",
+      "dependentMinutes": 165,
+      "referenceMinutes": 55
+    },
+    {
+      "ruleId": "connection-1666-forward",
+      "type": "hierarchy",
+      "dependentType": "AJ",
+      "referenceType": "Ps"
+    },
+    {
+      "ruleId": "connection-1666-reverse",
+      "type": "interval-difference",
+      "dependentMinutes": 165,
+      "referenceMinutes": 55
+    },
+    {
+      "ruleId": "connection-1666-reverse",
+      "type": "hierarchy",
+      "dependentType": "AJ",
+      "referenceType": "Ps"
+    },
+    {
+      "ruleId": "connection-1681-forward",
+      "type": "hierarchy",
+      "dependentType": "Sh",
+      "referenceType": "S"
+    },
+    {
+      "ruleId": "connection-1681-reverse",
+      "type": "hierarchy",
+      "dependentType": "Sh",
+      "referenceType": "S"
+    }
+  ],
+  "evidence": {
+    "connection-43-forward": {
+      "line": "ČD Os 23902 — Kocanda (#43)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=zdic>[8]+5;<[0]=zdic<[8]-5",
+        "offsetMinutes": null
+      },
+      "station": "Mirošov"
+    },
+    "connection-43-reverse": {
+      "line": "ČD Os 23902 — Kocanda (#43)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=zdic>[8]+5;<[0]=zdic<[8]-5",
+        "offsetMinutes": null
+      },
+      "station": "Mirošov"
+    },
+    "connection-51-forward": {
+      "line": "ČD Os 18495 — Hrošice (#51)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Prostějov-Krasice"
+    },
+    "connection-51-reverse": {
+      "line": "ČD Os 18495 — Hrošice (#51)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Prostějov-Krasice"
+    },
+    "connection-57-forward": {
+      "line": "ČD Os 23086 (#57)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=olkej>[6]+9;<[0]=olkej<[6]-10",
+        "offsetMinutes": null
+      },
+      "station": "Nedvědice"
+    },
+    "connection-57-reverse": {
+      "line": "ČD Os 23086 (#57)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=olkej>[6]+9;<[0]=olkej<[6]-10",
+        "offsetMinutes": null
+      },
+      "station": "Nedvědice"
+    },
+    "connection-79-forward": {
+      "line": "ČD Os 26626 — Zaješice (#79)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Benešov-Hl.N."
+    },
+    "connection-79-reverse": {
+      "line": "ČD Os 26626 — Zaješice (#79)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Benešov-Hl.N."
+    },
+    "connection-87-forward": {
+      "line": "ČD Os 15988 — Sokoleč (#87)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=kukuc>[3]+5;<[0]=kukuc<[3]-5",
+        "offsetMinutes": null
+      },
+      "station": "Český Brod"
+    },
+    "connection-87-reverse": {
+      "line": "ČD Os 15988 — Sokoleč (#87)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=kukuc>[3]+5;<[0]=kukuc<[3]-5",
+        "offsetMinutes": null
+      },
+      "station": "Český Brod"
+    },
+    "connection-131-forward": {
+      "line": "ČD Os 20243 — Páteční (#131)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=tchor<[0]+9;<[0]=tchor>[0]-5",
+        "offsetMinutes": null
+      },
+      "station": "Louny - Zahradní Město"
+    },
+    "connection-131-reverse": {
+      "line": "ČD Os 20243 — Páteční (#131)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=tchor<[0]+9;<[0]=tchor>[0]-5",
+        "offsetMinutes": null
+      },
+      "station": "Louny - Zahradní Město"
+    },
+    "connection-136-forward": {
+      "line": "ČD Os 21340 — Sokol (#136)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=gi<[1]-10;<[0]=gi>[1]+4",
+        "offsetMinutes": null
+      },
+      "station": "Modřice"
+    },
+    "connection-136-reverse": {
+      "line": "ČD Os 21340 — Sokol (#136)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=gi<[1]-10;<[0]=gi>[1]+4",
+        "offsetMinutes": null
+      },
+      "station": "Modřice"
+    },
+    "connection-200-forward": {
+      "line": "DPHnM Ps 72101 — Hluz (#200)",
+      "reason": "Shared corridor variant of DPHnM Ps 72100 — Slav (#1496); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[2]=5;",
+        "offsetMinutes": null
+      },
+      "station": "Hranice na Moravě-Drahotuše"
+    },
+    "connection-200-reverse": {
+      "line": "DPHnM Ps 72101 — Hluz (#200)",
+      "reason": "Shared corridor variant of DPHnM Ps 72100 — Slav (#1496); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[2]=5;",
+        "offsetMinutes": null
+      },
+      "station": "Hranice na Moravě-Drahotuše"
+    },
+    "connection-306-forward": {
+      "line": "ZSSK S 0314 — Rýchlik Šíp (#306)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Hl.S."
+    },
+    "connection-306-reverse": {
+      "line": "ZSSK S 0314 — Rýchlik Šíp (#306)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Hl.S."
+    },
+    "connection-313-forward": {
+      "line": "ČD S 0086c — Kamenný Pardál (#313)",
+      "reason": "Shared corridor variant of OBB S 0086cb — Steiner (#1675); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[5]=21;",
+        "offsetMinutes": null
+      },
+      "station": "České Budějovice-Nové Vráto"
+    },
+    "connection-313-reverse": {
+      "line": "ČD S 0086c — Kamenný Pardál (#313)",
+      "reason": "Shared corridor variant of OBB S 0086cb — Steiner (#1675); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[5]=21;",
+        "offsetMinutes": null
+      },
+      "station": "České Budějovice-Nové Vráto"
+    },
+    "connection-363-forward": {
+      "line": "ČD Os 30501 (#363)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";[0]=\"420\";",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Rubenau"
+    },
+    "connection-363-reverse": {
+      "line": "ČD Os 30501 (#363)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";[0]=\"420\";",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Rubenau"
+    },
+    "connection-434-forward": {
+      "line": "ČD Os 10166 — Rumburak (#434)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Sebnitz"
+    },
+    "connection-434-reverse": {
+      "line": "ČD Os 10166 — Rumburak (#434)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Sebnitz"
+    },
+    "connection-435-forward": {
+      "line": "DB Os 30504 — Bautzener (#435)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Bautzen"
+    },
+    "connection-435-reverse": {
+      "line": "DB Os 30504 — Bautzener (#435)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Bautzen"
+    },
+    "connection-472-forward": {
+      "line": "ČD Os 19588 — Leoš (#472)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Ostrava-Výškovice"
+    },
+    "connection-472-reverse": {
+      "line": "ČD Os 19588 — Leoš (#472)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Ostrava-Výškovice"
+    },
+    "connection-501-forward": {
+      "line": "ZSSK Os 82104 (#501)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Predmestie"
+    },
+    "connection-501-reverse": {
+      "line": "ZSSK Os 82104 (#501)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Predmestie"
+    },
+    "connection-560-forward": {
+      "line": "ZSSK S 0160t — Bílá Paní (#560)",
+      "reason": "Shared corridor variant of MtL S 0160tb — Bílá Madam (#1604); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=22;",
+        "offsetMinutes": null
+      },
+      "station": "Ilava-Pruské"
+    },
+    "connection-560-reverse": {
+      "line": "ZSSK S 0160t — Bílá Paní (#560)",
+      "reason": "Shared corridor variant of MtL S 0160tb — Bílá Madam (#1604); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=22;",
+        "offsetMinutes": null
+      },
+      "station": "Ilava-Pruské"
+    },
+    "connection-575-forward": {
+      "line": "ČD Os 48957 — Žacléřská Sova (#575)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Žacléř"
+    },
+    "connection-575-reverse": {
+      "line": "ČD Os 48957 — Žacléřská Sova (#575)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Žacléř"
+    },
+    "connection-609-forward": {
+      "line": "ČD Os 0128kb — Komerčan (#609)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": "code=komerc;[0]=27;",
+        "offsetMinutes": null
+      },
+      "station": "Slaný-Hl.N."
+    },
+    "connection-609-reverse": {
+      "line": "ČD Os 0128kb — Komerčan (#609)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": "code=komerc;[0]=27;",
+        "offsetMinutes": null
+      },
+      "station": "Slaný-Hl.N."
+    },
+    "connection-632-forward": {
+      "line": "UZ S 0137c — Dobron (#632)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[6]=norod>[0]-4;<[6]=norod<[0]+4",
+        "offsetMinutes": null
+      },
+      "station": "[UA] Chop"
+    },
+    "connection-632-reverse": {
+      "line": "UZ S 0137c — Dobron (#632)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[6]=norod>[0]-4;<[6]=norod<[0]+4",
+        "offsetMinutes": null
+      },
+      "station": "[UA] Chop"
+    },
+    "connection-666-forward": {
+      "line": "ČD Os 21320 — Dva králíci (#666)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=rsvob>[3]+5;<[0]=rsvob<[3]-5",
+        "offsetMinutes": null
+      },
+      "station": "Praha-Radotín"
+    },
+    "connection-666-reverse": {
+      "line": "ČD Os 21320 — Dva králíci (#666)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=rsvob>[3]+5;<[0]=rsvob<[3]-5",
+        "offsetMinutes": null
+      },
+      "station": "Praha-Radotín"
+    },
+    "connection-677-forward": {
+      "line": "ZSSK S 0141 — Starý Kominík (#677)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=nowbr>[11]+7;<[0]=nowbr<[11]-7",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowy Targ"
+    },
+    "connection-677-reverse": {
+      "line": "ZSSK S 0141 — Starý Kominík (#677)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=nowbr>[11]+7;<[0]=nowbr<[11]-7",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowy Targ"
+    },
+    "connection-697-forward": {
+      "line": "ČD S 0088b — Spal (#697)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=horska>[1]-10;<[0]=horska<[1]-15",
+        "offsetMinutes": null
+      },
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    "connection-697-reverse": {
+      "line": "ČD S 0088b — Spal (#697)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=horska>[1]-10;<[0]=horska<[1]-15",
+        "offsetMinutes": null
+      },
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    "connection-719-forward": {
+      "line": "ČD Os 15515 — Rumbaba (#719)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=horska>[1]-10;<[0]=horska<[1]-15",
+        "offsetMinutes": null
+      },
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    "connection-719-reverse": {
+      "line": "ČD Os 15515 — Rumbaba (#719)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=horska>[1]-10;<[0]=horska<[1]-15",
+        "offsetMinutes": null
+      },
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    "connection-741-forward": {
+      "line": "ČD Os 13427 — Myrha (#741)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Přibram - Zdaboř"
+    },
+    "connection-741-reverse": {
+      "line": "ČD Os 13427 — Myrha (#741)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Přibram - Zdaboř"
+    },
+    "connection-782-forward": {
+      "line": "ZSSK Os 31289 — Cirocha (#782)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Sedlica"
+    },
+    "connection-782-reverse": {
+      "line": "ZSSK Os 31289 — Cirocha (#782)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Sedlica"
+    },
+    "connection-833-forward": {
+      "line": "ČD Os 17163 — Guty (#833)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=24;",
+        "offsetMinutes": null
+      },
+      "station": "Třinec-Borek"
+    },
+    "connection-833-reverse": {
+      "line": "ČD Os 17163 — Guty (#833)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=24;",
+        "offsetMinutes": null
+      },
+      "station": "Třinec-Borek"
+    },
+    "connection-921-forward": {
+      "line": "ČD Os 11441 — Strava (#921)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Šenov u Nového Jičína"
+    },
+    "connection-921-reverse": {
+      "line": "ČD Os 11441 — Strava (#921)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Šenov u Nového Jičína"
+    },
+    "connection-940-forward": {
+      "line": "ČD Ps 97123 — Ludevít (#940)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Klatovy-Sobětice [MtL]"
+    },
+    "connection-940-reverse": {
+      "line": "ČD Ps 97123 — Ludevít (#940)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Klatovy-Sobětice [MtL]"
+    },
+    "connection-946-forward": {
+      "line": "ČD Os 87112 — Zámorka (#946)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[4]=zakl>[0]+5;<[4]=zakl<[0]-5",
+        "offsetMinutes": null
+      },
+      "station": "Lanžov"
+    },
+    "connection-946-reverse": {
+      "line": "ČD Os 87112 — Zámorka (#946)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[4]=zakl>[0]+5;<[4]=zakl<[0]-5",
+        "offsetMinutes": null
+      },
+      "station": "Lanžov"
+    },
+    "connection-955-forward": {
+      "line": "DB S 160 — Chamer (#955)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[1]=BEX23<[0]+7;<[1]=BEX23>[0]-9",
+        "offsetMinutes": null
+      },
+      "station": "Plzeň - Skvrňany [pBEX]"
+    },
+    "connection-955-reverse": {
+      "line": "DB S 160 — Chamer (#955)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[1]=BEX23<[0]+7;<[1]=BEX23>[0]-9",
+        "offsetMinutes": null
+      },
+      "station": "Plzeň - Skvrňany [pBEX]"
+    },
+    "connection-1004-forward": {
+      "line": "ČD Os 10888 — On (#1004)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=420;",
+        "offsetMinutes": null
+      },
+      "station": "Sobotka-Hl.N."
+    },
+    "connection-1004-reverse": {
+      "line": "ČD Os 10888 — On (#1004)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=420;",
+        "offsetMinutes": null
+      },
+      "station": "Sobotka-Hl.N."
+    },
+    "connection-1027-forward": {
+      "line": "MÁV S 0092h — Tata Martin (#1027)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[2]=rotor>[4]+9;<[2]=rotor<[4]-9",
+        "offsetMinutes": null
+      },
+      "station": "Hurbanovo-Hl.S."
+    },
+    "connection-1027-reverse": {
+      "line": "MÁV S 0092h — Tata Martin (#1027)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[2]=rotor>[4]+9;<[2]=rotor<[4]-9",
+        "offsetMinutes": null
+      },
+      "station": "Hurbanovo-Hl.S."
+    },
+    "connection-1050-forward": {
+      "line": "ČD S 0128k — Mystik (#1050)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Kladno-Hl.N."
+    },
+    "connection-1050-reverse": {
+      "line": "ČD S 0128k — Mystik (#1050)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Kladno-Hl.N."
+    },
+    "connection-1129-forward": {
+      "line": "ČD Os 11926 — Kanec (#1129)",
+      "reason": "Shared corridor variant of ČD Os 11926b — Bukovský Kanec (#1578); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=75;",
+        "offsetMinutes": null
+      },
+      "station": "Lomnice"
+    },
+    "connection-1129-reverse": {
+      "line": "ČD Os 11926 — Kanec (#1129)",
+      "reason": "Shared corridor variant of ČD Os 11926b — Bukovský Kanec (#1578); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=75;",
+        "offsetMinutes": null
+      },
+      "station": "Lomnice"
+    },
+    "connection-1130-forward": {
+      "line": "ČD Os 11927 — Modrý Svit (#1130)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Kunštát"
+    },
+    "connection-1130-reverse": {
+      "line": "ČD Os 11927 — Modrý Svit (#1130)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Kunštát"
+    },
+    "connection-1171-forward": {
+      "line": "ČD Os 31267 — Daněk (#1171)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Bystřice"
+    },
+    "connection-1171-reverse": {
+      "line": "ČD Os 31267 — Daněk (#1171)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Bystřice"
+    },
+    "connection-1172-forward": {
+      "line": "ČD Os 31267b — Český Daněk (#1172)",
+      "reason": "Shared corridor variant of ČD Os 31267 — Daněk (#1171); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=90;",
+        "offsetMinutes": null
+      },
+      "station": "Suchdol nad Lužnicí"
+    },
+    "connection-1172-reverse": {
+      "line": "ČD Os 31267b — Český Daněk (#1172)",
+      "reason": "Shared corridor variant of ČD Os 31267 — Daněk (#1171); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=90;",
+        "offsetMinutes": null
+      },
+      "station": "Suchdol nad Lužnicí"
+    },
+    "connection-1181-forward": {
+      "line": "ČD Os 21026 — Třemšínská Víla (#1181)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Zbelítov"
+    },
+    "connection-1181-reverse": {
+      "line": "ČD Os 21026 — Třemšínská Víla (#1181)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Zbelítov"
+    },
+    "connection-1190-forward": {
+      "line": "ČD Os 19588b — Letištní Leoš (#1190)",
+      "reason": "Shared corridor variant of ČD Os 19588 — Leoš (#472); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=15;",
+        "offsetMinutes": null
+      },
+      "station": "Ostrava-Výškovice"
+    },
+    "connection-1190-reverse": {
+      "line": "ČD Os 19588b — Letištní Leoš (#1190)",
+      "reason": "Shared corridor variant of ČD Os 19588 — Leoš (#472); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=15;",
+        "offsetMinutes": null
+      },
+      "station": "Ostrava-Výškovice"
+    },
+    "connection-1205-forward": {
+      "line": "ČD Os 92075 — Sjezdovka (#1205)",
+      "reason": "Shared corridor variant of ČD Os 92075b — Krátká Sjezdovka (#1206); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=20;",
+        "offsetMinutes": null
+      },
+      "station": "Brno-Řečkovice"
+    },
+    "connection-1205-reverse": {
+      "line": "ČD Os 92075 — Sjezdovka (#1205)",
+      "reason": "Shared corridor variant of ČD Os 92075b — Krátká Sjezdovka (#1206); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=20;",
+        "offsetMinutes": null
+      },
+      "station": "Brno-Řečkovice"
+    },
+    "connection-1206-forward": {
+      "line": "ČD Os 92075b — Krátká Sjezdovka (#1206)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Brno-Řečkovice"
+    },
+    "connection-1206-reverse": {
+      "line": "ČD Os 92075b — Krátká Sjezdovka (#1206)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Brno-Řečkovice"
+    },
+    "connection-1217-forward": {
+      "line": "PKP Os 0208-3 — Scinawka (#1217)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=40;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Kłodzko"
+    },
+    "connection-1217-reverse": {
+      "line": "PKP Os 0208-3 — Scinawka (#1217)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=40;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Kłodzko"
+    },
+    "connection-1219-forward": {
+      "line": "PKP Os 0209 — Krotka Scinawka (#1219)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowa Ruda"
+    },
+    "connection-1219-reverse": {
+      "line": "PKP Os 0209 — Krotka Scinawka (#1219)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowa Ruda"
+    },
+    "connection-1305-forward": {
+      "line": "CRPD Ps 17962 — Pomahá (#1305)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";[0]=\"360\";",
+        "offsetMinutes": null
+      },
+      "station": "Kozojedy"
+    },
+    "connection-1305-reverse": {
+      "line": "CRPD Ps 17962 — Pomahá (#1305)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";[0]=\"360\";",
+        "offsetMinutes": null
+      },
+      "station": "Kozojedy"
+    },
+    "connection-1306-forward": {
+      "line": "CRPD Ps 17961 — Krychlá (#1306)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";[0]=\"360\";",
+        "offsetMinutes": null
+      },
+      "station": "Radnice-Hl.N."
+    },
+    "connection-1306-reverse": {
+      "line": "CRPD Ps 17961 — Krychlá (#1306)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";[0]=\"360\";",
+        "offsetMinutes": null
+      },
+      "station": "Radnice-Hl.N."
+    },
+    "connection-1335-forward": {
+      "line": "ČD Os 21026b — Třemšínská Víla (#1335)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=40;",
+        "offsetMinutes": null
+      },
+      "station": "Milevsko"
+    },
+    "connection-1335-reverse": {
+      "line": "ČD Os 21026b — Třemšínská Víla (#1335)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=40;",
+        "offsetMinutes": null
+      },
+      "station": "Milevsko"
+    },
+    "connection-1342-forward": {
+      "line": "pBEX S 83421 — Slovácký Express (#1342)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Břeclav-Sever [pBEX]"
+    },
+    "connection-1342-reverse": {
+      "line": "pBEX S 83421 — Slovácký Express (#1342)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Břeclav-Sever [pBEX]"
+    },
+    "connection-1347-forward": {
+      "line": "pBEX C 83411 — Západní Šíp (#1347)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": "code=BEX11;[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Praha-Nová Libeň"
+    },
+    "connection-1347-reverse": {
+      "line": "pBEX C 83411 — Západní Šíp (#1347)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": "code=BEX11;[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Praha-Nová Libeň"
+    },
+    "connection-1377-forward": {
+      "line": "MÁV S 1 — Sátor (#1377)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=takta<[4]+4;<[0]=takta>[4]-4",
+        "offsetMinutes": null
+      },
+      "station": "[HU] Encs"
+    },
+    "connection-1377-reverse": {
+      "line": "MÁV S 1 — Sátor (#1377)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=takta<[4]+4;<[0]=takta>[4]-4",
+        "offsetMinutes": null
+      },
+      "station": "[HU] Encs"
+    },
+    "connection-1378-forward": {
+      "line": "ZSSK Os 80073 — Hungároš (#1378)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=kazin<[14]+5;<[0]=kazin<[14]-5",
+        "offsetMinutes": null
+      },
+      "station": "[HU] Putnok"
+    },
+    "connection-1378-reverse": {
+      "line": "ZSSK Os 80073 — Hungároš (#1378)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=kazin<[14]+5;<[0]=kazin<[14]-5",
+        "offsetMinutes": null
+      },
+      "station": "[HU] Putnok"
+    },
+    "connection-1410-forward": {
+      "line": "pPR C 501 — Tatranský Oblúk (#1410)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Bratislava-Nivy"
+    },
+    "connection-1410-reverse": {
+      "line": "pPR C 501 — Tatranský Oblúk (#1410)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Bratislava-Nivy"
+    },
+    "connection-1413-forward": {
+      "line": "pPR C 501b — Krátký Tatranský Oblúk (#1413)",
+      "reason": "Shared corridor variant of pPR C 501 — Tatranský Oblúk (#1410); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=120;",
+        "offsetMinutes": null
+      },
+      "station": "Bratislava-Nivy"
+    },
+    "connection-1413-reverse": {
+      "line": "pPR C 501b — Krátký Tatranský Oblúk (#1413)",
+      "reason": "Shared corridor variant of pPR C 501 — Tatranský Oblúk (#1410); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=120;",
+        "offsetMinutes": null
+      },
+      "station": "Bratislava-Nivy"
+    },
+    "connection-1438-forward": {
+      "line": "pPR Os 503A — Křemešnická Spojka (#1438)",
+      "reason": "Legacy interval +offset converted to departure anchor including forward initial dwell",
+      "legacy": {
+        "timingField": "",
+        "offsetMinutes": 0
+      },
+      "station": "Pelhřimov-Strměchy"
+    },
+    "connection-1438-reverse": {
+      "line": "pPR Os 503A — Křemešnická Spojka (#1438)",
+      "reason": "Legacy interval +offset converted to departure anchor including forward initial dwell",
+      "legacy": {
+        "timingField": "",
+        "offsetMinutes": 0
+      },
+      "station": "Pelhřimov-Strměchy"
+    },
+    "connection-1439-forward": {
+      "line": "pPR Os 503B — Křemešnická Spojka (#1439)",
+      "reason": "Shared corridor variant of pPR Os 503A — Křemešnická Spojka (#1438); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": "",
+        "offsetMinutes": 60
+      },
+      "station": "Pelhřimov-Strměchy"
+    },
+    "connection-1439-reverse": {
+      "line": "pPR Os 503B — Křemešnická Spojka (#1439)",
+      "reason": "Shared corridor variant of pPR Os 503A — Křemešnická Spojka (#1438); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": "",
+        "offsetMinutes": 60
+      },
+      "station": "Pelhřimov-Strměchy"
+    },
+    "connection-1456-forward": {
+      "line": "pDMD Ps 2b (#1456)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=DMDAIR1<[0]-15;<[0]=DMDAIR1>[0]-15",
+        "offsetMinutes": null
+      },
+      "station": "Plzeň-Lhota-Letiště [pDMD]"
+    },
+    "connection-1456-reverse": {
+      "line": "pDMD Ps 2b (#1456)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=DMDAIR1<[0]-15;<[0]=DMDAIR1>[0]-15",
+        "offsetMinutes": null
+      },
+      "station": "Plzeň-Lhota-Letiště [pDMD]"
+    },
+    "connection-1457-forward": {
+      "line": "pDMD Ps 2a (#1457)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=DMDAIR1>[1]-15;<[0]=DMDAIR1<[1]-15",
+        "offsetMinutes": null
+      },
+      "station": "Přibram-Dlouhá Lhota-Letiště [pDMD]"
+    },
+    "connection-1457-reverse": {
+      "line": "pDMD Ps 2a (#1457)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=DMDAIR1>[1]-15;<[0]=DMDAIR1<[1]-15",
+        "offsetMinutes": null
+      },
+      "station": "Přibram-Dlouhá Lhota-Letiště [pDMD]"
+    },
+    "connection-1471-forward": {
+      "line": "ČD Ps 21026c — Třemšínská Orlická Víla (#1471)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=vltav<[5]+5;<[0]=vltav>[5]-6",
+        "offsetMinutes": null
+      },
+      "station": "Orlík nad Vltavou-Zámek [PPS]"
+    },
+    "connection-1471-reverse": {
+      "line": "ČD Ps 21026c — Třemšínská Orlická Víla (#1471)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=vltav<[5]+5;<[0]=vltav>[5]-6",
+        "offsetMinutes": null
+      },
+      "station": "Orlík nad Vltavou-Zámek [PPS]"
+    },
+    "connection-1486-forward": {
+      "line": "CSA AJ 16 — Šumavský Kamzík (#1486)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";>[0]=\"1020\";<[1]=\"480\"",
+        "offsetMinutes": null
+      },
+      "station": "Poprad-Terminál [CSA]"
+    },
+    "connection-1486-reverse": {
+      "line": "CSA AJ 16 — Šumavský Kamzík (#1486)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";>[0]=\"1020\";<[1]=\"480\"",
+        "offsetMinutes": null
+      },
+      "station": "České Budějovice-Terminál [CSA]"
+    },
+    "connection-1488-forward": {
+      "line": "MtL AJ 2 — Horská Letuška (#1488)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": "code=horska;[0]=\"360\";",
+        "offsetMinutes": null
+      },
+      "station": "České Budějovice-Terminál [CSA]"
+    },
+    "connection-1488-reverse": {
+      "line": "MtL AJ 2 — Horská Letuška (#1488)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": "code=horska;[0]=\"360\";",
+        "offsetMinutes": null
+      },
+      "station": "České Budějovice-Terminál [CSA]"
+    },
+    "connection-1493-forward": {
+      "line": "pBEX S 83421b — Slovácký Express (#1493)",
+      "reason": "Shared corridor variant of pBEX S 83421 — Slovácký Express (#1342); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=30;",
+        "offsetMinutes": null
+      },
+      "station": "Břeclav-Sever [pBEX]"
+    },
+    "connection-1493-reverse": {
+      "line": "pBEX S 83421b — Slovácký Express (#1493)",
+      "reason": "Shared corridor variant of pBEX S 83421 — Slovácký Express (#1342); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=30;",
+        "offsetMinutes": null
+      },
+      "station": "Břeclav-Sever [pBEX]"
+    },
+    "connection-1496-forward": {
+      "line": "DPHnM Ps 72100 — Slav (#1496)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[2]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Hranice na Moravě-Drahotuše"
+    },
+    "connection-1496-reverse": {
+      "line": "DPHnM Ps 72100 — Slav (#1496)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[2]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Hranice na Moravě-Drahotuše"
+    },
+    "connection-1497-forward": {
+      "line": "DPHnM Ps 72102 — Hrab (#1497)",
+      "reason": "Shared corridor variant of DPHnM Ps 72100 — Slav (#1496); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[2]=10;",
+        "offsetMinutes": null
+      },
+      "station": "Hranice na Moravě-Drahotuše"
+    },
+    "connection-1497-reverse": {
+      "line": "DPHnM Ps 72102 — Hrab (#1497)",
+      "reason": "Shared corridor variant of DPHnM Ps 72100 — Slav (#1496); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[2]=10;",
+        "offsetMinutes": null
+      },
+      "station": "Hranice na Moravě-Drahotuše"
+    },
+    "connection-1562-forward": {
+      "line": "ČD Os 15988b — Sokolák (#1562)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=kukuc>[3]-5;<[0]=kukuc<[3]+5",
+        "offsetMinutes": null
+      },
+      "station": "Český Brod"
+    },
+    "connection-1562-reverse": {
+      "line": "ČD Os 15988b — Sokolák (#1562)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=kukuc>[3]-5;<[0]=kukuc<[3]+5",
+        "offsetMinutes": null
+      },
+      "station": "Český Brod"
+    },
+    "connection-1563-forward": {
+      "line": "ČD Os 26626b — Horoušanská Zaječice (#1563)",
+      "reason": "Shared corridor variant of ČD Os 26626 — Zaješice (#79); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=36;",
+        "offsetMinutes": null
+      },
+      "station": "Benešov-Hl.N."
+    },
+    "connection-1563-reverse": {
+      "line": "ČD Os 26626b — Horoušanská Zaječice (#1563)",
+      "reason": "Shared corridor variant of ČD Os 26626 — Zaješice (#79); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=36;",
+        "offsetMinutes": null
+      },
+      "station": "Benešov-Hl.N."
+    },
+    "connection-1572-forward": {
+      "line": "MÁV Ox 3 — Perkupatnok (#1572)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=kazin>[16]+5;<[0]=kazin<[16]-5",
+        "offsetMinutes": null
+      },
+      "station": "[HU] Vadna"
+    },
+    "connection-1572-reverse": {
+      "line": "MÁV Ox 3 — Perkupatnok (#1572)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=kazin>[16]+5;<[0]=kazin<[16]-5",
+        "offsetMinutes": null
+      },
+      "station": "[HU] Vadna"
+    },
+    "connection-1578-forward": {
+      "line": "ČD Os 11926b — Bukovský Kanec (#1578)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Lomnice"
+    },
+    "connection-1578-reverse": {
+      "line": "ČD Os 11926b — Bukovský Kanec (#1578)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Lomnice"
+    },
+    "connection-1581-forward": {
+      "line": "ČD Os 94438 — Vrchlá Pec (#1581)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Pec pod Sněžkou"
+    },
+    "connection-1581-reverse": {
+      "line": "ČD Os 94438 — Vrchlá Pec (#1581)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Pec pod Sněžkou"
+    },
+    "connection-1582-forward": {
+      "line": "ČD Os 94438b — Vrchlá Úp (#1582)",
+      "reason": "Shared corridor variant of ČD Os 94438 — Vrchlá Pec (#1581); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=28;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Kowary"
+    },
+    "connection-1582-reverse": {
+      "line": "ČD Os 94438b — Vrchlá Úp (#1582)",
+      "reason": "Shared corridor variant of ČD Os 94438 — Vrchlá Pec (#1581); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=28;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Kowary"
+    },
+    "connection-1584-forward": {
+      "line": "ČD Os 48957b — Janská Sova (#1584)",
+      "reason": "Shared corridor variant of ČD Os 48957 — Žacléřská Sova (#575); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=37;",
+        "offsetMinutes": null
+      },
+      "station": "Jánské Lázně [MtL]"
+    },
+    "connection-1584-reverse": {
+      "line": "ČD Os 48957b — Janská Sova (#1584)",
+      "reason": "Shared corridor variant of ČD Os 48957 — Žacléřská Sova (#575); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=37;",
+        "offsetMinutes": null
+      },
+      "station": "Jánské Lázně [MtL]"
+    },
+    "connection-1588-forward": {
+      "line": "MtL Ps 19153 — Čínov (#1588)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=7;",
+        "offsetMinutes": null
+      },
+      "station": "Klatovy-Hl.N."
+    },
+    "connection-1588-reverse": {
+      "line": "MtL Ps 19153 — Čínov (#1588)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=7;",
+        "offsetMinutes": null
+      },
+      "station": "Klatovy-Hl.N."
+    },
+    "connection-1604-forward": {
+      "line": "MtL S 0160tb — Bílá Madam (#1604)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Ilava-Pruské"
+    },
+    "connection-1604-reverse": {
+      "line": "MtL S 0160tb — Bílá Madam (#1604)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Ilava-Pruské"
+    },
+    "connection-1605-forward": {
+      "line": "MtL S 0314b — Krátký Rýchlik Šíp (#1605)",
+      "reason": "Shared corridor variant of ZSSK S 0314 — Rýchlik Šíp (#306); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=46;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Hl.S."
+    },
+    "connection-1605-reverse": {
+      "line": "MtL S 0314b — Krátký Rýchlik Šíp (#1605)",
+      "reason": "Shared corridor variant of ZSSK S 0314 — Rýchlik Šíp (#306); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=46;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Hl.S."
+    },
+    "connection-1613-forward": {
+      "line": "pVELA C 105 — Fialová Spojka (#1613)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[1]=VELA102>[2]+7;<[1]=VELA102<[2]-7",
+        "offsetMinutes": null
+      },
+      "station": "Kolín-Štítary"
+    },
+    "connection-1613-reverse": {
+      "line": "pVELA C 105 — Fialová Spojka (#1613)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[1]=VELA102>[2]+7;<[1]=VELA102<[2]-7",
+        "offsetMinutes": null
+      },
+      "station": "Kolín-Štítary"
+    },
+    "connection-1617-forward": {
+      "line": "pPR S 512 — Jesenické Podhůří (#1617)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=PR511<[2]+9;<[0]=PR511>[2]-9",
+        "offsetMinutes": null
+      },
+      "station": "Praděd"
+    },
+    "connection-1617-reverse": {
+      "line": "pPR S 512 — Jesenické Podhůří (#1617)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=PR511<[2]+9;<[0]=PR511>[2]-9",
+        "offsetMinutes": null
+      },
+      "station": "Praděd"
+    },
+    "connection-1622-forward": {
+      "line": "CSA AJ 23 — Západočeský Sokol (#1622)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";>[0]=\"480\";<[1]=\"1020\"",
+        "offsetMinutes": null
+      },
+      "station": "Plzeň-Terminál [CSA]"
+    },
+    "connection-1622-reverse": {
+      "line": "CSA AJ 23 — Západočeský Sokol (#1622)",
+      "reason": "Explicit quoted clock time",
+      "legacy": {
+        "timingField": ";>[0]=\"480\";<[1]=\"1020\"",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Terminál 2"
+    },
+    "connection-1624-forward": {
+      "line": "pBEX C 83423 — Česká Diagonála (#1624)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": "code=BEX23;>[0]=BEX11>[5]+5;<[0]=BEX11<[5]-5",
+        "offsetMinutes": null
+      },
+      "station": "Plzeň - Skvrňany [pBEX]"
+    },
+    "connection-1624-reverse": {
+      "line": "pBEX C 83423 — Česká Diagonála (#1624)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": "code=BEX23;>[0]=BEX11>[5]+5;<[0]=BEX11<[5]-5",
+        "offsetMinutes": null
+      },
+      "station": "Plzeň - Skvrňany [pBEX]"
+    },
+    "connection-1629-forward": {
+      "line": "MtL SC 2 — VRT 2 (#1629)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": "code=VRT20;[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Žilina-VRT [MtL]"
+    },
+    "connection-1629-reverse": {
+      "line": "MtL SC 2 — VRT 2 (#1629)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": "code=VRT20;[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Žilina-VRT [MtL]"
+    },
+    "connection-1631-forward": {
+      "line": "VRT SC 2 — VRT 2 (#1631)",
+      "reason": "Shared corridor variant of MtL SC 2 — VRT 2 (#1629); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=120;",
+        "offsetMinutes": null
+      },
+      "station": "Žilina-VRT [MtL]"
+    },
+    "connection-1631-reverse": {
+      "line": "VRT SC 2 — VRT 2 (#1631)",
+      "reason": "Shared corridor variant of MtL SC 2 — VRT 2 (#1629); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=120;",
+        "offsetMinutes": null
+      },
+      "station": "Žilina-VRT [MtL]"
+    },
+    "connection-1633-forward": {
+      "line": "ČD Ps 80074 — Rychlodievčenka (#1633)",
+      "reason": "Shared corridor variant of ČD Ps 80074b — Přímodievčenka (#1634); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=7;",
+        "offsetMinutes": null
+      },
+      "station": "Rožňava-VRT [VRT]"
+    },
+    "connection-1633-reverse": {
+      "line": "ČD Ps 80074 — Rychlodievčenka (#1633)",
+      "reason": "Shared corridor variant of ČD Ps 80074b — Přímodievčenka (#1634); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=7;",
+        "offsetMinutes": null
+      },
+      "station": "Rožňava-VRT [VRT]"
+    },
+    "connection-1634-forward": {
+      "line": "ČD Ps 80074b — Přímodievčenka (#1634)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Rožňava-VRT [VRT]"
+    },
+    "connection-1634-reverse": {
+      "line": "ČD Ps 80074b — Přímodievčenka (#1634)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Rožňava-VRT [VRT]"
+    },
+    "connection-1636-forward": {
+      "line": "pPR S 513 — Pod Chopkom (#1636)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": "code=PRpc;>[0]=VRT20>[1]+12;<[0]=VRT20<[1]-17",
+        "offsetMinutes": null
+      },
+      "station": "Brezno-Letiště [MtL]"
+    },
+    "connection-1636-reverse": {
+      "line": "pPR S 513 — Pod Chopkom (#1636)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": "code=PRpc;>[0]=VRT20>[1]+12;<[0]=VRT20<[1]-17",
+        "offsetMinutes": null
+      },
+      "station": "Brezno-Letiště [MtL]"
+    },
+    "connection-1637-forward": {
+      "line": "pPR Os 513A — Bystrianska Spojka (#1637)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=PRpc<[2]+10;<[0]=PRpc>[2]-7",
+        "offsetMinutes": null
+      },
+      "station": "Tále [pPR]"
+    },
+    "connection-1637-reverse": {
+      "line": "pPR Os 513A — Bystrianska Spojka (#1637)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=PRpc<[2]+10;<[0]=PRpc>[2]-7",
+        "offsetMinutes": null
+      },
+      "station": "Tále [pPR]"
+    },
+    "connection-1643-forward": {
+      "line": "ZSSK Os 31289b — Hámreská Cirocha (#1643)",
+      "reason": "Shared corridor variant of ZSSK Os 31289 — Cirocha (#782); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=20;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Sedlica"
+    },
+    "connection-1643-reverse": {
+      "line": "ZSSK Os 31289b — Hámreská Cirocha (#1643)",
+      "reason": "Shared corridor variant of ZSSK Os 31289 — Cirocha (#782); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=20;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Sedlica"
+    },
+    "connection-1644-forward": {
+      "line": "ZSSK Os 31289b — Rychlá Cirocha (#1644)",
+      "reason": "Shared corridor variant of ZSSK Os 31289 — Cirocha (#782); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=40;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Sedlica"
+    },
+    "connection-1644-reverse": {
+      "line": "ZSSK Os 31289b — Rychlá Cirocha (#1644)",
+      "reason": "Shared corridor variant of ZSSK Os 31289 — Cirocha (#782); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=40;",
+        "offsetMinutes": null
+      },
+      "station": "Nová Sedlica"
+    },
+    "connection-1648-forward": {
+      "line": "ČD Os 10166b — Krátký Rumburak (#1648)",
+      "reason": "Shared corridor variant of ČD Os 10166 — Rumburak (#434); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=60;",
+        "offsetMinutes": null
+      },
+      "station": "Šluknov"
+    },
+    "connection-1648-reverse": {
+      "line": "ČD Os 10166b — Krátký Rumburak (#1648)",
+      "reason": "Shared corridor variant of ČD Os 10166 — Rumburak (#434); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=60;",
+        "offsetMinutes": null
+      },
+      "station": "Šluknov"
+    },
+    "connection-1649-forward": {
+      "line": "ČD Os 11441b — Krátká Strava (#1649)",
+      "reason": "Shared corridor variant of ČD Os 11441 — Strava (#921); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=60;",
+        "offsetMinutes": null
+      },
+      "station": "Šenov u Nového Jičína"
+    },
+    "connection-1649-reverse": {
+      "line": "ČD Os 11441b — Krátká Strava (#1649)",
+      "reason": "Shared corridor variant of ČD Os 11441 — Strava (#921); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=60;",
+        "offsetMinutes": null
+      },
+      "station": "Šenov u Nového Jičína"
+    },
+    "connection-1650-forward": {
+      "line": "ČD Os 11927b — Krátký Modrý Svit (#1650)",
+      "reason": "Shared corridor variant of ČD Os 11927 — Modrý Svit (#1130); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=43;",
+        "offsetMinutes": null
+      },
+      "station": "Kunštát"
+    },
+    "connection-1650-reverse": {
+      "line": "ČD Os 11927b — Krátký Modrý Svit (#1650)",
+      "reason": "Shared corridor variant of ČD Os 11927 — Modrý Svit (#1130); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=43;",
+        "offsetMinutes": null
+      },
+      "station": "Kunštát"
+    },
+    "connection-1651-forward": {
+      "line": "ČD Os 13427b — Krátká Myrha (#1651)",
+      "reason": "Shared corridor variant of ČD Os 13427 — Myrha (#741); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=20;",
+        "offsetMinutes": null
+      },
+      "station": "Přibram - Zdaboř"
+    },
+    "connection-1651-reverse": {
+      "line": "ČD Os 13427b — Krátká Myrha (#1651)",
+      "reason": "Shared corridor variant of ČD Os 13427 — Myrha (#741); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=20;",
+        "offsetMinutes": null
+      },
+      "station": "Přibram - Zdaboř"
+    },
+    "connection-1652-forward": {
+      "line": "ČD Os 17163b — Krátké Guty (#1652)",
+      "reason": "Shared corridor variant of ČD Os 17163 — Guty (#833); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Třinec-Borek"
+    },
+    "connection-1652-reverse": {
+      "line": "ČD Os 17163b — Krátké Guty (#1652)",
+      "reason": "Shared corridor variant of ČD Os 17163 — Guty (#833); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "Třinec-Borek"
+    },
+    "connection-1653-forward": {
+      "line": "ČD Os 18495b — Krátká Hrošice (#1653)",
+      "reason": "Shared corridor variant of ČD Os 18495 — Hrošice (#51); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=42;",
+        "offsetMinutes": null
+      },
+      "station": "Prostějov-Krasice"
+    },
+    "connection-1653-reverse": {
+      "line": "ČD Os 18495b — Krátká Hrošice (#1653)",
+      "reason": "Shared corridor variant of ČD Os 18495 — Hrošice (#51); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=42;",
+        "offsetMinutes": null
+      },
+      "station": "Prostějov-Krasice"
+    },
+    "connection-1655-forward": {
+      "line": "DB S 989 — Hauzenzug (#1655)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=vosa>[0]-9;<[0]=vosa<[0]+9",
+        "offsetMinutes": null
+      },
+      "station": "Strakonice - Přední Ptákovice"
+    },
+    "connection-1655-reverse": {
+      "line": "DB S 989 — Hauzenzug (#1655)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=vosa>[0]-9;<[0]=vosa<[0]+9",
+        "offsetMinutes": null
+      },
+      "station": "Strakonice - Přední Ptákovice"
+    },
+    "connection-1656-forward": {
+      "line": "PKP S 48378c — Polský Skokánek (#1656)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Bielsko Biala - Glowna"
+    },
+    "connection-1656-reverse": {
+      "line": "PKP S 48378c — Polský Skokánek (#1656)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Bielsko Biala - Glowna"
+    },
+    "connection-1657-forward": {
+      "line": "MÁV S 82104b — Taktabájka (#1657)",
+      "reason": "Shared corridor variant of ZSSK Os 82104 (#501); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": "code=takta;[0]=14;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Predmestie"
+    },
+    "connection-1657-reverse": {
+      "line": "MÁV S 82104b — Taktabájka (#1657)",
+      "reason": "Shared corridor variant of ZSSK Os 82104 (#501); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": "code=takta;[0]=14;",
+        "offsetMinutes": null
+      },
+      "station": "Košice-Predmestie"
+    },
+    "connection-1659-forward": {
+      "line": "OBB S 151 — Hunder (#1659)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=pferde>[9]+5;<[0]=pferde<[9]-4",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Heidenreichstein"
+    },
+    "connection-1659-reverse": {
+      "line": "OBB S 151 — Hunder (#1659)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=pferde>[9]+5;<[0]=pferde<[9]-4",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Heidenreichstein"
+    },
+    "connection-1663-forward": {
+      "line": "OBB Os 137 — Gatt (#1663)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Sopron"
+    },
+    "connection-1663-reverse": {
+      "line": "OBB Os 137 — Gatt (#1663)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Sopron"
+    },
+    "connection-1665-forward": {
+      "line": "PKP S 0208-15 — Hajduk (#1665)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=horska<[1]-9;<[0]=horska>[1]-20",
+        "offsetMinutes": null
+      },
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    "connection-1665-reverse": {
+      "line": "PKP S 0208-15 — Hajduk (#1665)",
+      "reason": "Unclear transfer intent; exact departure offset preserved provisionally",
+      "legacy": {
+        "timingField": ";>[0]=horska<[1]-9;<[0]=horska>[1]-20",
+        "offsetMinutes": null
+      },
+      "station": "Jeseník-Mikulovice-Letiště"
+    },
+    "connection-1666-forward": {
+      "line": "MtL AJ 9 — Nowez (#1666)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=targova>[2]+5;<[0]=targova<[2]+15",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowy Targ-Letiště [MtL]"
+    },
+    "connection-1666-reverse": {
+      "line": "MtL AJ 9 — Nowez (#1666)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=targova>[2]+5;<[0]=targova<[2]+15",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowy Targ-Letiště [MtL]"
+    },
+    "connection-1667-forward": {
+      "line": "MtL Ps 22154 — Targova (#1667)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": "code=targova;>[0]=nowbr>[11]+9;<[0]=nowbr<[11]-5",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowy Targ"
+    },
+    "connection-1667-reverse": {
+      "line": "MtL Ps 22154 — Targova (#1667)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": "code=targova;>[0]=nowbr>[11]+9;<[0]=nowbr<[11]-5",
+        "offsetMinutes": null
+      },
+      "station": "[PL] Nowy Targ"
+    },
+    "connection-1670-forward": {
+      "line": "MtL Ps 0128kc — Švermovan (#1670)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=komerc>[2]+5;<[0]=komerc<[2]-5",
+        "offsetMinutes": null
+      },
+      "station": "Pchery-Křižovatka"
+    },
+    "connection-1670-reverse": {
+      "line": "MtL Ps 0128kc — Švermovan (#1670)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=komerc>[2]+5;<[0]=komerc<[2]-5",
+        "offsetMinutes": null
+      },
+      "station": "Pchery-Křižovatka"
+    },
+    "connection-1674-forward": {
+      "line": "OBB S 137b — Gatt (#1674)",
+      "reason": "Shared corridor variant of OBB Os 137 — Gatt (#1663); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": "code=sgatt;[0]=15;",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Sopron"
+    },
+    "connection-1674-reverse": {
+      "line": "OBB S 137b — Gatt (#1674)",
+      "reason": "Shared corridor variant of OBB Os 137 — Gatt (#1663); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": "code=sgatt;[0]=15;",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Sopron"
+    },
+    "connection-1675-forward": {
+      "line": "OBB S 0086cb — Steiner (#1675)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "České Budějovice-Nové Vráto"
+    },
+    "connection-1675-reverse": {
+      "line": "OBB S 0086cb — Steiner (#1675)",
+      "reason": "Universal offset; checked for corridor staggering below",
+      "legacy": {
+        "timingField": ";[0]=0;",
+        "offsetMinutes": null
+      },
+      "station": "České Budějovice-Nové Vráto"
+    },
+    "connection-1681-forward": {
+      "line": "OBB Sh 1371 — Brucker (#1681)",
+      "reason": "Same station; valid arrival-to-departure transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=sgatt<[5]+4;<[0]=sgatt>[5]-2",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Parndorf"
+    },
+    "connection-1681-reverse": {
+      "line": "OBB Sh 1371 — Brucker (#1681)",
+      "reason": "Same station; valid inbound-to-reference transfer and endpoint orientation",
+      "legacy": {
+        "timingField": ";>[0]=sgatt<[5]+4;<[0]=sgatt>[5]-2",
+        "offsetMinutes": null
+      },
+      "station": "[AT] Parndorf"
+    },
+    "connection-1683-forward": {
+      "line": "DB Os 30504b — Bautzener (#1683)",
+      "reason": "Shared corridor variant of DB Os 30504 — Bautzener (#435); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=30;",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Bautzen"
+    },
+    "connection-1683-reverse": {
+      "line": "DB Os 30504b — Bautzener (#1683)",
+      "reason": "Shared corridor variant of DB Os 30504 — Bautzener (#435); original universal phases converted to relative offset without changing departure time",
+      "legacy": {
+        "timingField": ";[0]=30;",
+        "offsetMinutes": null
+      },
+      "station": "[DE] Bautzen"
+    }
+  },
+  "summary": {
+    "directionalRules": 206,
+    "clearTransfers": 50,
+    "confirmedCorridorStaggers": 56,
+    "provisionalOffsets": 14,
+    "pendingLinePairs": 7,
+    "validationCounts": {
+      "shortening-excludes-anchor": 78,
+      "interval-difference": 28,
+      "hierarchy": 8
+    }
+  }
+}

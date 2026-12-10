@@ -1,3 +1,4 @@
+import {bindPending,validateRegistry,validateConnections,applyConnections,validateStationNames} from './generator-input.js';
 import {resolveLineDefinition} from "./line-registry.js";
 import {parseStationName} from "./station-name.js";
 const __filename = fileURLToPath(import.meta.url);
@@ -920,11 +921,26 @@ async function generateTimeTables() {
         await fs.readFile(path.join(__dirname, "../config/delay-reasons.json"), "utf8")
     );
     const map = await loadTestJson();
-    let registry=null;
-    try {registry=JSON.parse(await fs.readFile(path.join(__dirname,"../config/generator/line-registry.json"),"utf8"));}
+    let registry=null,registryOriginal=null;
+    try {registryOriginal=await fs.readFile(path.join(__dirname,"../config/generator/line-registry.json"),"utf8");registry=JSON.parse(registryOriginal);}
     catch(error){if(error.code!=="ENOENT")throw error;}
-    if(registry&&(registry.version!==1||!registry.lines))throw new Error("Invalid line registry");
-    for(const line of Object.values(map.lines))line.name=resolveLineDefinition(line,registry);
+    if(registry&&(![1,2].includes(registry.version)||!registry.lines))throw new Error("Invalid line registry");
+    const legacy=registry?.version===2?JSON.parse(await fs.readFile(path.join(__dirname,"../config/generator/line-timings.legacy.json"),"utf8")):null;
+    const connectionArg=process.argv.indexOf('--connections');
+    const connectionDocument=connectionArg>=0?JSON.parse(await fs.readFile(process.argv[connectionArg+1],'utf8')):null;
+    const bound=registry?.version===2?bindPending(registry,map):null;
+    if(bound){registry=bound.registry;for(const id of Object.keys(registry.lines))legacy.lines[id]??={timingField:'',offsetMinutes:null};}
+    const diagnostics=bound?[...bound.issues,...validateRegistry(registry,map,legacy)]:[];
+    const reportDiagnostics=async()=>{
+      await fs.mkdir('factoring/reports/generator',{recursive:true});
+      await fs.writeFile('factoring/reports/generator/problems.json',JSON.stringify({diagnosticVersion:2,createdAt:new Date().toISOString(),connectionMode:!!connectionDocument,issues:diagnostics},null,2)+'\n');
+      const errors=diagnostics.filter(d=>d.severity==='error');
+      if(errors.length)throw Error(errors.length+' input errors; see factoring/reports/generator/problems.json');
+    };
+    await reportDiagnostics();
+    // Structured connections supply their own anchors; do not mix legacy dependencies.
+    const effectiveLegacy=connectionDocument?{version:1,lines:Object.fromEntries(Object.keys(registry.lines).map(id=>[id,{timingField:'',offsetMinutes:null}]))}:legacy;
+    for(const line of Object.values(map.lines))line.name=resolveLineDefinition(line,registry,map,effectiveLegacy);
     const macros = JSON.parse(
         await fs.readFile(path.join(__dirname, "../config/generator/macros.json"), "utf8")
     );
@@ -935,9 +951,11 @@ async function generateTimeTables() {
             delete map.lines[id];
             continue;
         }
-        line.name = expandLineNameMacros(line.name, macros);
+        try {line.name = expandLineNameMacros(line.name, macros);const parsed=parseLineName(line.name);if(!Object.hasOwn(journeyPricingConfig.companies,parsed.company))throw Error('Missing journey pricing for company '+parsed.company);}
+        catch(error){diagnostics.push({severity:'error',lineId:String(line.id),message:error.message});}
     }
 
+    await reportDiagnostics();
     let stationIDtonewID = {};
 
     const stations = [];
@@ -1125,7 +1143,17 @@ async function generateTimeTables() {
         delete line.shorteningDisabled;
     });
 
+    diagnostics.push(...validateStationNames(stations));
+    if(connectionDocument){
+        const checked=validateConnections(connectionDocument,lines,stations,registry);
+        diagnostics.push(...checked.issues);
+        await reportDiagnostics();
+        applyConnections(checked.compiled,universalStartTime);
+        for(const c of checked.compiled.values()){c.a.line.fixedInterval=true;c.a.line.trips=c.a.line.explicitTrips??getTrips(c.a.line.starttime,c.a.line.interval,c.a.line.type); }
+    }
+    await reportDiagnostics();
     let timetable = {"lines": lines, "stations": stations};
+    if(process.argv.includes('--validate-only'))return timetable;
     assignStationImportance(timetable, {
         routeAware: false,
         property: "routeSelectionImportance"
@@ -1181,6 +1209,13 @@ async function generateTimeTables() {
 
     assignShopsToStations(timetable);
 
+    if(bound&&Object.keys(bound.bindings).length){
+      const registryPath=path.join(__dirname,'../config/generator/line-registry.json');
+      if(await fs.readFile(registryPath,'utf8')!==registryOriginal)throw Error('Registry changed during generation; retry before binding draft IDs');
+      await fs.copyFile(registryPath,registryPath+'.'+Date.now()+'.bak');
+      await fs.writeFile(registryPath+'.tmp',JSON.stringify(registry,null,2)+'\n');
+      await fs.rename(registryPath+'.tmp',registryPath);
+    }
     await fs.mkdir("factoring/generated", { recursive: true });
     await Promise.all([
         fs.writeFile("factoring/generated/timetable.js",
@@ -1317,4 +1352,4 @@ async function checktimetable(){
     });
 }
 
-checktimetable();
+checktimetable().catch(error=>{console.error(error.message);process.exitCode=1;});

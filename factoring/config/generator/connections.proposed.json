@@ -1,0 +1,2789 @@
+{
+  "version": 1,
+  "rules": {
+    "connection-43-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "43",
+        "direction": ">",
+        "stationId": "1113"
+      },
+      "reference": {
+        "lineId": "552",
+        "direction": ">",
+        "stationId": "1113"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-43-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "43",
+        "direction": "<",
+        "stationId": "1113"
+      },
+      "reference": {
+        "lineId": "552",
+        "direction": "<",
+        "stationId": "1113"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-51-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "51",
+        "direction": ">",
+        "stationId": "5644"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-51-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "51",
+        "direction": "<",
+        "stationId": "5644"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-57-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "57",
+        "direction": ">",
+        "stationId": "1625"
+      },
+      "reference": {
+        "lineId": "872",
+        "direction": ">",
+        "stationId": "1625"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-57-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "57",
+        "direction": "<",
+        "stationId": "1625"
+      },
+      "reference": {
+        "lineId": "872",
+        "direction": "<",
+        "stationId": "1625"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-79-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "79",
+        "direction": ">",
+        "stationId": "1068"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-79-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "79",
+        "direction": "<",
+        "stationId": "1068"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-87-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "87",
+        "direction": ">",
+        "stationId": "481"
+      },
+      "reference": {
+        "lineId": "48",
+        "direction": ">",
+        "stationId": "481"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 6.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-87-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "87",
+        "direction": "<",
+        "stationId": "481"
+      },
+      "reference": {
+        "lineId": "48",
+        "direction": "<",
+        "stationId": "481"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-131-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "131",
+        "direction": ">",
+        "stationId": "3754"
+      },
+      "reference": {
+        "lineId": "1059",
+        "direction": "<",
+        "stationId": "3754"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-131-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "131",
+        "direction": "<",
+        "stationId": "3754"
+      },
+      "reference": {
+        "lineId": "1059",
+        "direction": ">",
+        "stationId": "3754"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-136-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "136",
+        "direction": ">",
+        "stationId": "18"
+      },
+      "reference": {
+        "lineId": "84",
+        "direction": "<",
+        "stationId": "18"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-136-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "136",
+        "direction": "<",
+        "stationId": "18"
+      },
+      "reference": {
+        "lineId": "84",
+        "direction": ">",
+        "stationId": "18"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-200-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "200",
+        "direction": ">",
+        "stationId": "27725"
+      },
+      "reference": {
+        "lineId": "1496",
+        "direction": ">",
+        "stationId": "27725"
+      },
+      "offsetMinutes": 5
+    },
+    "connection-200-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "200",
+        "direction": "<",
+        "stationId": "27725"
+      },
+      "reference": {
+        "lineId": "1496",
+        "direction": "<",
+        "stationId": "27725"
+      },
+      "offsetMinutes": 5
+    },
+    "connection-306-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "306",
+        "direction": ">",
+        "stationId": "6469"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-306-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "306",
+        "direction": "<",
+        "stationId": "6469"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-313-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "313",
+        "direction": ">",
+        "stationId": "5214"
+      },
+      "reference": {
+        "lineId": "1675",
+        "direction": ">",
+        "stationId": "5214"
+      },
+      "offsetMinutes": 21
+    },
+    "connection-313-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "313",
+        "direction": "<",
+        "stationId": "5214"
+      },
+      "reference": {
+        "lineId": "1675",
+        "direction": "<",
+        "stationId": "5214"
+      },
+      "offsetMinutes": 21
+    },
+    "connection-363-forward": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "363",
+        "direction": ">",
+        "stationId": "7763"
+      },
+      "minuteOfDay": 420
+    },
+    "connection-363-reverse": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "363",
+        "direction": "<",
+        "stationId": "7763"
+      },
+      "minuteOfDay": 420
+    },
+    "connection-434-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "434",
+        "direction": ">",
+        "stationId": "8936"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-434-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "434",
+        "direction": "<",
+        "stationId": "8936"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-435-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "435",
+        "direction": ">",
+        "stationId": "30922"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-435-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "435",
+        "direction": "<",
+        "stationId": "30922"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-472-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "472",
+        "direction": ">",
+        "stationId": "9252"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-472-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "472",
+        "direction": "<",
+        "stationId": "9252"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-501-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "501",
+        "direction": ">",
+        "stationId": "9749"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-501-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "501",
+        "direction": "<",
+        "stationId": "9749"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-560-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "560",
+        "direction": ">",
+        "stationId": "22406"
+      },
+      "reference": {
+        "lineId": "1604",
+        "direction": ">",
+        "stationId": "22406"
+      },
+      "offsetMinutes": 22
+    },
+    "connection-560-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "560",
+        "direction": "<",
+        "stationId": "22406"
+      },
+      "reference": {
+        "lineId": "1604",
+        "direction": "<",
+        "stationId": "22406"
+      },
+      "offsetMinutes": 22
+    },
+    "connection-575-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "575",
+        "direction": ">",
+        "stationId": "10826"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-575-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "575",
+        "direction": "<",
+        "stationId": "10826"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-609-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "609",
+        "direction": ">",
+        "stationId": "3104"
+      },
+      "offsetMinutes": 27
+    },
+    "connection-609-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "609",
+        "direction": "<",
+        "stationId": "3104"
+      },
+      "offsetMinutes": 27
+    },
+    "connection-632-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "632",
+        "direction": ">",
+        "stationId": "11785"
+      },
+      "reference": {
+        "lineId": "1298",
+        "direction": ">",
+        "stationId": "11785"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-632-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "632",
+        "direction": "<",
+        "stationId": "11785"
+      },
+      "reference": {
+        "lineId": "1298",
+        "direction": "<",
+        "stationId": "11785"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 4.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-666-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "666",
+        "direction": ">",
+        "stationId": "8813"
+      },
+      "reference": {
+        "lineId": "1043",
+        "direction": ">",
+        "stationId": "8813"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-666-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "666",
+        "direction": "<",
+        "stationId": "8813"
+      },
+      "reference": {
+        "lineId": "1043",
+        "direction": "<",
+        "stationId": "8813"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-677-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "677",
+        "direction": ">",
+        "stationId": "31172"
+      },
+      "reference": {
+        "lineId": "1623",
+        "direction": ">",
+        "stationId": "31172"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 8.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-677-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "677",
+        "direction": "<",
+        "stationId": "31172"
+      },
+      "reference": {
+        "lineId": "1623",
+        "direction": "<",
+        "stationId": "31172"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 8.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-697-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "697",
+        "direction": ">",
+        "stationId": "27624"
+      },
+      "reference": {
+        "lineId": "1488",
+        "direction": ">",
+        "stationId": "27624"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 20,
+      "allowHierarchyOverride": false
+    },
+    "connection-697-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "697",
+        "direction": "<",
+        "stationId": "27624"
+      },
+      "reference": {
+        "lineId": "1488",
+        "direction": "<",
+        "stationId": "27624"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 16.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-719-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "719",
+        "direction": ">",
+        "stationId": "27624"
+      },
+      "reference": {
+        "lineId": "1488",
+        "direction": ">",
+        "stationId": "27624"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 20,
+      "allowHierarchyOverride": false
+    },
+    "connection-719-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "719",
+        "direction": "<",
+        "stationId": "27624"
+      },
+      "reference": {
+        "lineId": "1488",
+        "direction": "<",
+        "stationId": "27624"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 15.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-741-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "741",
+        "direction": ">",
+        "stationId": "4614"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-741-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "741",
+        "direction": "<",
+        "stationId": "4614"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-782-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "782",
+        "direction": ">",
+        "stationId": "21878"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-782-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "782",
+        "direction": "<",
+        "stationId": "21878"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-833-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "833",
+        "direction": ">",
+        "stationId": "16246"
+      },
+      "offsetMinutes": 24
+    },
+    "connection-833-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "833",
+        "direction": "<",
+        "stationId": "16246"
+      },
+      "offsetMinutes": 24
+    },
+    "connection-921-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "921",
+        "direction": ">",
+        "stationId": "5330"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-921-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "921",
+        "direction": "<",
+        "stationId": "5330"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-940-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "940",
+        "direction": ">",
+        "stationId": "29817"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-940-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "940",
+        "direction": "<",
+        "stationId": "29817"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-946-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "946",
+        "direction": ">",
+        "stationId": "16511"
+      },
+      "reference": {
+        "lineId": "727",
+        "direction": "<",
+        "stationId": "16511"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-946-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "946",
+        "direction": "<",
+        "stationId": "16511"
+      },
+      "reference": {
+        "lineId": "727",
+        "direction": ">",
+        "stationId": "16511"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-955-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "955",
+        "direction": ">",
+        "stationId": "1567"
+      },
+      "reference": {
+        "lineId": "1624",
+        "direction": "<",
+        "stationId": "1567"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 10,
+      "allowHierarchyOverride": false
+    },
+    "connection-955-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "955",
+        "direction": "<",
+        "stationId": "1567"
+      },
+      "reference": {
+        "lineId": "1624",
+        "direction": ">",
+        "stationId": "1567"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1004-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1004",
+        "direction": ">",
+        "stationId": "17172"
+      },
+      "offsetMinutes": 420
+    },
+    "connection-1004-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1004",
+        "direction": "<",
+        "stationId": "17172"
+      },
+      "offsetMinutes": 420
+    },
+    "connection-1027-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1027",
+        "direction": ">",
+        "stationId": "6552"
+      },
+      "reference": {
+        "lineId": "599",
+        "direction": ">",
+        "stationId": "6552"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1027-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1027",
+        "direction": "<",
+        "stationId": "6552"
+      },
+      "reference": {
+        "lineId": "599",
+        "direction": "<",
+        "stationId": "6552"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1050-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1050",
+        "direction": ">",
+        "stationId": "2077"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1050-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1050",
+        "direction": "<",
+        "stationId": "2077"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1129-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1129",
+        "direction": ">",
+        "stationId": "18261"
+      },
+      "reference": {
+        "lineId": "1578",
+        "direction": ">",
+        "stationId": "18261"
+      },
+      "offsetMinutes": 75
+    },
+    "connection-1129-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1129",
+        "direction": "<",
+        "stationId": "18261"
+      },
+      "reference": {
+        "lineId": "1578",
+        "direction": "<",
+        "stationId": "18261"
+      },
+      "offsetMinutes": 75
+    },
+    "connection-1130-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1130",
+        "direction": ">",
+        "stationId": "4239"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1130-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1130",
+        "direction": "<",
+        "stationId": "4239"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1171-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1171",
+        "direction": ">",
+        "stationId": "5062"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1171-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1171",
+        "direction": "<",
+        "stationId": "5062"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1172-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1172",
+        "direction": ">",
+        "stationId": "5121"
+      },
+      "reference": {
+        "lineId": "1171",
+        "direction": ">",
+        "stationId": "5062"
+      },
+      "offsetMinutes": 90
+    },
+    "connection-1172-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1172",
+        "direction": "<",
+        "stationId": "5121"
+      },
+      "reference": {
+        "lineId": "1171",
+        "direction": "<",
+        "stationId": "5062"
+      },
+      "offsetMinutes": 90
+    },
+    "connection-1181-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1181",
+        "direction": ">",
+        "stationId": "23530"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1181-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1181",
+        "direction": "<",
+        "stationId": "23530"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1190-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1190",
+        "direction": ">",
+        "stationId": "9252"
+      },
+      "reference": {
+        "lineId": "472",
+        "direction": ">",
+        "stationId": "9252"
+      },
+      "offsetMinutes": 15
+    },
+    "connection-1190-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1190",
+        "direction": "<",
+        "stationId": "9252"
+      },
+      "reference": {
+        "lineId": "472",
+        "direction": "<",
+        "stationId": "9252"
+      },
+      "offsetMinutes": 15
+    },
+    "connection-1205-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1205",
+        "direction": ">",
+        "stationId": "9124"
+      },
+      "reference": {
+        "lineId": "1206",
+        "direction": ">",
+        "stationId": "9124"
+      },
+      "offsetMinutes": 20
+    },
+    "connection-1205-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1205",
+        "direction": "<",
+        "stationId": "9124"
+      },
+      "reference": {
+        "lineId": "1206",
+        "direction": "<",
+        "stationId": "9124"
+      },
+      "offsetMinutes": 20
+    },
+    "connection-1206-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1206",
+        "direction": ">",
+        "stationId": "9124"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1206-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1206",
+        "direction": "<",
+        "stationId": "9124"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1217-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1217",
+        "direction": ">",
+        "stationId": "10882"
+      },
+      "offsetMinutes": 40
+    },
+    "connection-1217-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1217",
+        "direction": "<",
+        "stationId": "10882"
+      },
+      "offsetMinutes": 40
+    },
+    "connection-1219-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1219",
+        "direction": ">",
+        "stationId": "31051"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1219-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1219",
+        "direction": "<",
+        "stationId": "31051"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1305-forward": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1305",
+        "direction": ">",
+        "stationId": "17715"
+      },
+      "minuteOfDay": 360
+    },
+    "connection-1305-reverse": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1305",
+        "direction": "<",
+        "stationId": "17715"
+      },
+      "minuteOfDay": 360
+    },
+    "connection-1306-forward": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1306",
+        "direction": ">",
+        "stationId": "10393"
+      },
+      "minuteOfDay": 360
+    },
+    "connection-1306-reverse": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1306",
+        "direction": "<",
+        "stationId": "10393"
+      },
+      "minuteOfDay": 360
+    },
+    "connection-1335-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1335",
+        "direction": ">",
+        "stationId": "3482"
+      },
+      "offsetMinutes": 40
+    },
+    "connection-1335-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1335",
+        "direction": "<",
+        "stationId": "3482"
+      },
+      "offsetMinutes": 40
+    },
+    "connection-1342-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1342",
+        "direction": ">",
+        "stationId": "21005"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1342-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1342",
+        "direction": "<",
+        "stationId": "21005"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1347-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1347",
+        "direction": ">",
+        "stationId": "18575"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1347-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1347",
+        "direction": "<",
+        "stationId": "18575"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1377-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1377",
+        "direction": ">",
+        "stationId": "24916"
+      },
+      "reference": {
+        "lineId": "1657",
+        "direction": "<",
+        "stationId": "24916"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1377-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1377",
+        "direction": "<",
+        "stationId": "24916"
+      },
+      "reference": {
+        "lineId": "1657",
+        "direction": ">",
+        "stationId": "24916"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1378-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1378",
+        "direction": ">",
+        "stationId": "9680"
+      },
+      "reference": {
+        "lineId": "1394",
+        "direction": "<",
+        "stationId": "9680"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1378-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1378",
+        "direction": "<",
+        "stationId": "9680"
+      },
+      "reference": {
+        "lineId": "1394",
+        "direction": "<",
+        "stationId": "9680"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1410-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1410",
+        "direction": ">",
+        "stationId": "11068"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1410-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1410",
+        "direction": "<",
+        "stationId": "11068"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1413-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1413",
+        "direction": ">",
+        "stationId": "11068"
+      },
+      "reference": {
+        "lineId": "1410",
+        "direction": ">",
+        "stationId": "11068"
+      },
+      "offsetMinutes": 120
+    },
+    "connection-1413-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1413",
+        "direction": "<",
+        "stationId": "11068"
+      },
+      "reference": {
+        "lineId": "1410",
+        "direction": "<",
+        "stationId": "11068"
+      },
+      "offsetMinutes": 120
+    },
+    "connection-1438-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1438",
+        "direction": ">",
+        "stationId": "5198"
+      },
+      "offsetMinutes": 0.5
+    },
+    "connection-1438-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1438",
+        "direction": "<",
+        "stationId": "5198"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1439-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1439",
+        "direction": ">",
+        "stationId": "5198"
+      },
+      "reference": {
+        "lineId": "1438",
+        "direction": ">",
+        "stationId": "5198"
+      },
+      "offsetMinutes": 60
+    },
+    "connection-1439-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1439",
+        "direction": "<",
+        "stationId": "5198"
+      },
+      "reference": {
+        "lineId": "1438",
+        "direction": "<",
+        "stationId": "5198"
+      },
+      "offsetMinutes": 60
+    },
+    "connection-1456-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1456",
+        "direction": ">",
+        "stationId": "26696"
+      },
+      "reference": {
+        "lineId": "1455",
+        "direction": "<",
+        "stationId": "26696"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 15,
+      "allowHierarchyOverride": false
+    },
+    "connection-1456-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1456",
+        "direction": "<",
+        "stationId": "26696"
+      },
+      "reference": {
+        "lineId": "1455",
+        "direction": ">",
+        "stationId": "26696"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 15.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1457-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1457",
+        "direction": ">",
+        "stationId": "26695"
+      },
+      "reference": {
+        "lineId": "1455",
+        "direction": ">",
+        "stationId": "26695"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 15,
+      "allowHierarchyOverride": false
+    },
+    "connection-1457-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1457",
+        "direction": "<",
+        "stationId": "26695"
+      },
+      "reference": {
+        "lineId": "1455",
+        "direction": "<",
+        "stationId": "26695"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 15.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1471-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1471",
+        "direction": ">",
+        "stationId": "27177"
+      },
+      "reference": {
+        "lineId": "1459",
+        "direction": "<",
+        "stationId": "27177"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 6.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1471-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1471",
+        "direction": "<",
+        "stationId": "27177"
+      },
+      "reference": {
+        "lineId": "1459",
+        "direction": ">",
+        "stationId": "27177"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 6.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1486-forward": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1486",
+        "direction": ">",
+        "stationId": "25123"
+      },
+      "minuteOfDay": 1020
+    },
+    "connection-1486-reverse": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1486",
+        "direction": "<",
+        "stationId": "25904"
+      },
+      "minuteOfDay": 480
+    },
+    "connection-1488-forward": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1488",
+        "direction": ">",
+        "stationId": "25904"
+      },
+      "minuteOfDay": 360
+    },
+    "connection-1488-reverse": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1488",
+        "direction": "<",
+        "stationId": "25904"
+      },
+      "minuteOfDay": 360
+    },
+    "connection-1493-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1493",
+        "direction": ">",
+        "stationId": "21005"
+      },
+      "reference": {
+        "lineId": "1342",
+        "direction": ">",
+        "stationId": "21005"
+      },
+      "offsetMinutes": 30
+    },
+    "connection-1493-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1493",
+        "direction": "<",
+        "stationId": "21005"
+      },
+      "reference": {
+        "lineId": "1342",
+        "direction": "<",
+        "stationId": "21005"
+      },
+      "offsetMinutes": 30
+    },
+    "connection-1496-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1496",
+        "direction": ">",
+        "stationId": "27725"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1496-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1496",
+        "direction": "<",
+        "stationId": "27725"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1497-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1497",
+        "direction": ">",
+        "stationId": "27725"
+      },
+      "reference": {
+        "lineId": "1496",
+        "direction": ">",
+        "stationId": "27725"
+      },
+      "offsetMinutes": 10
+    },
+    "connection-1497-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1497",
+        "direction": "<",
+        "stationId": "27725"
+      },
+      "reference": {
+        "lineId": "1496",
+        "direction": "<",
+        "stationId": "27725"
+      },
+      "offsetMinutes": 10
+    },
+    "connection-1562-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1562",
+        "direction": ">",
+        "stationId": "481"
+      },
+      "reference": {
+        "lineId": "48",
+        "direction": ">",
+        "stationId": "481"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1562-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1562",
+        "direction": "<",
+        "stationId": "481"
+      },
+      "reference": {
+        "lineId": "48",
+        "direction": "<",
+        "stationId": "481"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1563-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1563",
+        "direction": ">",
+        "stationId": "1068"
+      },
+      "reference": {
+        "lineId": "79",
+        "direction": ">",
+        "stationId": "1068"
+      },
+      "offsetMinutes": 36
+    },
+    "connection-1563-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1563",
+        "direction": "<",
+        "stationId": "1068"
+      },
+      "reference": {
+        "lineId": "79",
+        "direction": "<",
+        "stationId": "1068"
+      },
+      "offsetMinutes": 36
+    },
+    "connection-1572-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1572",
+        "direction": ">",
+        "stationId": "25272"
+      },
+      "reference": {
+        "lineId": "1394",
+        "direction": ">",
+        "stationId": "25272"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1572-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1572",
+        "direction": "<",
+        "stationId": "25272"
+      },
+      "reference": {
+        "lineId": "1394",
+        "direction": "<",
+        "stationId": "25272"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1578-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1578",
+        "direction": ">",
+        "stationId": "18261"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1578-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1578",
+        "direction": "<",
+        "stationId": "18261"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1581-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1581",
+        "direction": ">",
+        "stationId": "29732"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1581-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1581",
+        "direction": "<",
+        "stationId": "29732"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1582-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1582",
+        "direction": ">",
+        "stationId": "29743"
+      },
+      "reference": {
+        "lineId": "1581",
+        "direction": ">",
+        "stationId": "29732"
+      },
+      "offsetMinutes": 28
+    },
+    "connection-1582-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1582",
+        "direction": "<",
+        "stationId": "29743"
+      },
+      "reference": {
+        "lineId": "1581",
+        "direction": "<",
+        "stationId": "29732"
+      },
+      "offsetMinutes": 28
+    },
+    "connection-1584-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1584",
+        "direction": ">",
+        "stationId": "29722"
+      },
+      "reference": {
+        "lineId": "575",
+        "direction": ">",
+        "stationId": "10826"
+      },
+      "offsetMinutes": 37
+    },
+    "connection-1584-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1584",
+        "direction": "<",
+        "stationId": "29722"
+      },
+      "reference": {
+        "lineId": "575",
+        "direction": "<",
+        "stationId": "10826"
+      },
+      "offsetMinutes": 37
+    },
+    "connection-1588-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1588",
+        "direction": ">",
+        "stationId": "58"
+      },
+      "offsetMinutes": 7
+    },
+    "connection-1588-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1588",
+        "direction": "<",
+        "stationId": "58"
+      },
+      "offsetMinutes": 7
+    },
+    "connection-1604-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1604",
+        "direction": ">",
+        "stationId": "22406"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1604-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1604",
+        "direction": "<",
+        "stationId": "22406"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1605-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1605",
+        "direction": ">",
+        "stationId": "6469"
+      },
+      "reference": {
+        "lineId": "306",
+        "direction": ">",
+        "stationId": "6469"
+      },
+      "offsetMinutes": 46
+    },
+    "connection-1605-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1605",
+        "direction": "<",
+        "stationId": "6469"
+      },
+      "reference": {
+        "lineId": "306",
+        "direction": "<",
+        "stationId": "6469"
+      },
+      "offsetMinutes": 46
+    },
+    "connection-1613-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1613",
+        "direction": ">",
+        "stationId": "13408"
+      },
+      "reference": {
+        "lineId": "1568",
+        "direction": ">",
+        "stationId": "13408"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 10,
+      "allowHierarchyOverride": false
+    },
+    "connection-1613-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1613",
+        "direction": "<",
+        "stationId": "13408"
+      },
+      "reference": {
+        "lineId": "1568",
+        "direction": "<",
+        "stationId": "13408"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 10,
+      "allowHierarchyOverride": false
+    },
+    "connection-1617-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1617",
+        "direction": ">",
+        "stationId": "21587"
+      },
+      "reference": {
+        "lineId": "1616",
+        "direction": "<",
+        "stationId": "21587"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1617-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1617",
+        "direction": "<",
+        "stationId": "21587"
+      },
+      "reference": {
+        "lineId": "1616",
+        "direction": ">",
+        "stationId": "21587"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1622-forward": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1622",
+        "direction": ">",
+        "stationId": "25919"
+      },
+      "minuteOfDay": 480
+    },
+    "connection-1622-reverse": {
+      "type": "absolute",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1622",
+        "direction": "<",
+        "stationId": "30592"
+      },
+      "minuteOfDay": 1020
+    },
+    "connection-1624-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1624",
+        "direction": ">",
+        "stationId": "1567"
+      },
+      "reference": {
+        "lineId": "1347",
+        "direction": ">",
+        "stationId": "1567"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 8,
+      "allowHierarchyOverride": false
+    },
+    "connection-1624-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1624",
+        "direction": "<",
+        "stationId": "1567"
+      },
+      "reference": {
+        "lineId": "1347",
+        "direction": "<",
+        "stationId": "1567"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 8,
+      "allowHierarchyOverride": false
+    },
+    "connection-1629-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1629",
+        "direction": ">",
+        "stationId": "30758"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1629-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1629",
+        "direction": "<",
+        "stationId": "30758"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1631-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1631",
+        "direction": ">",
+        "stationId": "30758"
+      },
+      "reference": {
+        "lineId": "1629",
+        "direction": ">",
+        "stationId": "30758"
+      },
+      "offsetMinutes": 120
+    },
+    "connection-1631-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1631",
+        "direction": "<",
+        "stationId": "30758"
+      },
+      "reference": {
+        "lineId": "1629",
+        "direction": "<",
+        "stationId": "30758"
+      },
+      "offsetMinutes": 120
+    },
+    "connection-1633-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1633",
+        "direction": ">",
+        "stationId": "30733"
+      },
+      "reference": {
+        "lineId": "1634",
+        "direction": ">",
+        "stationId": "30733"
+      },
+      "offsetMinutes": 7
+    },
+    "connection-1633-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1633",
+        "direction": "<",
+        "stationId": "30733"
+      },
+      "reference": {
+        "lineId": "1634",
+        "direction": "<",
+        "stationId": "30733"
+      },
+      "offsetMinutes": 7
+    },
+    "connection-1634-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1634",
+        "direction": ">",
+        "stationId": "30733"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1634-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1634",
+        "direction": "<",
+        "stationId": "30733"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1636-forward": {
+      "type": "stagger",
+      "enabled": false,
+      "dependent": {
+        "lineId": "1636",
+        "direction": ">",
+        "stationId": "30289"
+      },
+      "reference": {
+        "lineId": "1629",
+        "direction": ">",
+        "stationId": "30745"
+      },
+      "offsetMinutes": 12
+    },
+    "connection-1636-reverse": {
+      "type": "stagger",
+      "enabled": false,
+      "dependent": {
+        "lineId": "1636",
+        "direction": "<",
+        "stationId": "30289"
+      },
+      "reference": {
+        "lineId": "1629",
+        "direction": "<",
+        "stationId": "30745"
+      },
+      "offsetMinutes": -17
+    },
+    "connection-1637-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1637",
+        "direction": ">",
+        "stationId": "30799"
+      },
+      "reference": {
+        "lineId": "1636",
+        "direction": "<",
+        "stationId": "30799"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 11.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1637-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1637",
+        "direction": "<",
+        "stationId": "30799"
+      },
+      "reference": {
+        "lineId": "1636",
+        "direction": ">",
+        "stationId": "30799"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 7.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1643-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1643",
+        "direction": ">",
+        "stationId": "21878"
+      },
+      "reference": {
+        "lineId": "782",
+        "direction": ">",
+        "stationId": "21878"
+      },
+      "offsetMinutes": 20
+    },
+    "connection-1643-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1643",
+        "direction": "<",
+        "stationId": "21878"
+      },
+      "reference": {
+        "lineId": "782",
+        "direction": "<",
+        "stationId": "21878"
+      },
+      "offsetMinutes": 20
+    },
+    "connection-1644-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1644",
+        "direction": ">",
+        "stationId": "21878"
+      },
+      "reference": {
+        "lineId": "782",
+        "direction": ">",
+        "stationId": "21878"
+      },
+      "offsetMinutes": 40
+    },
+    "connection-1644-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1644",
+        "direction": "<",
+        "stationId": "21878"
+      },
+      "reference": {
+        "lineId": "782",
+        "direction": "<",
+        "stationId": "21878"
+      },
+      "offsetMinutes": 40
+    },
+    "connection-1648-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1648",
+        "direction": ">",
+        "stationId": "8929"
+      },
+      "reference": {
+        "lineId": "434",
+        "direction": ">",
+        "stationId": "8936"
+      },
+      "offsetMinutes": 60
+    },
+    "connection-1648-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1648",
+        "direction": "<",
+        "stationId": "8929"
+      },
+      "reference": {
+        "lineId": "434",
+        "direction": "<",
+        "stationId": "8936"
+      },
+      "offsetMinutes": 60
+    },
+    "connection-1649-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1649",
+        "direction": ">",
+        "stationId": "5330"
+      },
+      "reference": {
+        "lineId": "921",
+        "direction": ">",
+        "stationId": "5330"
+      },
+      "offsetMinutes": 60
+    },
+    "connection-1649-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1649",
+        "direction": "<",
+        "stationId": "5330"
+      },
+      "reference": {
+        "lineId": "921",
+        "direction": "<",
+        "stationId": "5330"
+      },
+      "offsetMinutes": 60
+    },
+    "connection-1650-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1650",
+        "direction": ">",
+        "stationId": "4239"
+      },
+      "reference": {
+        "lineId": "1130",
+        "direction": ">",
+        "stationId": "4239"
+      },
+      "offsetMinutes": 43
+    },
+    "connection-1650-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1650",
+        "direction": "<",
+        "stationId": "4239"
+      },
+      "reference": {
+        "lineId": "1130",
+        "direction": "<",
+        "stationId": "4239"
+      },
+      "offsetMinutes": 43
+    },
+    "connection-1651-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1651",
+        "direction": ">",
+        "stationId": "4614"
+      },
+      "reference": {
+        "lineId": "741",
+        "direction": ">",
+        "stationId": "4614"
+      },
+      "offsetMinutes": 20
+    },
+    "connection-1651-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1651",
+        "direction": "<",
+        "stationId": "4614"
+      },
+      "reference": {
+        "lineId": "741",
+        "direction": "<",
+        "stationId": "4614"
+      },
+      "offsetMinutes": 20
+    },
+    "connection-1652-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1652",
+        "direction": ">",
+        "stationId": "16246"
+      },
+      "reference": {
+        "lineId": "833",
+        "direction": ">",
+        "stationId": "16246"
+      },
+      "offsetMinutes": -24
+    },
+    "connection-1652-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1652",
+        "direction": "<",
+        "stationId": "16246"
+      },
+      "reference": {
+        "lineId": "833",
+        "direction": "<",
+        "stationId": "16246"
+      },
+      "offsetMinutes": -24
+    },
+    "connection-1653-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1653",
+        "direction": ">",
+        "stationId": "5644"
+      },
+      "reference": {
+        "lineId": "51",
+        "direction": ">",
+        "stationId": "5644"
+      },
+      "offsetMinutes": 42
+    },
+    "connection-1653-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1653",
+        "direction": "<",
+        "stationId": "5644"
+      },
+      "reference": {
+        "lineId": "51",
+        "direction": "<",
+        "stationId": "5644"
+      },
+      "offsetMinutes": 42
+    },
+    "connection-1655-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1655",
+        "direction": ">",
+        "stationId": "2879"
+      },
+      "reference": {
+        "lineId": "159",
+        "direction": "<",
+        "stationId": "2879"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1655-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1655",
+        "direction": "<",
+        "stationId": "2879"
+      },
+      "reference": {
+        "lineId": "159",
+        "direction": ">",
+        "stationId": "2879"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1656-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1656",
+        "direction": ">",
+        "stationId": "31016"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1656-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1656",
+        "direction": "<",
+        "stationId": "31016"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1657-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1657",
+        "direction": ">",
+        "stationId": "9749"
+      },
+      "reference": {
+        "lineId": "501",
+        "direction": ">",
+        "stationId": "9749"
+      },
+      "offsetMinutes": 14
+    },
+    "connection-1657-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1657",
+        "direction": "<",
+        "stationId": "9749"
+      },
+      "reference": {
+        "lineId": "501",
+        "direction": "<",
+        "stationId": "9749"
+      },
+      "offsetMinutes": 14
+    },
+    "connection-1659-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1659",
+        "direction": ">",
+        "stationId": "18859"
+      },
+      "reference": {
+        "lineId": "233",
+        "direction": ">",
+        "stationId": "18859"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1659-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1659",
+        "direction": "<",
+        "stationId": "18859"
+      },
+      "reference": {
+        "lineId": "233",
+        "direction": "<",
+        "stationId": "18859"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1663-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1663",
+        "direction": ">",
+        "stationId": "31489"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1663-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1663",
+        "direction": "<",
+        "stationId": "31489"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1665-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1665",
+        "direction": ">",
+        "stationId": "27624"
+      },
+      "reference": {
+        "lineId": "1488",
+        "direction": ">",
+        "stationId": "27624"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 15,
+      "allowHierarchyOverride": false
+    },
+    "connection-1665-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1665",
+        "direction": "<",
+        "stationId": "27624"
+      },
+      "reference": {
+        "lineId": "1488",
+        "direction": "<",
+        "stationId": "27624"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 15,
+      "allowHierarchyOverride": false
+    },
+    "connection-1666-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1666",
+        "direction": ">",
+        "stationId": "31195"
+      },
+      "reference": {
+        "lineId": "1667",
+        "direction": ">",
+        "stationId": "31195"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1666-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1666",
+        "direction": "<",
+        "stationId": "31195"
+      },
+      "reference": {
+        "lineId": "1667",
+        "direction": "<",
+        "stationId": "31195"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 15,
+      "allowHierarchyOverride": false
+    },
+    "connection-1667-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1667",
+        "direction": ">",
+        "stationId": "31172"
+      },
+      "reference": {
+        "lineId": "1623",
+        "direction": ">",
+        "stationId": "31172"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 10.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1667-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1667",
+        "direction": "<",
+        "stationId": "31172"
+      },
+      "reference": {
+        "lineId": "1623",
+        "direction": "<",
+        "stationId": "31172"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1670-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1670",
+        "direction": ">",
+        "stationId": "11395"
+      },
+      "reference": {
+        "lineId": "609",
+        "direction": ">",
+        "stationId": "11395"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1670-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1670",
+        "direction": "<",
+        "stationId": "11395"
+      },
+      "reference": {
+        "lineId": "609",
+        "direction": "<",
+        "stationId": "11395"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1674-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1674",
+        "direction": ">",
+        "stationId": "31489"
+      },
+      "reference": {
+        "lineId": "1663",
+        "direction": ">",
+        "stationId": "31489"
+      },
+      "offsetMinutes": 15
+    },
+    "connection-1674-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1674",
+        "direction": "<",
+        "stationId": "31489"
+      },
+      "reference": {
+        "lineId": "1663",
+        "direction": "<",
+        "stationId": "31489"
+      },
+      "offsetMinutes": 15
+    },
+    "connection-1675-forward": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1675",
+        "direction": ">",
+        "stationId": "5214"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1675-reverse": {
+      "type": "universal-offset",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1675",
+        "direction": "<",
+        "stationId": "5214"
+      },
+      "offsetMinutes": 0
+    },
+    "connection-1681-forward": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1681",
+        "direction": ">",
+        "stationId": "31127"
+      },
+      "reference": {
+        "lineId": "1674",
+        "direction": "<",
+        "stationId": "31127"
+      },
+      "relation": "depart-after-arrival",
+      "minimumMinutes": 5.5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1681-reverse": {
+      "type": "transfer",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1681",
+        "direction": "<",
+        "stationId": "31127"
+      },
+      "reference": {
+        "lineId": "1674",
+        "direction": ">",
+        "stationId": "31127"
+      },
+      "relation": "arrive-before-departure",
+      "minimumMinutes": 5,
+      "allowHierarchyOverride": false
+    },
+    "connection-1683-forward": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1683",
+        "direction": ">",
+        "stationId": "30922"
+      },
+      "reference": {
+        "lineId": "435",
+        "direction": ">",
+        "stationId": "30922"
+      },
+      "offsetMinutes": 30
+    },
+    "connection-1683-reverse": {
+      "type": "stagger",
+      "enabled": true,
+      "dependent": {
+        "lineId": "1683",
+        "direction": "<",
+        "stationId": "30922"
+      },
+      "reference": {
+        "lineId": "435",
+        "direction": "<",
+        "stationId": "30922"
+      },
+      "offsetMinutes": 30
+    }
+  }
+}

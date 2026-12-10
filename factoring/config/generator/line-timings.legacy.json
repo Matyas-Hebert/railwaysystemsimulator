@@ -1,0 +1,6278 @@
+{
+  "version": 1,
+  "description": "Temporary unchanged timing fields and legacy offsets; migrate connections separately.",
+  "lines": {
+    "0": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "2": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "3": {
+      "timingField": "2",
+      "offsetMinutes": null
+    },
+    "5": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "6": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "7": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "8": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "9": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "10": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "11": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "12": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "13": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "14": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "15": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "16": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "17": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "19": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "20": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "21": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "22": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "23": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "24": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "25": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "27": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "28": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "29": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "30": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "31": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "32": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "33": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "34": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "35": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "36": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "37": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "38": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "39": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "40": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "41": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "42": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "43": {
+      "timingField": ";>[0]=zdic>[8]+5;<[0]=zdic<[8]-5",
+      "offsetMinutes": null
+    },
+    "44": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "45": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "46": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "47": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "48": {
+      "timingField": "code=kukuc;;",
+      "offsetMinutes": null
+    },
+    "49": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "50": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "51": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "53": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "54": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "55": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "56": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "57": {
+      "timingField": ";>[0]=olkej>[6]+9;<[0]=olkej<[6]-10",
+      "offsetMinutes": null
+    },
+    "58": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "59": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "60": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "62": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "63": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "64": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "65": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "66": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "67": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "68": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "70": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "71": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "72": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "73": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "74": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "75": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "76": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "77": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "78": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "79": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "80": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "81": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "82": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "83": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "84": {
+      "timingField": "code=gi;;",
+      "offsetMinutes": null
+    },
+    "85": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "86": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "87": {
+      "timingField": ";>[0]=kukuc>[3]+5;<[0]=kukuc<[3]-5",
+      "offsetMinutes": null
+    },
+    "88": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "89": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "90": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "91": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "92": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "93": {
+      "timingField": "3",
+      "offsetMinutes": null
+    },
+    "94": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "95": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "96": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "97": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "98": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "99": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "100": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "101": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "102": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "103": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "104": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "105": {
+      "timingField": "Kapucín",
+      "offsetMinutes": null
+    },
+    "106": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "107": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "108": {
+      "timingField": "Vltavín",
+      "offsetMinutes": null
+    },
+    "109": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "110": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "111": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "113": {
+      "timingField": "Turnov-Bělá - Turnov-Hl.N.",
+      "offsetMinutes": null
+    },
+    "114": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "115": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "116": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "117": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "118": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "119": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "120": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "121": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "122": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "123": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "124": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "125": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "126": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "127": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "128": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "129": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "130": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "131": {
+      "timingField": ";>[0]=tchor<[0]+9;<[0]=tchor>[0]-5",
+      "offsetMinutes": null
+    },
+    "132": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "133": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "134": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "135": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "136": {
+      "timingField": ";>[0]=gi<[1]-10;<[0]=gi>[1]+4",
+      "offsetMinutes": null
+    },
+    "137": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "138": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "139": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "140": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "141": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "142": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "143": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "144": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "145": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "146": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "147": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "148": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "149": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "150": {
+      "timingField": "Harta",
+      "offsetMinutes": null
+    },
+    "151": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "152": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "153": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "154": {
+      "timingField": "Aš-Jablunkov Express",
+      "offsetMinutes": null
+    },
+    "155": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "156": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "157": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "158": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "159": {
+      "timingField": "code=vosa;;",
+      "offsetMinutes": null
+    },
+    "160": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "161": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "162": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "163": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "164": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "165": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "166": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "168": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "169": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "170": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "171": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "172": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "173": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "174": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "175": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "176": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "177": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "178": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "179": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "180": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "181": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "182": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "183": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "184": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "185": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "186": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "187": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "188": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "189": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "190": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "191": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "192": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "193": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "194": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "195": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "197": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "198": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "199": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "200": {
+      "timingField": ";[2]=5;",
+      "offsetMinutes": null
+    },
+    "201": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "202": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "203": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "204": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "205": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "206": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "207": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "208": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "209": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "210": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "211": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "212": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "213": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "214": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "215": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "216": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "217": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "218": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "219": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "220": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "221": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "222": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "224": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "225": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "226": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "227": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "228": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "229": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "230": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "231": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "232": {
+      "timingField": ";;",
+      "offsetMinutes": null
+    },
+    "233": {
+      "timingField": "code=pferde;;",
+      "offsetMinutes": null
+    },
+    "234": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "235": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "236": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "237": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "239": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "240": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "241": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "242": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "243": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "244": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "245": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "246": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "247": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "248": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "249": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "250": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "251": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "252": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "253": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "254": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "255": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "256": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "257": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "258": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "259": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "261": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "262": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "263": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "264": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "265": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "266": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "267": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "268": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "269": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "270": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "271": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "272": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "273": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "274": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "275": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "276": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "277": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "278": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "279": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "280": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "281": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "282": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "283": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "284": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "285": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "286": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "287": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "288": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "289": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "290": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "292": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "293": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "294": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "295": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "296": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "297": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "298": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "299": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "300": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "301": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "302": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "303": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "304": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "305": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "306": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "307": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "309": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "310": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "311": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "312": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "313": {
+      "timingField": ";[5]=21;",
+      "offsetMinutes": null
+    },
+    "314": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "315": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "316": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "317": {
+      "timingField": "Ženich",
+      "offsetMinutes": null
+    },
+    "318": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "319": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "320": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "321": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "322": {
+      "timingField": "4",
+      "offsetMinutes": null
+    },
+    "323": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "324": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "325": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "326": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "327": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "328": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "329": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "330": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "331": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "332": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "333": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "334": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "335": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "336": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "338": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "339": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "340": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "341": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "342": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "343": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "344": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "345": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "346": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "347": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "348": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "349": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "350": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "352": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "353": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "354": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "355": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "356": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "357": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "358": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "359": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "360": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "361": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "362": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "363": {
+      "timingField": ";[0]=\"420\";",
+      "offsetMinutes": null
+    },
+    "364": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "365": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "366": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "367": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "368": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "369": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "370": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "374": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "376": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "377": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "378": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "379": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "380": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "381": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "382": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "383": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "384": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "385": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "386": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "387": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "388": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "389": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "390": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "391": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "392": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "393": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "395": {
+      "timingField": "Francek",
+      "offsetMinutes": null
+    },
+    "396": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "397": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "398": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "399": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "400": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "401": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "402": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "403": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "404": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "405": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "406": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "407": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "408": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "409": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "410": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "411": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "412": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "413": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "414": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "415": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "416": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "417": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "418": {
+      "timingField": "5",
+      "offsetMinutes": null
+    },
+    "419": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "420": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "421": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "422": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "423": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "424": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "425": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "426": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "427": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "428": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "429": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "430": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "431": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "432": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "433": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "434": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "435": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "438": {
+      "timingField": "Trepka",
+      "offsetMinutes": null
+    },
+    "439": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "440": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "441": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "442": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "443": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "444": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "445": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "446": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "447": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "448": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "449": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "451": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "452": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "453": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "454": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "455": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "456": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "458": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "459": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "460": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "461": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "462": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "463": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "464": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "465": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "466": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "467": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "468": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "469": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "470": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "471": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "472": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "474": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "475": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "476": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "477": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "478": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "479": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "480": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "481": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "482": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "483": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "484": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "485": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "486": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "487": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "488": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "489": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "490": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "491": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "492": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "493": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "494": {
+      "timingField": "Rumun",
+      "offsetMinutes": null
+    },
+    "495": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "496": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "497": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "498": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "499": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "500": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "501": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "502": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "503": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "504": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "505": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "506": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "507": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "508": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "509": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "510": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "511": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "512": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "513": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "514": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "516": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "517": {
+      "timingField": "9",
+      "offsetMinutes": null
+    },
+    "518": {
+      "timingField": "Libor",
+      "offsetMinutes": null
+    },
+    "519": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "520": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "521": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "522": {
+      "timingField": "Kadeřavec - Turnov-Hrachovice",
+      "offsetMinutes": null
+    },
+    "523": {
+      "timingField": "Kadeřavec - Turnov-Károvsko",
+      "offsetMinutes": null
+    },
+    "524": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "525": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "527": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "528": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "529": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "530": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "531": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "532": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "533": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "534": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "535": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "536": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "537": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "538": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "539": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "540": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "541": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "542": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "543": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "544": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "545": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "546": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "547": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "548": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "549": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "550": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "551": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "552": {
+      "timingField": "code=zdic;;",
+      "offsetMinutes": null
+    },
+    "553": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "554": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "555": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "556": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "557": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "558": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "559": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "560": {
+      "timingField": ";[0]=22;",
+      "offsetMinutes": null
+    },
+    "561": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "562": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "563": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "564": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "565": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "566": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "567": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "568": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "569": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "570": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "571": {
+      "timingField": "Velbloud",
+      "offsetMinutes": null
+    },
+    "572": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "573": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "574": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "575": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "576": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "577": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "578": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "579": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "580": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "581": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "582": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "583": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "584": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "585": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "586": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "587": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "588": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "589": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "590": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "591": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "592": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "593": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "594": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "595": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "596": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "597": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "598": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "599": {
+      "timingField": "code=rotor;;",
+      "offsetMinutes": null
+    },
+    "600": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "601": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "602": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "603": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "604": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "605": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "606": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "607": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "608": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "609": {
+      "timingField": "code=komerc;[0]=27;",
+      "offsetMinutes": null
+    },
+    "610": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "611": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "612": {
+      "timingField": "Prezident",
+      "offsetMinutes": null
+    },
+    "613": {
+      "timingField": "Uršula",
+      "offsetMinutes": null
+    },
+    "614": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "615": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "616": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "617": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "618": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "619": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "620": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "621": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "622": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "623": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "624": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "626": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "627": {
+      "timingField": "Čepec",
+      "offsetMinutes": null
+    },
+    "629": {
+      "timingField": "Otava",
+      "offsetMinutes": null
+    },
+    "630": {
+      "timingField": "Božský Trpaslík",
+      "offsetMinutes": null
+    },
+    "631": {
+      "timingField": "Senian",
+      "offsetMinutes": null
+    },
+    "632": {
+      "timingField": ";>[6]=norod>[0]-4;<[6]=norod<[0]+4",
+      "offsetMinutes": null
+    },
+    "633": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "634": {
+      "timingField": "Mindaro",
+      "offsetMinutes": null
+    },
+    "635": {
+      "timingField": "Exymóron",
+      "offsetMinutes": null
+    },
+    "636": {
+      "timingField": "Rapl",
+      "offsetMinutes": null
+    },
+    "637": {
+      "timingField": "Hazard",
+      "offsetMinutes": null
+    },
+    "638": {
+      "timingField": "Popenec",
+      "offsetMinutes": null
+    },
+    "639": {
+      "timingField": "Tribal",
+      "offsetMinutes": null
+    },
+    "640": {
+      "timingField": "Kriton",
+      "offsetMinutes": null
+    },
+    "641": {
+      "timingField": "Tekla",
+      "offsetMinutes": null
+    },
+    "642": {
+      "timingField": "Jinovar",
+      "offsetMinutes": null
+    },
+    "643": {
+      "timingField": "Trubár",
+      "offsetMinutes": null
+    },
+    "644": {
+      "timingField": "Ladomír",
+      "offsetMinutes": null
+    },
+    "645": {
+      "timingField": "Spišská Kvalita",
+      "offsetMinutes": null
+    },
+    "646": {
+      "timingField": "Hydron",
+      "offsetMinutes": null
+    },
+    "647": {
+      "timingField": "Sabinov-Spišké Vlachy",
+      "offsetMinutes": null
+    },
+    "648": {
+      "timingField": "Malý Tobogán",
+      "offsetMinutes": null
+    },
+    "649": {
+      "timingField": "Hudeček",
+      "offsetMinutes": null
+    },
+    "650": {
+      "timingField": "Lopaťák",
+      "offsetMinutes": null
+    },
+    "651": {
+      "timingField": "Motal",
+      "offsetMinutes": null
+    },
+    "652": {
+      "timingField": "Apparata",
+      "offsetMinutes": null
+    },
+    "653": {
+      "timingField": "Palacio",
+      "offsetMinutes": null
+    },
+    "654": {
+      "timingField": "Gerko",
+      "offsetMinutes": null
+    },
+    "655": {
+      "timingField": "Decim",
+      "offsetMinutes": null
+    },
+    "656": {
+      "timingField": "Bavorov",
+      "offsetMinutes": null
+    },
+    "657": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "658": {
+      "timingField": "Komrád",
+      "offsetMinutes": null
+    },
+    "659": {
+      "timingField": "Tasemník",
+      "offsetMinutes": null
+    },
+    "660": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "661": {
+      "timingField": "3",
+      "offsetMinutes": null
+    },
+    "662": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "664": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "665": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "666": {
+      "timingField": ";>[0]=rsvob>[3]+5;<[0]=rsvob<[3]-5",
+      "offsetMinutes": null
+    },
+    "667": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "668": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "670": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "671": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "672": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "673": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "674": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "675": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "676": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "677": {
+      "timingField": ";>[0]=nowbr>[11]+7;<[0]=nowbr<[11]-7",
+      "offsetMinutes": null
+    },
+    "678": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "679": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "680": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "681": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "682": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "683": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "684": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "685": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "686": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "687": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "688": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "690": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "691": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "692": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "693": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "694": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "695": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "696": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "697": {
+      "timingField": ";>[0]=horska>[1]-10;<[0]=horska<[1]-15",
+      "offsetMinutes": null
+    },
+    "698": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "700": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "701": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "703": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "704": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "705": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "706": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "707": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "708": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "709": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "710": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "711": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "712": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "713": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "714": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "715": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "716": {
+      "timingField": "Kamenický Tvor",
+      "offsetMinutes": null
+    },
+    "717": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "719": {
+      "timingField": ";>[0]=horska>[1]-10;<[0]=horska<[1]-15",
+      "offsetMinutes": null
+    },
+    "720": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "721": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "723": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "724": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "725": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "726": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "727": {
+      "timingField": "code=zakl;;",
+      "offsetMinutes": null
+    },
+    "728": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "729": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "730": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "731": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "732": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "733": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "734": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "735": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "736": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "737": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "738": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "739": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "740": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "741": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "742": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "743": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "744": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "745": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "746": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "747": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "748": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "749": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "750": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "751": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "752": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "753": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "754": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "755": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "756": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "757": {
+      "timingField": "3",
+      "offsetMinutes": null
+    },
+    "758": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "759": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "760": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "761": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "762": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "763": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "764": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "765": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "766": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "767": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "768": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "769": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "770": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "771": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "772": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "773": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "774": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "776": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "777": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "778": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "779": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "780": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "781": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "782": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "783": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "784": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "785": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "786": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "787": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "788": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "789": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "790": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "791": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "792": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "793": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "794": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "795": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "796": {
+      "timingField": "6",
+      "offsetMinutes": null
+    },
+    "797": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "798": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "799": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "800": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "801": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "802": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "803": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "804": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "805": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "806": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "807": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "808": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "809": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "810": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "811": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "812": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "813": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "814": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "815": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "816": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "817": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "818": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "819": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "820": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "821": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "822": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "823": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "824": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "825": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "826": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "827": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "828": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "829": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "830": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "831": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "832": {
+      "timingField": "3",
+      "offsetMinutes": null
+    },
+    "833": {
+      "timingField": ";[0]=24;",
+      "offsetMinutes": null
+    },
+    "834": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "835": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "836": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "837": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "838": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "839": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "840": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "841": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "842": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "843": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "844": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "845": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "846": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "847": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "848": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "849": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "850": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "851": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "852": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "853": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "854": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "855": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "856": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "857": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "858": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "859": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "860": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "861": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "862": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "864": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "865": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "866": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "867": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "868": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "869": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "870": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "871": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "872": {
+      "timingField": "code=olkej;;",
+      "offsetMinutes": null
+    },
+    "873": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "874": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "875": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "876": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "877": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "878": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "879": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "880": {
+      "timingField": "4",
+      "offsetMinutes": null
+    },
+    "881": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "882": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "883": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "884": {
+      "timingField": "Sipišto",
+      "offsetMinutes": null
+    },
+    "885": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "886": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "887": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "888": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "889": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "890": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "891": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "892": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "893": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "894": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "895": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "896": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "897": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "898": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "899": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "900": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "901": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "902": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "903": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "904": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "905": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "906": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "907": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "908": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "909": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "910": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "911": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "912": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "913": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "914": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "915": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "916": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "917": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "918": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "919": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "920": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "921": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "922": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "923": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "924": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "925": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "926": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "927": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "928": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "929": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "930": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "931": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "932": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "933": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "934": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "935": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "936": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "937": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "939": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "940": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "941": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "942": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "943": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "944": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "945": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "946": {
+      "timingField": ";>[4]=zakl>[0]+5;<[4]=zakl<[0]-5",
+      "offsetMinutes": null
+    },
+    "947": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "948": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "949": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "950": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "951": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "952": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "953": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "954": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "955": {
+      "timingField": ";>[1]=BEX23<[0]+7;<[1]=BEX23>[0]-9",
+      "offsetMinutes": null
+    },
+    "956": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "957": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "958": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "959": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "960": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "961": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "962": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "963": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "964": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "965": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "966": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "967": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "968": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "969": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "970": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "971": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "972": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "973": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "974": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "975": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "976": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "977": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "978": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "979": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "980": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "981": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "982": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "983": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "984": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "985": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "986": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "987": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "988": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "989": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "990": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "991": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "992": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "993": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "994": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "995": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "996": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "997": {
+      "timingField": "3",
+      "offsetMinutes": null
+    },
+    "998": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "999": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1000": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1001": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1002": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1003": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1004": {
+      "timingField": ";[0]=420;",
+      "offsetMinutes": null
+    },
+    "1005": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1006": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1007": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1008": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1009": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1010": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1011": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1012": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1013": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1014": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1015": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1016": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1017": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1018": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1019": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1020": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1021": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1022": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1023": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1024": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1025": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1026": {
+      "timingField": "6",
+      "offsetMinutes": null
+    },
+    "1027": {
+      "timingField": ";>[2]=rotor>[4]+9;<[2]=rotor<[4]-9",
+      "offsetMinutes": null
+    },
+    "1028": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1029": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1030": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1031": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1032": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1033": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1034": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1035": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1036": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1037": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1038": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1039": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1040": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1041": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1042": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1043": {
+      "timingField": "code=rsvob;;",
+      "offsetMinutes": null
+    },
+    "1044": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1045": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1046": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1047": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1048": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1049": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1050": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1051": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1052": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1053": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1054": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1055": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1056": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1057": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1059": {
+      "timingField": "code=tchor;;",
+      "offsetMinutes": null
+    },
+    "1061": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1062": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1063": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1064": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1065": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1066": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1067": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1068": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1069": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1070": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1071": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1072": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1073": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1074": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1075": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1076": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1077": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1078": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1079": {
+      "timingField": "Turnov-Bělá - Turnov-Hl.N.",
+      "offsetMinutes": null
+    },
+    "1080": {
+      "timingField": "Kadeřavec - Turnov-Károvsko",
+      "offsetMinutes": null
+    },
+    "1081": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1082": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1083": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1084": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1085": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1086": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1087": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1088": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1089": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1090": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1091": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1092": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1093": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1094": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1095": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1096": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1097": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1098": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1099": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1100": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1101": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1102": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1103": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1104": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1105": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1106": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1107": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1108": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1109": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1110": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1111": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1112": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1113": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1114": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1115": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1116": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1117": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1118": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1119": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1120": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1121": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1122": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1123": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1124": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1125": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1126": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1127": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1128": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1129": {
+      "timingField": ";[0]=75;",
+      "offsetMinutes": null
+    },
+    "1130": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1131": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1132": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1133": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1134": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1137": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1138": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1139": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1140": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1141": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1142": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1143": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1145": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1146": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "1147": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "1148": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1149": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1150": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1151": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1152": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1153": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1154": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1155": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1156": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1157": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1158": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1159": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1160": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1161": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1162": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1163": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1164": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1165": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1166": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1167": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1168": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1169": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1170": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1171": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1172": {
+      "timingField": ";[0]=90;",
+      "offsetMinutes": null
+    },
+    "1173": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1174": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1175": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1176": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1177": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1178": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1179": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1180": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1181": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1182": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1184": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1185": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1186": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1187": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1188": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1190": {
+      "timingField": ";[0]=15;",
+      "offsetMinutes": null
+    },
+    "1191": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1192": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1193": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1194": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1195": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1196": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1197": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1198": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1199": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1200": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1201": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1202": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "1203": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1204": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1205": {
+      "timingField": ";[0]=20;",
+      "offsetMinutes": null
+    },
+    "1206": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1207": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1208": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1209": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1210": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1211": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1212": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1213": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1214": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1216": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1217": {
+      "timingField": ";[0]=40;",
+      "offsetMinutes": null
+    },
+    "1218": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1219": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1220": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1221": {
+      "timingField": "7",
+      "offsetMinutes": null
+    },
+    "1224": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1225": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1226": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1227": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1229": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1232": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1233": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1234": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1243": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1246": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1247": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1248": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1249": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1250": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1251": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1252": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1253": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1254": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1255": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1256": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1257": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1258": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1259": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1260": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1261": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1262": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1263": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1264": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1265": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1266": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1267": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1268": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1269": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1270": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "1271": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1272": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1273": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1274": {
+      "timingField": "1",
+      "offsetMinutes": null
+    },
+    "1275": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1276": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1277": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1278": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1279": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1280": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1281": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1282": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1283": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1284": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1285": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1286": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1287": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1288": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1289": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1290": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1291": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1292": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1293": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1294": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1295": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1296": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1297": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1298": {
+      "timingField": "code=norod;;",
+      "offsetMinutes": null
+    },
+    "1299": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1300": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1301": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1302": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1303": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1304": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1305": {
+      "timingField": ";[0]=\"360\";",
+      "offsetMinutes": null
+    },
+    "1306": {
+      "timingField": ";[0]=\"360\";",
+      "offsetMinutes": null
+    },
+    "1307": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1308": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1309": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1310": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1311": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1312": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1313": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1314": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1316": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1317": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1318": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1319": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1320": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1321": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1322": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1323": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1324": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1325": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1326": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1327": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1328": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1329": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1330": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1332": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1333": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1334": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1335": {
+      "timingField": ";[0]=40;",
+      "offsetMinutes": null
+    },
+    "1336": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1337": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1338": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1339": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1340": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1341": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1342": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1343": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1344": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1345": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1346": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1347": {
+      "timingField": "code=BEX11;[0]=0;",
+      "offsetMinutes": null
+    },
+    "1348": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1349": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1350": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1351": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1352": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1353": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1354": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1355": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1356": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1357": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1358": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1359": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1360": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1361": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1363": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1364": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1365": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1366": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1367": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1368": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1370": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1371": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1372": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1373": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1374": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1375": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1376": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1377": {
+      "timingField": ";>[0]=takta<[4]+4;<[0]=takta>[4]-4",
+      "offsetMinutes": null
+    },
+    "1378": {
+      "timingField": ";>[0]=kazin<[14]+5;<[0]=kazin<[14]-5",
+      "offsetMinutes": null
+    },
+    "1379": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1380": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1381": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1382": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1383": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1384": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1385": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1386": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1387": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1388": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1389": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1390": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1391": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1392": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1393": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1394": {
+      "timingField": "code=kazin;;",
+      "offsetMinutes": null
+    },
+    "1396": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1398": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1399": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1400": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1401": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1402": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1403": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1404": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1405": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1406": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1407": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1408": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1409": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1410": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1411": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1412": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1413": {
+      "timingField": ";[0]=120;",
+      "offsetMinutes": null
+    },
+    "1414": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1415": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1416": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1417": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1418": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1419": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1420": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1421": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1422": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1423": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1424": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1425": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1426": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1427": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1428": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1429": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1430": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1431": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1432": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1433": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1434": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1435": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1436": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1437": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1438": {
+      "timingField": "",
+      "offsetMinutes": 0
+    },
+    "1439": {
+      "timingField": "",
+      "offsetMinutes": 60
+    },
+    "1440": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1441": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1442": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1443": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1444": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1445": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1446": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1447": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1448": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1449": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1451": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1452": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1453": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1454": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1455": {
+      "timingField": "code=DMDAIR1;;",
+      "offsetMinutes": null
+    },
+    "1456": {
+      "timingField": ";>[0]=DMDAIR1<[0]-15;<[0]=DMDAIR1>[0]-15",
+      "offsetMinutes": null
+    },
+    "1457": {
+      "timingField": ";>[0]=DMDAIR1>[1]-15;<[0]=DMDAIR1<[1]-15",
+      "offsetMinutes": null
+    },
+    "1458": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1459": {
+      "timingField": "code=vltav;;",
+      "offsetMinutes": null
+    },
+    "1460": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1461": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1462": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1464": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1465": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1466": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1467": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1469": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1470": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1471": {
+      "timingField": ";>[0]=vltav<[5]+5;<[0]=vltav>[5]-6",
+      "offsetMinutes": null
+    },
+    "1472": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1473": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1474": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1475": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1476": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1477": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1478": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1479": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1480": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1481": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1482": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1483": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1484": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1485": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1486": {
+      "timingField": ";>[0]=\"1020\";<[1]=\"480\"",
+      "offsetMinutes": null
+    },
+    "1487": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1488": {
+      "timingField": "code=horska;[0]=\"360\";",
+      "offsetMinutes": null
+    },
+    "1489": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1490": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1491": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1492": {
+      "timingField": "[0]=60",
+      "offsetMinutes": null
+    },
+    "1493": {
+      "timingField": ";[0]=30;",
+      "offsetMinutes": null
+    },
+    "1494": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1495": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1496": {
+      "timingField": ";[2]=0;",
+      "offsetMinutes": null
+    },
+    "1497": {
+      "timingField": ";[2]=10;",
+      "offsetMinutes": null
+    },
+    "1498": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1538": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1540": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1541": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1542": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1543": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1544": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1545": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1547": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1548": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1549": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1550": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1551": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1552": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1553": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1554": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1555": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1556": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1557": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1558": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1559": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1560": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1561": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1562": {
+      "timingField": ";>[0]=kukuc>[3]-5;<[0]=kukuc<[3]+5",
+      "offsetMinutes": null
+    },
+    "1563": {
+      "timingField": ";[0]=36;",
+      "offsetMinutes": null
+    },
+    "1564": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1565": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1566": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1567": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1568": {
+      "timingField": "code=VELA102;;",
+      "offsetMinutes": null
+    },
+    "1569": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1570": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1571": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1572": {
+      "timingField": ";>[0]=kazin>[16]+5;<[0]=kazin<[16]-5",
+      "offsetMinutes": null
+    },
+    "1573": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1574": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1575": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1576": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1577": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1578": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1579": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1580": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1581": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1582": {
+      "timingField": ";[0]=28;",
+      "offsetMinutes": null
+    },
+    "1583": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1584": {
+      "timingField": ";[0]=37;",
+      "offsetMinutes": null
+    },
+    "1586": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1587": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1588": {
+      "timingField": ";[0]=7;",
+      "offsetMinutes": null
+    },
+    "1589": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1590": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1591": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1593": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1594": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1595": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1596": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1597": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1598": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1599": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1601": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1602": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1603": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1604": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1605": {
+      "timingField": ";[0]=46;",
+      "offsetMinutes": null
+    },
+    "1606": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1607": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1608": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1609": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1611": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1612": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1613": {
+      "timingField": ";>[1]=VELA102>[2]+7;<[1]=VELA102<[2]-7",
+      "offsetMinutes": null
+    },
+    "1614": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1615": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1616": {
+      "timingField": "code=PR511;;",
+      "offsetMinutes": null
+    },
+    "1617": {
+      "timingField": ";>[0]=PR511<[2]+9;<[0]=PR511>[2]-9",
+      "offsetMinutes": null
+    },
+    "1618": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1619": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1620": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1621": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1622": {
+      "timingField": ";>[0]=\"480\";<[1]=\"1020\"",
+      "offsetMinutes": null
+    },
+    "1623": {
+      "timingField": "code=nowbr;;",
+      "offsetMinutes": null
+    },
+    "1624": {
+      "timingField": "code=BEX23;>[0]=BEX11>[5]+5;<[0]=BEX11<[5]-5",
+      "offsetMinutes": null
+    },
+    "1625": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1626": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1627": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1628": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1629": {
+      "timingField": "code=VRT20;[0]=0;",
+      "offsetMinutes": null
+    },
+    "1630": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1631": {
+      "timingField": ";[0]=120;",
+      "offsetMinutes": null
+    },
+    "1632": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1633": {
+      "timingField": ";[0]=7;",
+      "offsetMinutes": null
+    },
+    "1634": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1635": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1636": {
+      "timingField": "code=PRpc;>[0]=VRT20>[1]+12;<[0]=VRT20<[1]-17",
+      "offsetMinutes": null
+    },
+    "1637": {
+      "timingField": ";>[0]=PRpc<[2]+10;<[0]=PRpc>[2]-7",
+      "offsetMinutes": null
+    },
+    "1638": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1639": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1640": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1642": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1643": {
+      "timingField": ";[0]=20;",
+      "offsetMinutes": null
+    },
+    "1644": {
+      "timingField": ";[0]=40;",
+      "offsetMinutes": null
+    },
+    "1645": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1646": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1648": {
+      "timingField": ";[0]=60;",
+      "offsetMinutes": null
+    },
+    "1649": {
+      "timingField": ";[0]=60;",
+      "offsetMinutes": null
+    },
+    "1650": {
+      "timingField": ";[0]=43;",
+      "offsetMinutes": null
+    },
+    "1651": {
+      "timingField": ";[0]=20;",
+      "offsetMinutes": null
+    },
+    "1652": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1653": {
+      "timingField": ";[0]=42;",
+      "offsetMinutes": null
+    },
+    "1654": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1655": {
+      "timingField": ";>[0]=vosa>[0]-9;<[0]=vosa<[0]+9",
+      "offsetMinutes": null
+    },
+    "1656": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1657": {
+      "timingField": "code=takta;[0]=14;",
+      "offsetMinutes": null
+    },
+    "1658": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1659": {
+      "timingField": ";>[0]=pferde>[9]+5;<[0]=pferde<[9]-4",
+      "offsetMinutes": null
+    },
+    "1660": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1661": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1662": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1663": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1664": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1665": {
+      "timingField": ";>[0]=horska<[1]-9;<[0]=horska>[1]-20",
+      "offsetMinutes": null
+    },
+    "1666": {
+      "timingField": ";>[0]=targova>[2]+5;<[0]=targova<[2]+15",
+      "offsetMinutes": null
+    },
+    "1667": {
+      "timingField": "code=targova;>[0]=nowbr>[11]+9;<[0]=nowbr<[11]-5",
+      "offsetMinutes": null
+    },
+    "1669": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1670": {
+      "timingField": ";>[0]=komerc>[2]+5;<[0]=komerc<[2]-5",
+      "offsetMinutes": null
+    },
+    "1671": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1672": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1673": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1674": {
+      "timingField": "code=sgatt;[0]=15;",
+      "offsetMinutes": null
+    },
+    "1675": {
+      "timingField": ";[0]=0;",
+      "offsetMinutes": null
+    },
+    "1676": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1677": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1678": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1679": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1681": {
+      "timingField": ";>[0]=sgatt<[5]+4;<[0]=sgatt>[5]-2",
+      "offsetMinutes": null
+    },
+    "1682": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1683": {
+      "timingField": ";[0]=30;",
+      "offsetMinutes": null
+    },
+    "1684": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1685": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1686": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1688": {
+      "timingField": "",
+      "offsetMinutes": null
+    },
+    "1689": {
+      "timingField": "",
+      "offsetMinutes": null
+    }
+  }
+}

@@ -512,6 +512,65 @@
       "auto_board_price": 4,
       "auto_leave_price": 4
     },
+    "REX": {
+      "company_type": 4,
+      "must_auto_ride": false,
+      "price_per_km": 0.55,
+      "train_types": {
+        "Ps": {
+          "price_per_km": 0.5,
+          "auto_board_price": 3,
+          "auto_leave_price": 3
+        },
+        "Px": {
+          "price_per_km": 0.5,
+          "auto_board_price": 4,
+          "auto_leave_price": 4
+        },
+        "Os": {
+          "price_per_km": 0.6,
+          "auto_board_price": 5,
+          "auto_leave_price": 5
+        },
+        "Ox": {
+          "price_per_km": 0.6,
+          "auto_board_price": 6,
+          "auto_leave_price": 6
+        },
+        "Sp": {
+          "price_per_km": 1,
+          "auto_board_price": 6,
+          "auto_leave_price": 6
+        },
+        "R": {
+          "price_per_km": 1.2,
+          "auto_board_price": 6,
+          "auto_leave_price": 6
+        },
+        "Sh": {
+          "price_per_km": 1.2,
+          "auto_board_price": 6,
+          "auto_leave_price": 6
+        },
+        "IC": {
+          "price_per_km": 1.5,
+          "auto_board_price": 6,
+          "auto_leave_price": 6
+        },
+        "EC": {
+          "price_per_km": 1.5,
+          "auto_board_price": 6,
+          "auto_leave_price": 6
+        },
+        "NJ": {
+          "price_per_km": 1.2,
+          "auto_board_price": 10,
+          "auto_leave_price": 10
+        }
+      },
+      "auto_board_price": 4,
+      "auto_leave_price": 4
+    },
     "pPR": {
       "company_type": 1,
       "must_auto_ride": false,

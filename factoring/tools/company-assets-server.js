@@ -1,3 +1,4 @@
+import {createDashboardStore} from './line-dashboard-store.js';
 import http from "node:http";
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -29,6 +30,7 @@ export async function createAssetsServer({
     seedPath = path.join(directory, "config/assets.txt"),
     now = () => new Date()
 } = {}) {
+    const dashboard=createDashboardStore();
     let state;
     try { state = JSON.parse(await fs.readFile(savePath, "utf8")); }
     catch (error) {
@@ -85,6 +87,12 @@ export async function createAssetsServer({
     return http.createServer(async (req, res) => {
         const json = (code, data) => { res.writeHead(code, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }); res.end(JSON.stringify(data)); };
         try {
+            if(req.url==='/api/lines'&&req.method==='GET')return json(200,await dashboard.snapshot());
+            if(req.url==='/api/lines'&&req.method==='POST'){
+                if(req.headers['content-type']?.split(';')[0]!=='application/json'||(req.headers.origin&&req.headers.origin!==`http://${req.headers.host}`))return json(403,{error:'Nepovolený požadavek.'});
+                let body='';for await(const chunk of req){body+=chunk;if(body.length>16384)return json(413,{error:'Request too large'});}
+                return json(200,await dashboard.change(JSON.parse(body)));
+            }
             if (req.url === "/api/assets" && req.method === "GET") return json(200, snapshot());
             if (req.url === "/api/assets" && req.method === "POST") {
                 // JSON-only requests and same-origin checks prevent cross-site writes.
@@ -100,9 +108,10 @@ export async function createAssetsServer({
                 queue = pending.catch(() => {});
                 return json(200, await pending);
             }
-            const files = { "/": "company-assets.html", "/company-assets.html": "company-assets.html", "/company-assets.js": "company-assets.js", "/company-assets.css": "company-assets.css" };
-            if (req.method !== "GET" || !Object.hasOwn(files, req.url)) return json(404, { error: "Nenalezeno." });
-            const name = files[req.url];
+            const files = { "/generator-problems.html":"generator-problems.html", "/generator-problems.js":"generator-problems.js", "/line-dashboard.html":"line-dashboard.html", "/line-dashboard.js":"line-dashboard.js", "/line-dashboard.css":"line-dashboard.css", "/": "company-assets.html", "/company-assets.html": "company-assets.html", "/company-assets.js": "company-assets.js", "/company-assets.css": "company-assets.css" };
+            const requestPath=new URL(req.url,"http://localhost").pathname;
+            if (req.method !== "GET" || !Object.hasOwn(files, requestPath)) return json(404, { error: "Nenalezeno." });
+            const name = files[requestPath];
             const content = await fs.readFile(path.join(directory, name));
             res.writeHead(200, { "Content-Type": name.endsWith(".js") ? "text/javascript; charset=utf-8" : name.endsWith(".css") ? "text/css; charset=utf-8" : "text/html; charset=utf-8", "Cache-Control": "no-store" });
             res.end(content);

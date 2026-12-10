@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "description": "User-approved transfer corrections. Rail minimum 5 minutes, airport minimum 15 minutes. Shared-station check for pairs 6 and 7.",
+  "rules": {
+    "connection-136-forward": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "136",
+          "direction": ">",
+          "stationId": "18"
+        },
+        "reference": {
+          "lineId": "84",
+          "direction": "<",
+          "stationId": "18"
+        },
+        "relation": "depart-after-arrival",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-136-reverse": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "136",
+          "direction": "<",
+          "stationId": "18"
+        },
+        "reference": {
+          "lineId": "84",
+          "direction": ">",
+          "stationId": "18"
+        },
+        "relation": "arrive-before-departure",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-1562-forward": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1562",
+          "direction": ">",
+          "stationId": "481"
+        },
+        "reference": {
+          "lineId": "48",
+          "direction": ">",
+          "stationId": "481"
+        },
+        "relation": "depart-after-arrival",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-1562-reverse": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1562",
+          "direction": "<",
+          "stationId": "481"
+        },
+        "reference": {
+          "lineId": "48",
+          "direction": "<",
+          "stationId": "481"
+        },
+        "relation": "arrive-before-departure",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-946-forward": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "946",
+          "direction": ">",
+          "stationId": "16511"
+        },
+        "reference": {
+          "lineId": "727",
+          "direction": "<",
+          "stationId": "16511"
+        },
+        "relation": "depart-after-arrival",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-946-reverse": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "946",
+          "direction": "<",
+          "stationId": "16511"
+        },
+        "reference": {
+          "lineId": "727",
+          "direction": ">",
+          "stationId": "16511"
+        },
+        "relation": "arrive-before-departure",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-1655-forward": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1655",
+          "direction": ">",
+          "stationId": "2879"
+        },
+        "reference": {
+          "lineId": "159",
+          "direction": "<",
+          "stationId": "2879"
+        },
+        "relation": "depart-after-arrival",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-1655-reverse": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1655",
+          "direction": "<",
+          "stationId": "2879"
+        },
+        "reference": {
+          "lineId": "159",
+          "direction": ">",
+          "stationId": "2879"
+        },
+        "relation": "arrive-before-departure",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-1665-forward": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1665",
+          "direction": ">",
+          "stationId": "27624"
+        },
+        "reference": {
+          "lineId": "1488",
+          "direction": ">",
+          "stationId": "27624"
+        },
+        "relation": "depart-after-arrival",
+        "minimumMinutes": 15,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-1665-reverse": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1665",
+          "direction": "<",
+          "stationId": "27624"
+        },
+        "reference": {
+          "lineId": "1488",
+          "direction": "<",
+          "stationId": "27624"
+        },
+        "relation": "arrive-before-departure",
+        "minimumMinutes": 15,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Correct timing and reference direction where needed to create usable outward/return transfers."
+    },
+    "connection-1659-forward": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1659",
+          "direction": ">",
+          "stationId": "18859"
+        },
+        "reference": {
+          "lineId": "233",
+          "direction": ">",
+          "stationId": "18859"
+        },
+        "relation": "depart-after-arrival",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Move interchange from mismatched Kiensass to shared Heidenreichstein; usable transfers both ways."
+    },
+    "connection-1659-reverse": {
+      "rule": {
+        "type": "transfer",
+        "enabled": true,
+        "dependent": {
+          "lineId": "1659",
+          "direction": "<",
+          "stationId": "18859"
+        },
+        "reference": {
+          "lineId": "233",
+          "direction": "<",
+          "stationId": "18859"
+        },
+        "relation": "arrive-before-departure",
+        "minimumMinutes": 5,
+        "allowHierarchyOverride": false
+      },
+      "reason": "Move interchange from mismatched Kiensass to shared Heidenreichstein; usable transfers both ways."
+    },
+    "connection-1636-forward": {
+      "rule": {
+        "type": "stagger",
+        "enabled": false,
+        "dependent": {
+          "lineId": "1636",
+          "direction": ">",
+          "stationId": "30289"
+        },
+        "reference": {
+          "lineId": "1629",
+          "direction": ">",
+          "stationId": "30745"
+        },
+        "offsetMinutes": 12
+      },
+      "reason": "User requested no connection if no common station. Pod Chopkom and VRT 2 have no common served station."
+    },
+    "connection-1636-reverse": {
+      "rule": {
+        "type": "stagger",
+        "enabled": false,
+        "dependent": {
+          "lineId": "1636",
+          "direction": "<",
+          "stationId": "30289"
+        },
+        "reference": {
+          "lineId": "1629",
+          "direction": "<",
+          "stationId": "30745"
+        },
+        "offsetMinutes": -17
+      },
+      "reason": "User requested no connection if no common station. Pod Chopkom and VRT 2 have no common served station."
+    }
+  }
+}

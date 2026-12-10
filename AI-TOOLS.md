@@ -168,3 +168,51 @@ Supply exactly one generated directional `id` or original MetroDreamin `sourceID
 Open `factoring/tools/tools.html# migration` (without the space) or `line-migration.html` through Live Server for grouped old/new labels and clipboard copying. The tool records completed items in browser localStorage, not in the map. Groups are inferred because the downloaded JSON lacks group metadata; SC maps to VRT, pDMD to DMD; unmatched operators go to Other. Review those assignments. Sorting uses original labels with locale-aware alphabetical comparison; if MetroDreamin's order differs, search/select by original label or ID. Renaming can reorder MetroDreamin's list: always check the old name before pasting. Do not blindly paste onto the next visible row.
 
 `node factoring/tools/prepare-line-migration.js` adds unregistered full definitions and never replaces existing registry entries. Initial definitions have existing dot macros expanded, preserving their current meaning. Recreated lines get new IDs and need explicit registration. Current map labels and geometry are never written by the helper. Connection-rule migration is not implemented yet; existing timing strings remain intact.
+
+## Registry version 2 (current authoritative format)
+
+`factoring/config/generator/line-registry.json` now stores structured service fields, keyed by ORIGINAL MetroDreamin line ID. Earlier instructions to edit `definition` are obsolete. Fields: company, supertype, number, nickname, companyNumber, intervalMinutes, shorteningsAllowed, stableInterval, tripsPerDay, capacity, mustRunOn. Null capacity inherits the selected type default; null tripsPerDay retains automatic trip counting. Null nickname/companyNumber means absent. S selects Sp/R; C selects IC/EC using the existing generator logic. Sh remains its own supertype. Stable interval is explicit for previously unshortenable services as well as fixed-interval services.
+
+`mustRunOn` is null or an inclusive pair of ORIGINAL station ID strings. Both can be the same ID. Waypoints and overridden stations are excluded; consecutive duplicate stops are collapsed. Missing, reversed or ambiguous endpoints fail generation. Timings are NOT yet migrated to station IDs.
+
+Existing timing fields, codes, absolute times and legacy interval offsets are preserved separately in `line-timings.legacy.json`. Do not remove or reinterpret it until the dedicated connection migration. The generator reconstructs legacy parser input internally. `line-definition` returns this reconstructed operational string and `registryEntry`, with the independent current map label in `mapLabel`.
+
+The byte-for-byte original v1 registry is retained as `line-registry.v1.backup.json`, with `line-registry.v1.backup.sha256`. Do not edit these archives. The one-time migration script refuses to run on v2. The temporary map-label migration UI has been removed from the tool hub; its writer rejects v2. No new dashboard/server editing or structured connection rules have been implemented in this step.
+
+## Connection migration proposal (not active yet)
+
+`factoring/config/generator/connections.proposed.json` contains the classified station-ID-based rules. `connections.migration-review.json` records per-rule evidence, unresolved intent and existing route/interval/hierarchy issues. The generator still uses `line-timings.legacy.json`; do not present the proposal as active or delete legacy timing data.
+
+`node factoring/tools/migrate-connections.js` audits/classifies without writing. `--write` creates proposal files exclusively and refuses to overwrite an existing proposal. It checks generated stop order against the current map and algebraically verifies identical anchored departures, including fractional dwell and legacy forward initial dwell. Clear same-station arrival/departure relationships become transfers; reviewed shared-corridor universal offsets become staggers with identical phase. Unresolved offsets remain provisional staggers and are listed in the review file, not silently corrected.
+
+The initial proposal contains 206 directional rules: 50 transfers, 56 corridor staggers, 14 provisional offsets requiring user input, 12 absolute anchors and 74 universal anchors. Historical migration audits listed shortening exclusions; these are now permitted and are not generator problems. Interval difference is a preliminary warning, not proof of a missed actual departure. Full all-day connection validation and activation are pending clarification. The legacy codes remain active until that switch.
+
+The seven ambiguous pairs have now been reviewed. Explicit decisions are saved in `connections.migration-decisions.json` and applied deterministically by the migration audit after checking the original migration's exact schedule parity. The updated proposal has 62 transfers, 56 enabled corridor staggers, 74 universal anchors, 12 absolute anchors and two disabled rules. Rail transfers use a 5-minute minimum; Hajduk/Letuška uses 15 minutes. Hunder/Pferde uses shared Heidenreichstein; Pod Chopkom/VRT 2 is disabled because there is no shared served station. These corrections intentionally change timing relative to legacy, so `exactDepartureParity` is false while `legacyMigrationExactDepartureParity` records the successful pre-correction check. Original proposal/review files are preserved as `.before-decisions`. No intent questions remain. Historical shortening diagnostics are informational only; interval/hierarchy diagnostics remain warnings. `--apply-decisions` writes updated proposal files with exclusive backups and refuses to replace those backups on a second invocation. Live generation still uses legacy timings.
+
+## Line dashboard and structured connection validation
+
+Start the existing writer server: `node factoring/tools/company-assets-server.js`. Open `http://localhost:5501/line-dashboard.html`, or **Správa linek** in the tools hub. The hub uses the same server URL setting as company finances. No passenger simulation or finance action is run by the dashboard.
+
+The dashboard edits all v2 registry fields, creates drafts, copies map labels, lists original-order station IDs and proposed connections, and filters company, supertype, interval, section occupancy (min / seats-weighted mean / max over both directions) and daily profit. Missing/mismatched report data is excluded from numerical filters. Report values remain historical, even when station IDs match; edits do not recalculate them. S and C are registry supertypes, not the generator's final Sp/R and IC/EC selection.
+
+Saves use `POST /api/lines` on the assets server with JSON `{type:"create"|"update",id,entry,revision}`. `GET /api/lines` returns rows, current revision, preliminary issues and the last generator validation. Revision is required to reject stale edits. Every save backs up the old registry under `factoring/config/generator/backups/` and atomically replaces the registry. It does not update the map, legacy timings, connections, balances or generated timetable. Reload and reopen the editor after a revision conflict.
+
+A created line gets `@new-XXXXXXXX`. Copy its label into exactly one MetroDreamin line, download the map, then generate. On successful generation the marker binds to the original map ID; missing markers remain drafts, duplicate markers or occupied target IDs are errors. A dry run does not persist bindings. Drafts cannot have a station-ID required section until their route is available. The map label is informative; registered service fields come from the registry.
+
+Validate the proposed input without writing generated game files:
+
+```sh
+node factoring/tools/generate.js --validate-only --connections factoring/config/generator/connections.proposed.json
+```
+
+This evaluates structured rules directly in seconds against freshly built directional stops, preserving fractional dwell times. It does not round-trip through legacy integer timing strings. Explicit `--connections PATH` replaces legacy timing anchors for that run; **without that option, legacy timings remain active**. The supplied document must contain the complete intended rule set, not just changed rules. Disabled rules impose no anchor. Removing `--validate-only` generates using those rules only if validation succeeds; use the dry run first.
+
+Errors include invalid registry fields, syntax/company failures, missing lines/stations, ambiguous repeated stops, impossible arrival/departure orientations, multiple rules for a direction and cycles; shortened trips omitting an anchor are allowed. Errors are accumulated within the input and connection-validation stages and stop generated-file writes. Upstream geometry/configuration failures may still stop immediately. Interval differences and hierarchy are warnings; interval warnings are conservative and are not a full-day missed-transfer simulation. Line-label differences, lowercase words, repeated station names and possible missing Hl.N. are warnings. Diagnostics are written to `factoring/reports/generator/problems.json` and shown in **Problémy**. Dashboard checks use the last generated timetable; the CLI dry run is authoritative for changed routes. Shortening exclusions do not block generation: only trips serving the interchange offer that connection. No implicit changes to allowed routes are made.
+
+### Separate Problems tool and label comparisons
+
+**Správa linek** (`line-dashboard.html`) and **Problémy** (`generator-problems.html`) are separate tools in the hub. Problems links open the affected editor in the dashboard. Current checks and the last generator result are separate selectable sources, never concatenated. Reports from an obsolete diagnostic version are hidden until refreshed.
+
+Shortenings may omit a connection station: this is expected behavior and is not reported as an error or warning. The schedule anchor remains on the full route; trips that omit the stop do not offer that transfer.
+
+Old pipe-delimited map labels are grouped into one informational notice, rather than producing a warning per line. Actual short labels are compared after whitespace/dash normalization and equivalent automatic type choices (Ps/Px, Os/Ox, Sp/R/S, IC/EC/C). A genuine mismatch includes both the exact local map text and the expected label. This comparison reads the downloaded `json/metronew.json`, not the live MetroDreamin website.

@@ -46,8 +46,8 @@ test("original line definitions preserve exact source strings in both directions
  const map=JSON.parse(readFileSync(new URL("../../../json/metronew.json",import.meta.url),"utf8"));
  const line=timetable.lines.find(l=>l.sourceID!==undefined&&Object.values(map.lines).some(s=>String(s.id)===String(l.sourceID)));
  const original=Object.values(map.lines).find(s=>String(s.id)===String(line.sourceID));
- const a=run("line-definition",{id:line.id});assert.equal(a.ok,true);assert.equal(a.result.definition,original.name);
- assert.equal(run("line-definition",{sourceID:String(line.sourceID)}).result.definition,original.name);
- const paired=timetable.lines.find(l=>l.id!==line.id&&l.sourceID===line.sourceID);if(paired)assert.equal(run("line-definition",{id:paired.id}).result.definition,original.name);
+ const a=run("line-definition",{id:line.id});assert.equal(a.ok,true);assert.equal(a.result.mapLabel,original.name);assert.equal(typeof a.result.definition,"string");assert(a.result.definition.includes("|"));
+ assert.equal(run("line-definition",{sourceID:String(line.sourceID)}).result.definition,a.result.definition);
+ const paired=timetable.lines.find(l=>l.id!==line.id&&l.sourceID===line.sourceID);if(paired)assert.equal(run("line-definition",{id:paired.id}).result.definition,a.result.definition);
  assert.equal(run("line-definition",{}).ok,false);assert.equal(run("line-definition",{id:line.id,sourceID:String(line.sourceID)}).ok,false);
 });
