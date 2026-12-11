@@ -45,6 +45,6 @@ test('map labels ignore formatting and automatically selected train variants',()
  const map={lines:{'1':{id:'1',name:'[CD] Ox 12 (A - B)',stationIds:['a','b']}},stations:{a:{name:'A'},b:{name:'B'}}};
  const registry={version:2,lines:{'1':entry}},legacy={version:1,lines:{}};
  assert.deepEqual(validateRegistry(registry,map,legacy),[]);
- map.lines['1'].name='[CD] Os 13 (A - B)';const mismatch=validateRegistry(registry,map,legacy)[0];assert.equal(mismatch.actual,map.lines['1'].name);assert.equal(mismatch.expected,'[CD] Os 12 (A - B)');
+ map.lines['1'].name='[CD] Os 13 (A - B)';const mismatch=validateRegistry(registry,map,legacy)[0];assert.equal(mismatch.actual,'13');assert.equal(mismatch.expected,'12');assert.deepEqual(mismatch.fix,{field:'number',value:'13'});
  map.lines['1'].name='[CD] Os 12 | | 60 | |';const notice=validateRegistry(registry,map,legacy);assert.equal(notice.length,1);assert.equal(notice[0].severity,'info');assert.equal(notice[0].code,'legacy-map-labels');
 });

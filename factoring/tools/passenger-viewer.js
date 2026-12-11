@@ -1,3 +1,4 @@
+import {openTool} from './tool-navigation.js';
 import {averageOperatingCostPerKm} from "./passenger-profitability.js";
 import { timetable } from "../generated/timetable.js";
 import { lineTypes } from "../generated/config.js";
@@ -80,6 +81,7 @@ function show(){if(!data)return;const choice=resolve();$("_overviewresults").rep
   if(unmatched.length)content.append(el("h3","Neshodné úseky reportu"),table(["Úsek",...metrics],unmatched.map(row=>[`${stationName(row.fromStationID)} → ${stationName(row.toStationID)}`,...cells(row)])));
  };
  renderDirection();
+ const editButton=el('button','Upravit linku');editButton.type='button';editButton.addEventListener('click',()=>openTool('dashboard',String(line.sourceID)));target.append(editButton);
  target.append(el("p","Kapacita / vlak = průměrný počet míst na odjezd v daném úseku. Místa celkem / den = součet kapacit všech modelovaných odjezdů; cestující celkem = počet přepravených v daném úseku a směru."));
  if(!forwardRows.length&&!reverseRows.length)target.append(el("p","Pro tuto linku report neobsahuje žádné modelované úseky."));
 

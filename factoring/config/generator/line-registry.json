@@ -1409,9 +1409,9 @@
       "mustRunOn": null
     },
     "115": {
-      "company": "ČD",
+      "company": "pVDV",
       "supertype": "S",
-      "number": "0153m",
+      "number": "15",
       "nickname": "Trepák",
       "companyNumber": null,
       "intervalMinutes": 73,
@@ -3180,7 +3180,7 @@
       "mustRunOn": null
     },
     "255": {
-      "company": "ČD",
+      "company": "pVDV",
       "supertype": "S",
       "number": "0103b",
       "nickname": "Šuplen",
@@ -3453,9 +3453,9 @@
       "mustRunOn": null
     },
     "277": {
-      "company": "ČD",
+      "company": "pVDV",
       "supertype": "Os",
-      "number": "67004",
+      "number": "1674",
       "nickname": null,
       "companyNumber": null,
       "intervalMinutes": 38,
@@ -4077,9 +4077,9 @@
       "mustRunOn": null
     },
     "327": {
-      "company": "ČD",
+      "company": "pVDV",
       "supertype": "S",
-      "number": "0135z",
+      "number": "13",
       "nickname": "Začátečník",
       "companyNumber": null,
       "intervalMinutes": 56,
@@ -8123,9 +8123,9 @@
       "mustRunOn": null
     },
     "654": {
-      "company": "ČD",
+      "company": "pVDV",
       "supertype": "Os",
-      "number": "26735",
+      "number": "267",
       "nickname": "Gerko",
       "companyNumber": null,
       "intervalMinutes": 32,
@@ -9282,7 +9282,7 @@
     "751": {
       "company": "pVDV",
       "supertype": "Os",
-      "number": "67169",
+      "number": "1679",
       "nickname": "Třešeň na Dortu",
       "companyNumber": null,
       "intervalMinutes": 33,
@@ -9293,9 +9293,9 @@
       "mustRunOn": null
     },
     "752": {
-      "company": "ČD",
+      "company": "pVDV",
       "supertype": "S",
-      "number": "0112t",
+      "number": "12",
       "nickname": "Konvalinka",
       "companyNumber": null,
       "intervalMinutes": 56,
@@ -10907,7 +10907,7 @@
     "878": {
       "company": "ZSSK",
       "supertype": "Ps",
-      "number": "18261",
+      "number": "18261b",
       "nickname": "Krman",
       "companyNumber": null,
       "intervalMinutes": 41,
@@ -12283,7 +12283,7 @@
       "mustRunOn": null
     },
     "985": {
-      "company": "DPO",
+      "company": "DPMO",
       "supertype": "Ps",
       "number": "71006",
       "nickname": null,
@@ -15379,19 +15379,6 @@
       "capacity": null,
       "mustRunOn": null
     },
-    "1246": {
-      "company": "ČD",
-      "supertype": "Os",
-      "number": "78456",
-      "nickname": "Oslava",
-      "companyNumber": null,
-      "intervalMinutes": 42,
-      "shorteningsAllowed": true,
-      "stableInterval": false,
-      "tripsPerDay": null,
-      "capacity": null,
-      "mustRunOn": null
-    },
     "1247": {
       "company": "ČD",
       "supertype": "Os",
@@ -15796,7 +15783,7 @@
       "mustRunOn": null
     },
     "1278": {
-      "company": "ČD",
+      "company": "ZSSK",
       "supertype": "Ps",
       "number": "87601",
       "nickname": "Hrabovka",
@@ -16342,7 +16329,7 @@
       "mustRunOn": null
     },
     "1321": {
-      "company": "ČD",
+      "company": "ZSSK",
       "supertype": "Ps",
       "number": "56306",
       "nickname": "Velké Vlako",
@@ -16355,7 +16342,7 @@
       "mustRunOn": null
     },
     "1322": {
-      "company": "ČD",
+      "company": "ZSSK",
       "supertype": "Ps",
       "number": "56308",
       "nickname": "Hlava",
@@ -17837,7 +17824,7 @@
       "mustRunOn": null
     },
     "1441": {
-      "company": "ČD",
+      "company": "ZSSK",
       "supertype": "Ps",
       "number": "73467",
       "nickname": "Robo",
@@ -18666,19 +18653,6 @@
       "stableInterval": false,
       "tripsPerDay": null,
       "capacity": 100,
-      "mustRunOn": null
-    },
-    "1549": {
-      "company": "ČD",
-      "supertype": "Os",
-      "number": "91983b",
-      "nickname": "Panenské Kuky",
-      "companyNumber": null,
-      "intervalMinutes": 89,
-      "shorteningsAllowed": true,
-      "stableInterval": false,
-      "tripsPerDay": null,
-      "capacity": null,
       "mustRunOn": null
     },
     "1550": {
@@ -19712,7 +19686,7 @@
       "mustRunOn": null
     },
     "1633": {
-      "company": "ČD",
+      "company": "ZSSK",
       "supertype": "Ps",
       "number": "80074",
       "nickname": "Rychlodievčenka",
@@ -19727,7 +19701,7 @@
     "1634": {
       "company": "ČD",
       "supertype": "Ps",
-      "number": "80074b",
+      "number": "80073",
       "nickname": "Přímodievčenka",
       "companyNumber": null,
       "intervalMinutes": 15,
@@ -20459,6 +20433,58 @@
       "nickname": "Hošťan",
       "companyNumber": null,
       "intervalMinutes": 60,
+      "shorteningsAllowed": true,
+      "stableInterval": true,
+      "tripsPerDay": null,
+      "capacity": null,
+      "mustRunOn": null
+    },
+    "1696": {
+      "company": "DPMZaO",
+      "supertype": "Ps",
+      "number": "55171",
+      "nickname": "Zlínský Vrták",
+      "companyNumber": null,
+      "intervalMinutes": 15,
+      "shorteningsAllowed": false,
+      "stableInterval": true,
+      "tripsPerDay": null,
+      "capacity": null,
+      "mustRunOn": null
+    },
+    "1697": {
+      "company": "pVDV",
+      "supertype": "Os",
+      "number": "105",
+      "nickname": "Hodoňan",
+      "companyNumber": null,
+      "intervalMinutes": 120,
+      "shorteningsAllowed": true,
+      "stableInterval": true,
+      "tripsPerDay": null,
+      "capacity": null,
+      "mustRunOn": null
+    },
+    "1698": {
+      "company": "pVDV",
+      "supertype": "Os",
+      "number": "175",
+      "nickname": "Božičan",
+      "companyNumber": null,
+      "intervalMinutes": 120,
+      "shorteningsAllowed": true,
+      "stableInterval": true,
+      "tripsPerDay": null,
+      "capacity": null,
+      "mustRunOn": null
+    },
+    "1699": {
+      "company": "pVDV",
+      "supertype": "Os",
+      "number": "305",
+      "nickname": "Ranní Zebra",
+      "companyNumber": null,
+      "intervalMinutes": 120,
       "shorteningsAllowed": true,
       "stableInterval": true,
       "tripsPerDay": null,

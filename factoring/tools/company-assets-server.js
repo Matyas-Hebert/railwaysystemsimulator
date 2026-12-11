@@ -1,3 +1,4 @@
+import {createConfigEditorStore} from './config-editor-store.js';
 import {createDashboardStore} from './line-dashboard-store.js';
 import http from "node:http";
 import fs from "node:fs/promises";
@@ -28,9 +29,11 @@ function validateState(state) {
 export async function createAssetsServer({
     savePath = path.join(directory, "config/company-assets.json"),
     seedPath = path.join(directory, "config/assets.txt"),
+    projectRoot,
     now = () => new Date()
 } = {}) {
-    const dashboard=createDashboardStore();
+    const dashboard=createDashboardStore(projectRoot);
+    const configEditors=createConfigEditorStore(projectRoot);
     let state;
     try { state = JSON.parse(await fs.readFile(savePath, "utf8")); }
     catch (error) {
@@ -87,6 +90,15 @@ export async function createAssetsServer({
     return http.createServer(async (req, res) => {
         const json = (code, data) => { res.writeHead(code, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }); res.end(JSON.stringify(data)); };
         try {
+            if(['/api/connections','/api/pricing'].includes(req.url)){
+                const kind=req.url.slice(5);
+                if(req.method==='GET')return json(200,await configEditors.get(kind));
+                if(req.method==='POST'){
+                    if(req.headers['content-type']?.split(';')[0]!=='application/json'||(req.headers.origin&&req.headers.origin!==`http://${req.headers.host}`))return json(403,{error:'Nepovolený požadavek.'});
+                    let body='';for await(const chunk of req){body+=chunk;if(body.length>65536)return json(413,{error:'Požadavek je příliš velký.'});}
+                    return json(200,await configEditors.save(kind,JSON.parse(body)));
+                }
+            }
             if(req.url==='/api/lines'&&req.method==='GET')return json(200,await dashboard.snapshot());
             if(req.url==='/api/lines'&&req.method==='POST'){
                 if(req.headers['content-type']?.split(';')[0]!=='application/json'||(req.headers.origin&&req.headers.origin!==`http://${req.headers.host}`))return json(403,{error:'Nepovolený požadavek.'});
@@ -108,7 +120,7 @@ export async function createAssetsServer({
                 queue = pending.catch(() => {});
                 return json(200, await pending);
             }
-            const files = { "/generator-problems.html":"generator-problems.html", "/generator-problems.js":"generator-problems.js", "/line-dashboard.html":"line-dashboard.html", "/line-dashboard.js":"line-dashboard.js", "/line-dashboard.css":"line-dashboard.css", "/": "company-assets.html", "/company-assets.html": "company-assets.html", "/company-assets.js": "company-assets.js", "/company-assets.css": "company-assets.css" };
+            const files = { "/connections.html":"connections.html", "/connections.js":"connections.js", "/company-pricing.html":"company-pricing.html", "/company-pricing.js":"company-pricing.js", "/tool-navigation.js":"tool-navigation.js", "/generator-problems.html":"generator-problems.html", "/generator-problems.js":"generator-problems.js", "/line-dashboard.html":"line-dashboard.html", "/line-dashboard.js":"line-dashboard.js", "/line-dashboard.css":"line-dashboard.css", "/": "company-assets.html", "/company-assets.html": "company-assets.html", "/company-assets.js": "company-assets.js", "/company-assets.css": "company-assets.css" };
             const requestPath=new URL(req.url,"http://localhost").pathname;
             if (req.method !== "GET" || !Object.hasOwn(files, requestPath)) return json(404, { error: "Nenalezeno." });
             const name = files[requestPath];

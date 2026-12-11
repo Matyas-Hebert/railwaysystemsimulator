@@ -8,7 +8,7 @@ import * as constants from "./constants.js";
 import * as ta from "./timetable-analysis.js"
 import * as renderTimer from "./render-timer.js";
 
-    const APP_VERSION = "1.5.0.1";
+    const APP_VERSION = "1.5.0.2";
 
     function renderMoney() {
         const moneyDisplay = document.querySelector("#_money");

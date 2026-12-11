@@ -1,6 +1,8 @@
 const tools = [
     {id:"dashboard",label:"Správa linek",serverPath:"line-dashboard.html"},
     {id:"problems",label:"Problémy",serverPath:"generator-problems.html"},
+    {id:"connections",label:"Návaznosti",serverPath:"connections.html"},
+    {id:"pricing",label:"Dopravci a ceny",serverPath:"company-pricing.html"},
     { id: "capacity", label: "Kapacita a ceny", file: "station-capacity.html" },
     { id: "lines", label: "Linky stanice", file: "station-lines.html" },
     { id: "systems", label: "Přehled systémů", file: "ps-system-overview.html" },
@@ -40,7 +42,7 @@ function show(id) {
         if (key === tool.id) button.setAttribute("aria-current", "page");
         else button.removeAttribute("aria-current");
     }
-    document.querySelector("#finance-settings").hidden = !["assets","dashboard","problems"].includes(tool.id);
+    document.querySelector("#finance-settings").hidden = !["assets","dashboard","problems","connections","pricing"].includes(tool.id);
     document.title = `${tool.label} · Nástroje MetroDreamin`;
     buttons.get(tool.id).scrollIntoView({ block: "nearest", inline: "nearest" });
 }
@@ -58,7 +60,7 @@ document.querySelector("#finance-form").addEventListener("submit", event => {
         const url = validURL(financeURL.value);
         if(frames.has("assets"))frames.get("assets").src = url;
         if(frames.has("dashboard"))frames.get("dashboard").src = new URL("line-dashboard.html",url).href;
-        if(frames.has("problems"))frames.get("problems").src = new URL("generator-problems.html",url).href;
+        for(const tool of tools.filter(t=>t.serverPath))if(frames.has(tool.id))frames.get(tool.id).src=new URL(tool.serverPath,url).href;
         try { localStorage.setItem("tools-finance-url", url); } catch { /* Optional persistence. */ }
         financeStatus.textContent = "Načítání finančního nástroje…";
     } catch (error) { financeStatus.textContent = error.message; }
@@ -67,7 +69,11 @@ window.addEventListener("hashchange", () => show(location.hash.slice(1)));
 show(location.hash.slice(1));
 
 window.addEventListener('message',event=>{
- if(event.source!==frames.get('problems')?.contentWindow||event.origin!==new URL(validURL(financeURL.value)).origin||event.data?.type!=='open-line-dashboard')return;
- const id=event.data.lineId;if(typeof id!=='string'||! /^(?:[0-9]+|@new-[A-Za-z0-9]+)$/.test(id))return;
- show('dashboard');const url=new URL('line-dashboard.html',validURL(financeURL.value));url.searchParams.set('line',id);frames.get('dashboard').src=url.href;location.hash='dashboard';
+ const source=[...frames.values()].find(frame=>frame.contentWindow===event.source);
+ if(!source||event.origin!==new URL(source.src,location.href).origin)return;
+ const legacy=event.data?.type==='open-line-dashboard';
+ if(!legacy&&event.data?.type!=='open-management-tool')return;
+ const target=legacy?'dashboard':event.data.tool,tool=tools.find(t=>t.id===target&&t.serverPath);if(!tool)return;
+ const id=event.data.lineId;if(id!==undefined&&(typeof id!=='string'||!/^(?:[0-9]+|@new-[A-Za-z0-9]+)$/.test(id)))return;
+ show(target);const url=new URL(tool.serverPath,validURL(financeURL.value));if(id)url.searchParams.set('line',id);frames.get(target).src=url.href;location.hash=target;
 });

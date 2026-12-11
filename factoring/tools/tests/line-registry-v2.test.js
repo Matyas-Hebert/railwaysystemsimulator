@@ -7,8 +7,10 @@ const config=new URL("../../config/generator/",import.meta.url);
 test("legacy backup is exact and v2 has only intended fields",()=>{
  const raw=fs.readFileSync(new URL("line-registry.v1.backup.json",config));
  assert.equal(createHash("sha256").update(raw).digest("hex"),fs.readFileSync(new URL("line-registry.v1.backup.sha256",config),"utf8").split(' ')[0]);
- const old=JSON.parse(raw),current=JSON.parse(fs.readFileSync(new URL("line-registry.json",config)));
- assert.equal(current.version,2);assert.deepEqual(Object.keys(current.lines),Object.keys(old.lines));
+ const current=JSON.parse(fs.readFileSync(new URL("line-registry.json",config)));
+ assert.equal(current.version,2);assert(Object.keys(current.lines).length>0);
+ // The live registry is editable and may gain/lose lines after migration.
+ for(const id of Object.keys(current.lines))assert.match(id,/^(?:\d+|@new-[A-Za-z0-9]+)$/);
  const fields=['company','supertype','number','nickname','companyNumber','intervalMinutes','shorteningsAllowed','stableInterval','tripsPerDay','capacity','mustRunOn'].sort();
  for(const row of Object.values(current.lines))assert.deepEqual(Object.keys(row).sort(),fields);
 });

@@ -16,6 +16,13 @@ export function normalizeMapLabel(value){
   .replace(/\s*[-–—]\s*/g,'-')
   .replace(/^(\[[^\]]+\] )(?:(?:Os|Ox)|(Ps|Px)|(Sp|R)|(IC|EC))(?= )/,(_,prefix,ps,regional,express)=>prefix+(ps?'Ps':regional?'S':express?'C':'Os'));
 }
+export function mapLabelFields(name){
+ if(typeof name!=='string'||name.includes('|'))return null;
+ const match=/^\s*\[([^\]]+)\]\s+(Ps|Px|Os|Ox|Sp|R|S|Sh|IC|EC|C|SC|Par|AJ|AR|NJ)\s+(\S+)/.exec(name);
+ if(!match)return null;
+ return {company:match[1].trim(),supertype:({Sp:'S',R:'S',IC:'C',EC:'C'})[match[2]]??match[2],number:match[3]};
+}
+export function equivalentType(type){return ({Px:'Ps',Ox:'Os',Sp:'S',R:'S',IC:'C',EC:'C'})[type]??type;}
 export function validateRegistry(registry,map,legacy){
  const issues=[],legacyLabels=[];
  if(registry?.version!==2||!registry.lines)return [{severity:'error',message:'Expected line registry version 2'}];
@@ -30,7 +37,10 @@ export function validateRegistry(registry,map,legacy){
    if(stops.length<2)throw Error('Line needs at least two served stops');
    const expected=shortLineName(entry.company,entry.supertype,entry.number,map.stations[stops[0]].name,map.stations[stops.at(-1)].name);
    if(line.name.includes('|'))legacyLabels.push(id);
-   else if(normalizeMapLabel(line.name)!==normalizeMapLabel(expected))issues.push({severity:'warning',code:'map-label-mismatch',lineId:id,actual:line.name,expected,message:'Název v mapě se liší od názvu podle registru a trasy.'});
+   else {const header=mapLabelFields(line.name);if(header)for(const field of ['company','supertype','number']){
+    const matches=field==='supertype'?equivalentType(header[field])===equivalentType(entry[field]):header[field]===entry[field];
+    if(!matches)issues.push({severity:'warning',code:'map-'+field+'-mismatch',lineId:id,actual:header[field],expected:entry[field],fix:{field,value:header[field]},message:({company:'Jiný dopravce',supertype:'Jiný typ',number:'Jiné číslo'})[field]+' v mapě a registru.'});
+   }}
   }catch(error){issues.push({severity:'error',lineId:id,message:error.message});}
  }
  if(legacyLabels.length)issues.push({severity:'info',code:'legacy-map-labels',count:legacyLabels.length,message:legacyLabels.length+' linek v místním json/metronew.json stále používá původní dlouhý zápis s |. To není chyba. Pokud jste názvy již změnili v MetroDreamin, stáhněte aktuální mapu. Tyto zápisy se neporovnávají s krátkými názvy.'});
